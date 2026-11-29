@@ -1,0 +1,141 @@
+---
+title: "The Mechanics of Actus Reus - The Voluntary Act Trigger"
+output:
+  pdf_document:
+    toc: yes
+    toc_depth: '5'
+  html_document:
+    toc: yes
+    toc_depth: 5
+    toc_float:
+      collapsed: yes
+      smooth_scroll: yes
+    includes:
+      in_header: GA_Script.html
+bibliography: references.bib
+link-citations: yes
+---
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+MPC 2.01 (1)
+</div>
+
+A person is not guilty of an offense unless his liability is based on conduct which includes a ***voluntary act*** or the omission to perform an act of which he is physically capable.
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+MPC 2.01 (2)
+</div>
+
+The following are not voluntary acts within the meaning of this Section:
+
+* a ***reflex*** or convulsion;
+* a bodily movement during unconsciousness or sleep;
+* conduct during hypnosis or resulting from hypnotic suggestion;
+* a bodily movement that otherwise is not a product of the ***effort or determination of the actor***, either conscious or habitual.
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+Actio Libera in Causa - "action free in its cause"
+</div>
+
+"*the problem of the Actio Libera arose in connection with criminal law defenses having to do with impaired responsibility. In particular, the lack of a voluntary act defense and the (possible) defense of intoxication brought new scrutiny to the issue. The primary question is what position the law should take with regard to agents who would normally have a defense – such as involuntariness – **when the defendants themselves have either manufactured the conditions that produced the lack of voluntariness or failed to take the precautions necessary to prevent those conditions.***"
+
+
+<u>Conscious brain -> physical body</u>
+
+  * The law requires an undeniable, unbroken connection between the conscious mind and the physical body.
+  
+<u>The prohibition on thought crimes</u>
+
+  * If the state polices the mind, society would be entirely incarcerated.
+  * It recognizes that between the formation of an evil thought and the execution of a physical act lies the entirety of human conscience, fear, and rational calculation. Until you pull that physical trigger, until you flip the switch, you are legally innocent
+
+<u>Legal reflex</u>
+
+  * A true legal reflex is purely physiological and bypasses the conscous decision making apparatus of the brain entirely.
+  * e.g. touching a red hot stove, the pain receptors in your fingertips detect tissue damage and send an emergency signal up your arm
+  * The 3rd baseman dives through the air, extends the glove and catches the ball from a batter hitting 100 miles per hour. it is <u>*NOT*</u> reflex but a highly complex, willed voluntary act, even though it happened in a split second.
+  
+  
+<u>Convulsion</u>
+
+  * e.g. seizure
+  
+<u>Habitual Act is Legally Categorized as Voluntary Act</u>
+
+Autopilot defense fails.
+
+* when you build a habit, your brain relegates those actions to lower level processing centers to conserve cognitive energy
+* but your conscious mind retains the absolute power to veto.If a dog had suddenly darted into the street during your autopilot commute, your conscious mind would have instantly snapped back into focus, overridden the habitual routine and slammed on the brakes.
+* with a habit, you are consciously choosing to let the system run on a familiar loop.
+* That underlying choice satisfies the requirement for a ***willed muscular contraction***.
+* Habit is a choice of mental allocation not a loss of mental capacity.
+
+### People v. Decina (1956) - Actio Libera in Causa
+
+<u> *Situation* </u>
+
+* On March 14, 1955, Emil Decina was driving a car in Buffalo, New York, when he suffered an epileptic (Jacksonian) seizure. 
+* He lost consciousness, and the car jumped the curb and struck and killed four children walking on the sidewalk. 
+* Decina had a known history of epilepsy and was aware that he was prone to sudden seizures and blackouts
+* He was charged with criminal negligence in the operation of a vehicle resulting in death under Section 1053-a of the New York Penal Law.
+* The defense argued that the fatal crash itself was involuntary because Decina was unconscious during the collision, meaning he lacked a voluntary physical act (actus reus) at the exact moment the harm occurred
+
+<u> *Ruling* </u>
+
+* "With this knowledge, and without anyone accompanying him, he ***deliberately took a chance*** by making’ a ***conscious choice*** of a course of action, in disregard of the consequences which he knew might follow from his ***conscious act***, and which in this case did ensue. How can we say as a matter of law that this did not amount to culpable negligence within the meaning of section 1053-a?"
+* "To hold otherwise would he to say that a man may freely indulge himself in liquor in the same hope that it will not affect his driving, and if it later develops that ensuing intoxication causes dangerous and reckless driving resulting in death, his unconsciousness or involuntariness at that time would relieve him 'from prosecution under the statute."
+* "His awareness of a condition which he knows may produce such consequences as here, and his disregard of the consequences, renders him liable for ***culpable negligence***."
+* "To have a sudden sleeping spell, an unexpected heart or other disabling attack, without any prior knowledge or warning thereof, is an altogether different situation, and there is simply no basis for comparing such cases with the flagrant disregard manifested here"
+
+
+### Robinson v. California (1962) - drug addiction (physical status) is NOT a criminal act (actus reus) 
+
+<u> *Situation* </u>
+
+* A California statute makes it a criminal offense for a person to “be addicted to the use of narcotics.”
+* The trial judge instructed the jury that the statute made it a misdemeanor for a person “either to use narcotics, or to be addicted to the use of narcotics ... .
+* The judge further instructed the jury that the appellant could be convicted under a general verdict if the jury agreed either that he was of the “status” or had committed the “act” denounced by the statute.“
+
+
+
+<u> *Ruling* </u>
+
+* Although there was evidence in the present case that the appellant had used narcotics in Los Angeles, <u>the jury were instructed that they could convict him even if they disbelieved that evidence</u>. The appellant could be convicted, they were told, if they found simply that the appellant’s “status” or “chronic condition” was that of being “addicted to the use of narcotics.” And it is impossible to know from the jury’s verdict that the defendant was not convicted upon precisely such a finding.
+* This statute, therefore, is not one which punishes a person for the use of narcotics, for their purchase, sale or possession, or for antisocial or disorderly behavior resulting from their administration.
+* Rather, we deal with a statute which makes the “status” of narcotic addiction a criminal offense, for which the offender may be prosecuted “at any time before he reforms.” California has said that <u>a person can be continuously guilty of this offense</u>, whether or not he has ever used or possessed any narcotics within the State, and whether or not he has been guilty of any antisocial behavior there.
+* We hold that a state law which imprisons a person thus afflicted as a criminal, even though he has never touched any narcotic drug within the State or been guilty of any irregular behavior there, inflicts a cruel and unusual punishment in ***violation of the Fourteenth Amendment***. 
+* To be sure, imprisonment for ninety days is not, in the abstract, a punishment which is either cruel or unusual. But the question cannot be considered in the abstract. *Even one day in prison would be a cruel and unusual punishment for the “crime” of having a common cold*.
+
+### Posession
+
+The system treats posseions as an act by breaking it down into 2 distinct alternate pathways and the prosecution only needs to prove one of these to satisfy the actus reus.
+
+* 1st focuses on the voluntary act of obtaining the contraband - e.g. drugs do not magically materialize into your jacket's pocket. At some point prior to sitting on the park bench, you'd have to consciously put the bag of narcotics into your clothing - A willed muscular contraction
+* 2nd : what if I never performed the action - I left my jacket on the chair and a friend secretly slipped the bag of drugs into my pocket and then 10 minutes later I put the jacket on.
+  * ***omission***: if you reached into the pocket, felt the lump, pulled it out and realized it's heroin, and then consciously decide to put it back to the pocket- you failed to terminate your possession once you became aware of the contraband's presence
+    * Law generally doesn't punish omissions, but possession is a unique hybrid doctrine.
+    * Once you possess the knowledge of the contraband and have the physical ability to control it, by actively choosing to leave it in your pocket becomes the legal equivalent of a physical act
+  * ***mere possession***: if the police stop you before you ever reached to the pocket to know the contraband is in your pocket? The actus reus requires a connection to the conscious mind. If you do not know the drugs in your pocket, your mind has no relationship with the contraband.
+
+<u>Actual possession vs. Constructive possession</u>
+
+* actual possession
+  * physical connection is undeniable
+  * e.g. your pocket, in your fist, your waistband, within your immediate physical reach
+* constructive possession:
+  * If criminal liability required actual physical touching of the contraband, the biggest drug kingpins in the world would be immune from prosecution because a cartel boss never personally touches the narcotics, they pay subordinates to handle the physical product.
+  * The prosecution must prove 2 things:
+    * 1st, you have knowledge of the object's location
+    * 2nd, you have the ability and the intent to exercise ***dominion and control*** over the object or the area where the object is found
+
+### American Bystander Rule
+
+Zero obligation to rescue unless you trigger one of the exceptions:
+
+  1. Statutory duty
+  2. Special relationship (e.g. parent-child, between spouses, but NO duty for siblings, aunts, grandparents, etc)
+  3. contractual duty (e.g. lifeguard, nursing home)
+  4. voluntary assumption of care: law isn't punishing the attempt, it is punishing abandoning the attempt. Your intervention isolated the victim (from other potential help) or left them in a worse position than before you intervened.
+  5. If you create the peril, even if innocently, accidentally, you instantly owe an affirmative legal duty to rescue that person
+
+
