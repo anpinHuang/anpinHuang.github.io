@@ -20,9 +20,11 @@ output:
    Quant Analytics Manager VP, Card Installments  
    Feb 2023 - present   
   
-* Connected Commerce
-* Lending Innovation
-* Card Installments
+* Built customer segmentation models using price sensitivity analysis and applied resulting elasticity curves to optimize interest-rate strategy for Chase Pay Over Time.
+* Mentored a direct report in developing an AI agent for the Installment Analytics team; designed and implemented an operational QA framework adopted team-wide, improving workflow efficiency by 30%+.
+* Designed analytical dashboards and ad-hoc reporting frameworks, and coached junior analysts on best practices in data visualization and insight communication.
+* Defined and standardized KPIs and success metrics for UI/UX and marketing experiments across installment products, enabling consistent performance benchmarking.
+
 </div>
 
 <div style="background: ghostwhite; 
@@ -51,8 +53,9 @@ output:
   Credit Risk Model Developer, IFRS 9 Methodology   
   Nov 2020 - May 2022   
   
-  * IFRS 9-compliant model for Commercial Property Finance portfolio (wholesale portfolio)
-  * Enhanced methodology standard to fulfill Recommendation R issued by KNF, the Polish regulator
+* Led development of the IFRS9 credit loss forecasting model for the Commercial Property Finance portfolio.
+* Led cross-jurisdictional compliance initiative, coordinating Dutch headquarters and Polish local teams to align global wholesale models with *Recommendation R* (Polish IFRS9 regulation) by standardizing methodologies, establishing monitoring frameworks, and enhancing automation infrastructure.
+
 </div>
   
 <div style="background: ghostwhite; 
@@ -64,9 +67,11 @@ output:
   Senior Risk Analyst, Credit Loss Forecasting  
   Aug 2019 - Nov 2020  
   
-  * CECL-compliant model for credit line product
-  * Roll rate model for term loan portfolio
-  * Quarterly reporting and analysis for Allowance for Loan and Lease Losses (ALLL)
+* Interpreted regulatory requirements and built the firm’s first CECL (Current Expected Credit Losses)-compliant credit-loss-forecasting model for business credit lines.
+* Partnered with senior management to determine overlays on model outputs during COVID-19.
+* Enhanced the models for term-loan portfolio and analyzed the credit portfolio performance.
+* Supported quarterly financial reporting for credit portfolios and maintained SOX controls.
+
 </div>
   
 <div style="background: ghostwhite; 
@@ -78,9 +83,10 @@ output:
   Quantitative Risk Specialist, Associate Director  
   Oct 2016 - Aug 2019  
   
-  * Scenario expansion models for economic variables, OOP model implementation
-  * Model risk monitoring automation, and automated soundess checks on model forecasts
-  * Pension risk stress testing model for UBS defined benefit plans
+* Developed scenario expansion models for macroeconomic indicators (e.g. FX rate and commodity volatility) for CCAR, DFAST, EBA and internal stress tests.
+* Built modularized tools to back-test and quality-check outputs from the scenario-expansion engine.
+* Enhanced the UBS employee pension risk model by analyzing rebalancing strategy and liability hedging impacts to resolve issues identified by validation and audit.
+
 </div>
   
   

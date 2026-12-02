@@ -1,0 +1,60 @@
+---
+title: "The Mind in the Machine, Mens Reu"
+output:
+  pdf_document:
+    toc: yes
+    toc_depth: '5'
+  html_document:
+    toc: yes
+    toc_depth: 5
+    toc_float:
+      collapsed: yes
+      smooth_scroll: yes
+    includes:
+      in_header: GA_Script.html
+bibliography: references.bib
+link-citations: yes
+---
+
+Very different from Tort law, we are talking about taking away someone's freedom, putting someone behind bars.
+
+
+
+
+
+
+### Under Common Law
+
+<u>Specific Intent Crime:</u>
+
+* the defendant have the intent to commit some future act over and beyond the immediate physical one
+* requires a very special hidden motive or hyper specific awareness of a background act
+* Burglary, for example:
+  * not just breaking into a house
+  * but also breaking and entering the dwelling of another at night with the intent to commit a felony therein
+  * for example, if I throw a brick through your window at 2am, climb inside and sleep on your couch -> I did not commit burglary because I did not break in with the intent to commit a felony like stealing your television or assaulting you.
+
+<u>General Intent Crime:</u>
+
+* catch all bucket for everything else
+* you intend to do the immediate physical act that the law prohibited without the prosecutor needing to prove any deeper ulterior motive
+* Battery, for example
+  * if you punch someone in the face, you intended to move your fist into their jaw
+  * the prosecutors didn't have to prove you punch them with the intent to steal their wallet. 
+  * The punch itself is the whole crime
+
+
+
+### Under Model Penal Code
+
+Replace 80+ archaic terms and scrapped the specific versus general intent buckets entirely and replaced it with Element Analysis
+
+All 3 things need to be proved:
+
+* conduct
+* circumstance
+* result
+
+
+
+
