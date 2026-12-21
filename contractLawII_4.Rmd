@@ -1,0 +1,71 @@
+---
+title: "Duress and Undue Influence"
+output:
+  pdf_document:
+    toc: yes
+    toc_depth: '5'
+  html_document:
+    toc: yes
+    toc_depth: 5
+    toc_float:
+      collapsed: yes
+      smooth_scroll: yes
+    includes:
+      in_header: GA_Script.html
+bibliography: references.bib
+link-citations: yes
+---
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*Restatement (Second) §§ 174-177
+</div> 
+
+
+It's easy to understand that if someone hold a gun to your head to sign a contract, that contract is not enforcable. But, what if someone threaten to breach a contract unless you agree to modify its terms?
+
+### Economic Durass - "Radar Sets" - Austin Instrument, Inc. c. Loral Corp.
+
+Note, the military background may have influence the decision. If Loral Corp cannot deliver the Radar sets, the American soldiers might be in danger during Vietnam War.
+
+<u> *Situation:* </u>
+
+* The defendant and buyer Loral is a frequent government contractor. Loral contracted with the US Navy to provide radar headsets. 
+* In order to have the necessary parts to make these radar headsets, Loral had to subcontract with the plaintiff and seller, Austin instrument. 
+* Loral was awarded a second Navy contract and informed Austin that Austin would be awarded only those subcontracts for which it was the lowest bidder. 
+* Austin, unhappy with this change, decided to play hardball. Austin ***threatened to cease delivery under its first subcontract*** unless the defendant agreed to a substantial increase in the contract price. 
+* Loral ***contacted 10 alternative precision gear manufacturers*** but couldn't find any that could provide the parts in time. 
+* Faced with the ***prospect of being unable to meet the government's deadline***, Loral knuckled under and agreed to Austin's demands and awarded the second subcontract to Austin at the higher cost. 
+* After the parts were delivered, Loral refused to pay the full price. Austin brought sued to recover 17,750 bucks allegedly due on the second subcontract. * Loral itself brought suit claiming recovery of the price increase on the first subcontract. 
+* The two actions were consolidated. 
+* The trial judge found for Austin in the first complaint and dismissed the second. The appellate division affirmed and the ensuing court affirmed as to the first action and reversed as to the second.
+
+<u> *Central Issue & Ruling:* </u>
+
+
+whether a contractual modification, made under <u>***economic duress***</u> is voidable? 
+
+--> The court found that yes economic duress can void a contract. 
+
+Economic duress exists when three conditions are met. 
+
+1. one party threatens to breach a contract. 
+2. the threatened party cannot cover their obligation with another source. 
+3. the ordinary remedy for a breach of contract is inadequate. 
+
+The court found that all three of these conditions were met. 
+More generally, the court attempted to define the legal standard for economic duress. 
+
+* "*A contract is ***voidable on the grounds of duress***, when it is established that the party making the claim was forced to agree to it ***by means of a wrongful threat*** precluding the exercise of his free will.*"
+* The wrongful threat, in this case, was a threat to breach the contract. Why was failure to deliver a wrongful threat? Because there was a prior contract and ***a pre-existing duty*** to provide radar headsets.
+
+One of the key sources of duress is the ***failure of contractual damages***. 
+
+* If expectation damages fully compensated the promisee for a breach of contract, there would not be anything threatening about a breach. The promisee could say, "Go ahead and breach, I won't even notice if you breach because, I'll be made whole and put in such a good position as if the breach had not occurred." 
+* But legal damages often do not fully compensate. 
+  * Promisees are ***NOT awarded their attorney's fees*** 
+  * and more importantly a promisor sometimes have shallow pockets and cannot pay the damages that are awarded. 
+* --> The duress doctrine therefore is a substitute for failure of damages in contractual actions. It's noteworthy that this court disposed of the case in terms of the duress element without so much as a mention of the pre-existing duty doctrine or UCC Section 2-209. 
+
+<u> *Is it ever unlawful to threaten what one have a legal right to do? * </u>
+
+

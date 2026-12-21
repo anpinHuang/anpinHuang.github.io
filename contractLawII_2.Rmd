@@ -1,0 +1,99 @@
+---
+title: "Unilateral and Mutual Mistake"
+output:
+  pdf_document:
+    toc: yes
+    toc_depth: '5'
+  html_document:
+    toc: yes
+    toc_depth: 5
+    toc_float:
+      collapsed: yes
+      smooth_scroll: yes
+    includes:
+      in_header: GA_Script.html
+bibliography: references.bib
+link-citations: yes
+---
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*Restatement § 152*
+</div> 
+"Where a mistake of both parties at the time a contract was made as to a <u>***basic assumption***</u> on which the contract was made has a <u>***material effect***</u> on the agreed exchange of performances, the contract is <u>***voidable*** by the adversely affected party</u> unless he bears the risk of the mistake under the rule stated in § 154."
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*Restatement § 154 *
+</div>
+
+A party bears the risk of a mistake when 
+
+ (a) the risk is allocated to him by agreement of the parties OR
+ (b) he is aware, at the time the contract is made, that he has only limited knowledge with respect to facts to which the mistake relates but treats his limited knowledge as sufficient, OR
+ (c) the risk is allocated to him by the court on the ground that it is reasonable in the circumstances to do so.
+
+
+### Mutual Mistake - "Pregnant Cow" - Sherwood v. Walker 
+
+<u>*Situation:* </u>
+
+* Mr. Sherwood was a banker, and he wanted to buy some cattle from Mr. Walker who imported inbred black Angus cattle. 
+* He went to one of Walker's farms but didn't like any of the cattle there. He then went to a second farm where he was told the cows were probably barren. And he decided to buy a cow named Rose the II of Aberlone. 
+* Sherwood called up Walker, and they agreed to a price that came to about \$80 at \$0.05 per pound. But when Sherwood went to pay for and pick up Rose, Walker refused to sell, because Rose had turned out to be pregnant. 
+* This is a suit for replevin, that is, Sherwood is claiming that Walker should be ordered by the court to give Sherwood his, namely Rose the II of Aberlone. 
+
+<u>*Central Issue & Ruling:* </u>
+
+* What happens when both parties to a contract base their agreement to the contract on a mistaken understanding of the situation?
+
+  * Justice Morse: "*A party who has given apparent consent to a contract ... may refuse to execute it...if the assent was founded, or the contract made, upon the mistake of a **material fact**...and this can be done when the mistake is mutual*"
+* but what counts as a mistake of a material fact? 
+  * "A difference of misapprehension as to the <u>***substance of the thing bargained for***</u>". 
+  
+      --> For Justice Morse the question of whether a cow is barren or not gets to the very core of the substance of what sort of creature Rose is.
+  * NOT "a difference in some quality or accident, even though the mistake may have been the actuating motive to the purchaser ro sell" (e.g. how fast a horse can run)
+  * Justice Sherwood's descent: the plaintiffs, suspected all along that Rose wasn't barren. He bought her on the hope that she might turn out to be able to bear calves and give milk. ***On this view, at most, one of the parties was truly mistaken about Rose's condition***. --> BH: it's not really a "mutual mistake". Both of them is making a bet on the opposite side, one of them turned out to be the winner. I am with Sherwood.
+  
+<u>*Summary:* </u>
+
+* When parties make a contract based on a material false assumption about the world, the party who came off worse because of the mistake may void the contract.
+* restatement more clearly establish that the mutual mistake voidability is merely a ***default allocation of risks*** that can be contracted around by the parties themselves. 
+
+
+### Mutual Mistake - Lenawee County Board of Health v. Messerly 
+
+<u>*Situation:* </u>
+
+* Initial owner, Bloom, installed septic tank on the property without a permit and in violation of the Lenawee County Health Code
+* Messerlys purchased the property as an <u>***income investment property*** </u>
+* Barneses bought property from Messerlys and then defaulted on the contract
+* Barneses executed a quitclaim, conveying their interest back to the Messerlys
+* Pickleses bought the land from Messerlys
+* The provision in the contract includes: "Purchaser has examined this property and agrees to accept the same <u>***in its present condition***</u>. There are no other written or oral understandings"
+* A few days later, the new owners, Pickleses discovered raw sewage seeping out of the ground
+* Messerlys invoked the case of ***A&M Development Co. v. Miller***:
+  * Mistakes that go to the <u>***value or quality***</u> of real estate are collateral to an agreement.
+  * Such mistakes, even if mutual, do not warrant rescission.
+* Pickleses invoked the case of ***Sherwood v. Walker***
+  * Mutual mistake as to the <u>***essence of the consideration***</u> are not collateral to an agreement. 
+  
+    --> "The income producing capacity of the property in question and the property was uninhabitable. And therefore, unsuitable for residential use." 
+  * Such mistakes do warrant rescission.
+  
+<u>*Central issue & Ruling:* </u>
+
+Is this mistake as to value/quality, or is it a mistake that <u>***materially affect the essence of the consideration***</u>?
+
+* the mistake was about the quality and value of the land but the court found it was also simultaneously and materially affected the essence of the contractual consideration. 
+* "*The inexact and confusing distinction between contractual mistakes running to value and those touching the substance of considerations serves only as an impediment to a clear and helpful analysis for the equitable resolution of cases in which mistake is alleged and proven. Accordingly, the holdings of A&M Land Development and Sherwood with respect to material or collateral nature of a mistake are limited to the facts of those cases.*" 
+
+    --> This is a polite way for the Michigan Supreme Court to overrule *Sherwood and A&M Land* or at least overrule it with regard to future disputes.
+*  Instead, the court looked to two provisions of the restatement of contracts. Section 152 of the restatement advises that, "*Where a mistake of both parties at the time a contract was made as to a basic assumption on which the contract was made has a material effect on the agreed exchange of performances, the contract is voidable by the adversely affected party.*"
+* The court pointed to the <u>***as-is clause***</u> of the contract. Purchaser has examined the property and agrees to accept same in its present condition. This clause indicated the parties <u>***had allocated risk***</u> regarding the present condition of the land to the purchasers. Because of this, rescission based on mistake was not available to the purchasers.
+
+
+<u>*Summary:* </u>
+
+* **Rejection of Sherwood v. Walker **: the court limit the holding of Sherwood v. Walker to the facts of that case. The court adopt the Restatement standard for mutual mistake.
+* **Discretion of court**: Rescission is an equitable remedy and courts NEED NOT grant it if justice doesn't demand it. BH: This is awfully vague...
+* **Assumption of risk**: If there weren't "as-is" clause in the contract, the judge might have favored the Pickleses.
+

@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>Unconscionability</title>
+
+<script src="site_libs/header-attrs-2.24/header-attrs.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/bootstrap.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="site_libs/jqueryui-1.13.2/jquery-ui.min.js"></script>
+<link href="site_libs/tocify-1.9.1/jquery.tocify.css" rel="stylesheet" />
+<script src="site_libs/tocify-1.9.1/jquery.tocify.js"></script>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<link href="site_libs/highlightjs-9.12.0/default.css" rel="stylesheet" />
+<script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DH9DRW0BMM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-DH9DRW0BMM');
+</script>
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LLS7JTFH7K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LLS7JTFH7K');
+</script>
+
+<style>
+h3 {
+  color: #FF8250;
+  font-weight: bold;
+}
+
+/* TOC styling */
+#TOC .tocify-header.level3 {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #FF8250;
+}
+
+#TOC .tocify-header.level4 {
+  font-size: 0.1em;
+  font-weight: normal;
+  color: #666666;
+}
+
+</style>
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+<style type="text/css">code{white-space: pre;}</style>
+<script type="text/javascript">
+if (window.hljs) {
+  hljs.configure({languages: []});
+  hljs.initHighlightingOnLoad();
+  if (document.readyState && document.readyState === "complete") {
+    window.setTimeout(function() { hljs.initHighlighting(); }, 0);
+  }
+}
+</script>
+
+
+
+
+
+
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+<style type="text/css">
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #adb5bd;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script type="text/javascript">
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
+
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+<style type="text/css">
+
+#TOC {
+  margin: 25px 0px 20px 0px;
+}
+@media (max-width: 768px) {
+#TOC {
+  position: relative;
+  width: 100%;
+}
+}
+
+@media print {
+.toc-content {
+  /* see https://github.com/w3c/csswg-drafts/issues/4434 */
+  float: right;
+}
+}
+
+.toc-content {
+  padding-left: 30px;
+  padding-right: 40px;
+}
+
+div.main-container {
+  max-width: 1200px;
+}
+
+div.tocify {
+  width: 20%;
+  max-width: 260px;
+  max-height: 85%;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  div.tocify {
+    width: 25%;
+  }
+}
+
+@media (max-width: 767px) {
+  div.tocify {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+.tocify ul, .tocify li {
+  line-height: 20px;
+}
+
+.tocify-subheader .tocify-item {
+  font-size: 0.90em;
+}
+
+.tocify .list-group-item {
+  border-radius: 0px;
+}
+
+
+</style>
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+<!-- setup 3col/9col grid for toc_float and main content  -->
+<div class="row">
+<div class="col-xs-12 col-sm-4 col-md-3">
+<div id="TOC" class="tocify">
+</div>
+</div>
+
+<div class="toc-content col-xs-12 col-sm-8 col-md-9">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html">Ben Huang</a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li>
+  <a href="index.html">Home</a>
+</li>
+<li>
+  <a href="about.html">About me</a>
+</li>
+<li>
+  <a href="econometrics.html">Econometrics</a>
+</li>
+<li>
+  <a href="dataScienceML.html">Data Science</a>
+</li>
+<li>
+  <a href="Finance.html">Financial Math &amp; Credit Models</a>
+</li>
+<li>
+  <a href="Programming.html">Programming</a>
+</li>
+<li>
+  <a href="Law.html">Law</a>
+</li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+
+<div id="header">
+
+
+
+<h1 class="title toc-ignore">Unconscionability</h1>
+
+</div>
+
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>Court of Chancery in 1750</em></p>
+</div>
+<ul>
+<li><p>“unconscientious” bargain as one “such as no man in his senses
+and not under delusion would make on the one hand, and as no honest and
+fair man would accept on the other.”</p>
+<p>–&gt; professor note: “Some bargains are so substantively
+unconscionable that <u><strong><em>there must have been some procedural
+defect in their formation</em></strong></u>. One of the parties must
+have been not in his senses or under delusion or somehow tricked into
+the contract.”</p></li>
+</ul>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>UCC 2-302. Unconscionable contract or Clause</em></p>
+</div>
+<ol style="list-style-type: decimal">
+<li><p>If the court as a matter of law finds the contract or any clause
+of the contract to have been <u><strong><em>unconscionable at the time
+it was made</em></strong></u> the court may refuse to enforce the
+contract, or it may enforce the remainder of the contract without the
+unconscionable clause, or it may so limit the application of any
+unconscionable clause as to avoid any unconscionable result.</p>
+<p>–&gt; professor note: “This language, unconscionable at the time it
+was made, makes clear that the doctrine is a <u><strong><em>formation
+defense to be judged at the time of a contract
+formation</em></strong></u>, as opposed to the impracticability defense
+that we’ll study later, that often concerns impracticability or
+impossibility that arises after the contract is formed”</p></li>
+</ol>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>Contracts of Adhesion</em></p>
+</div>
+<ul>
+<li>Standard form contracts presented on a take-it-or-leave-it basis are
+often referred to as “contracts of adhesion”.
+<ul>
+<li><u><strong><em>California courts</em></strong> have taken the lead
+in holding that a contract of adhesion is <strong><em>always
+procedurally unconscionable</em></strong></u>.The unconscionability
+question in California then boils down to whether the bargain is
+sufficiently unconscionable from a substantive standpoint to warrant non
+enforcement.</li>
+</ul></li>
+<li>However, notwithstanding California’s position, Contracts of
+adhesion are generally enforceable.
+<ul>
+<li>Thus, while the phrase “contract of adhesion” has a pejorative
+overtone, it’s important to keep in mind that most adhesive contracts
+will be judicially enforced.</li>
+<li>–&gt; Merely arguing that your client signed a standardized
+contract, A contract of adhesion that was presented on a
+take-it-or-leave-it basis, <u><strong><em>will not normally be
+sufficient</em></strong></u> to avoid the finding of an enforceable
+agreement.</li>
+<li>If this were not the case, internet commerce would be dead because
+virtually all internet purchases come via click-it-or-leave-it contract
+she offers.</li>
+</ul></li>
+</ul>
+<p><strong><em>Procedural unconscionability:</em></strong></p>
+<p>how - how the contract is negotiated, does one party has more
+bargaining power over the other?</p>
+<p><strong><em>Substantive unconscionability:</em></strong></p>
+<p>what - whether the resulting terms were substantively one-sided or
+unfair</p>
+<div id="substantive-unconscionability---fleet-v.-u.s.-consumer-council"
+class="section level3">
+<h3>“Substantive Unconscionability” - Fleet v. U.S. Consumer
+Council</h3>
+<p><u> <em>Situation:</em> </u></p>
+<ul>
+<li>The defendant United States Consumer Counsel represented that it
+would be able to help consumers facing the loss of their homes through
+foreclosure.</li>
+<li>In fact, the USCC simply charge consumers for referring them to
+attorneys when free referrals were available to these consumers through
+their state bar associations.</li>
+<li>The plaintiff Fleet was a consumer who had paid defendant for this
+service. Fleet brought this consumer class action suit against USCC in
+the instant court, the Federal District Court for the Eastern District
+of Pennsylvania and the court found the USCC’s practices were
+unconscionable.</li>
+</ul>
+<p><u> <em>Central Issue &amp; Ruling:</em> </u></p>
+<p>Did USCC’s practice of charging ill-informed consumers for a simple
+service that could be freely obtained elsewhere violate New Jersey’s
+UDAP statute?</p>
+<p>The court held that it did. The court first notes that
+unconscionability is hard to define but states that its purpose is to
+<u>establish a broad business ethic</u>.</p>
+<p>Among other factors, the court will consider whether:</p>
+<ul>
+<li>“<em>the price grossly exceeded the price at which similar …
+services were readily obtainable in similar transactions by like
+consumers.</em>”</li>
+<li>“<em>the professional seller is seeking the trade of those most
+subject to exploitation.</em>”</li>
+</ul>
+<p>The court found that:</p>
+<ul>
+<li>“<em>Goods sold have little or no value to the consumer for the
+purposes for which she was persuaded to buy them,</em>” and</li>
+<li>“<em>The consumers who turned to USCC for help were financially
+troubled and distraught.</em>”
+<ul>
+<li>The court noted that unconscionability is more likely to be
+applicable when a professional seller is seeking to the trade of those
+most subject to exploitation, the uneducated, the inexperienced and
+people of low incomes.</li>
+<li>Applying this asymmetry to the case at hand, the Court observed the
+consumers who turn to USCC for help were financially troubled and
+distraught. Some were unemployed or disabled. Many were facing the loss
+of their homes through foreclosure.</li>
+<li>These factors were indicative of imposition. They had nothing to do
+with what the contract said the substantive terms but it helped explain
+<u><strong><em>how these unfair terms came about</em></strong></u>.</li>
+</ul></li>
+</ul>
+<p><u> <em>Summary:</em> </u></p>
+<ul>
+<li>under the unconscionability doctrine, a contract will not be
+enforced if its terms are seriously unfair to one of the parties.</li>
+<li>However, such substantive unfairness is not usually enough to set
+aside a contract. The complaining party must also demonstrate some flaw
+in the bargaining process that allowed the unfair terms to arise.</li>
+</ul>
+</div>
+<div
+id="one-sided-arbitration-ferguson-v.-countrywide-credit-industries-inc"
+class="section level3">
+<h3>“One Sided Arbitration” Ferguson v. Countrywide Credit Industries,
+Inc</h3>
+<p><u> <em>Situation:</em> </u></p>
+<ul>
+<li>Misty Ferguson was an employee of Countrywide.</li>
+<li>When she began working there, she signed a contract which included a
+provision mandating that certain types of disputes between her and
+Countrywide would be arbitrated rather than going to court.</li>
+<li>She later filed a lawsuit in court for sexual harassment against
+Countrywide and her manager Leo Deleon. When Countrywide tried to force
+Ferguson to go to arbitration,</li>
+<li>the court refused to enforce the arbitration clause finding it to be
+unconscionable</li>
+</ul>
+<p><u> <em>What is Arbitration:</em> </u></p>
+<ul>
+<li>A neutral 3rd party looks at the evidence, hears argument, and makes
+a decision.</li>
+<li>The decision is binding on the parties and cannot be appealed.</li>
+<li>How the arbitration works is determined by the contract between the
+parties</li>
+<li>Some state courts have been skeptical about the impartiality of
+arbitrators and the fairness of the arbitration process, but Congress in
+1925 passed the <u><em>Federal Arbitration Act (FAA)</em></u> to ensure
+that courts would enforce arbitration agreements unless those agreements
+were unenforceable because of some generally applicable state contract
+law doctrine.</li>
+<li>Under the <em>FAA</em>, a state cannot carve out special rules
+limiting enforcement of arbitration agreements.Those agreements can only
+be set aside for reasons that might also render other types of
+agreements unenforceable.</li>
+</ul>
+<p><u> <em>California’s Hostility against Arbitration:</em></u> (BH: and
+so do I. The day in court is a civil human right that should not be
+contracted around, just like you can’t sell your kidney)</p>
+<ul>
+<li>Notwithstanding the FAA, some state courts have remained hostile to
+the enforcement of arbitration clause, so much so that states like
+California have been willing to distort their generally applicable law
+in order to reduce enforceability of arbitration agreements.</li>
+<li>Under California law, to find an arbitration clause unconscionable,
+the judge must find both procedural unconscionability and substantive
+unconscionability,</li>
+<li>but the precise mix of these two elements can vary. “<em>The more
+substantively impressive the contract term, the less evidence of
+procedural unconscionability is required to come to the conclusion that
+the term is unenforceable.</em>”</li>
+<li>In two recent cases, the United States Supreme Court has overturned
+California law about the unconscionability of arbitration clauses.
+<ul>
+<li>AT&amp;T Mobility versus Concepcion in 2011, and</li>
+<li>American Express versus Italian Colors in 2013.</li>
+<li>Both of these cases dealt with provisions preventing class
+arbitration, the arbitration equivalent of class action lawsuits, and in
+both cases, the US Supreme Court overturned California decisions to say
+that arbitration clauses were valid and enforceable.</li>
+<li>The US Supreme Court, in a sense understands that states like
+California are manipulating unconscionability law to end-run the FAA,
+and these two sovereigns can be seen as in a struggle over arbitration
+enforceability.</li>
+</ul></li>
+</ul>
+<p><u> <em>Ruling:</em></u></p>
+<ul>
+<li>the court finds both procedural and substantive unconscionability
+and so the arbitration clause is unenforceable.</li>
+<li><u>Procedural unconscionability:</u> The court looks at two factors
+to determine procedural unconscionability, which is about the fairness
+of the process by which the parties arrived at the contract.
+<ul>
+<li><strong><em>Oppression:</em></strong> Did the parties have unequal
+bargaining power? Was there actual meaningful negotiation between the
+parties? Did both parties have a choice? Here, Ferguson had no ability
+to bargain to vary the terms of the agreement. The contract was offered
+on a <u><strong><em>take-it-or-leave-it basis</em></strong></u>.</li>
+<li><strong><em>Surprise:</em></strong> Was the arbitration clause
+<strong><em>hidden</em></strong>? The court didn’t discuss the surprise
+question in detail but it seems to reject the Countrywide’s claim that,
+“The contract was written <strong><em>in plain
+language</em></strong>.”</li>
+<li>One way that California’s hostility to arbitration clauses has
+distorted unconscionability doctrine is by changing what constitutes
+procedural unconscionability. <u>Today, in California, any form contract
+that is offered on a take-it-or-leave-it basis is going to be treated as
+having at least some degree of procedural unconscionability. This means
+that the <strong><em>vast majority of consumer and employment
+contracts</em></strong> have, are going to be procedurally
+unconscionable </u> so that the question of unconscionability and
+setting aside the term will turn solely on whether the contract is
+sufficiently unconscionable in a substantive sense.</li>
+</ul></li>
+<li><u>Substantive unconscionability:</u> Judge Pregerson focuses on the
+question of whether the terms of the agreement, “<em>Are so one-sided as
+to shock the conscience.</em>” He finds three ways in which they are
+substantively unconscionable.
+<ul>
+<li>First, the arbitration clause only applies to the sorts of claims
+and employee like Ferguson might bring against Countrywide,
+discrimination or harassment, tort claims, but the clause leaves
+Countrywide free to go to court for the sorts of claims that it might
+bring against Ferguson, violations of intellectual property or
+unauthorized disclosure of trade secrets.</li>
+<li>Second, the contract forces Ferguson to bear a significant portion
+of the costs of arbitration. <u>An earlier California Supreme Court
+decision had held that mandatory arbitration clauses in employment
+contracts could only be enforceable if the cost to the employee for
+arbitration was no more than the cost of going to court.</u> Splitting
+the arbitration fees with the employee by itself can be substantively
+unconscionable. The court found that Countrywide’s fees to be
+substantially unconscionable because they might be higher than employee
+would pay in going to court.</li>
+<li>Third, the provisions of the contract that <strong><em>limit
+discovery</em></strong> in a way that disproportionately disadvantages
+Ferguson was found to be substantively unconscionable. Countrywide, as
+the employer, likely has access to all sorts of information about what
+happened without needing discovery, while Ferguson needs discovery to
+have any information at all.</li>
+<li>These three one-sided aspects of the arbitration provisions seem to
+Judge Pregerson like an intentional attempt by Countrywide to bias the
+arbitration process in its own favor, and so he ruled that the whole
+arbitration clause was unconscionable and therefore unenforceable.</li>
+<li>However, the court’s analysis of substantive unconscionability is
+hard to understand, except as an expression of judicial hostility toward
+enforcement of arbitration agreements, possibly especially when they are
+being used to deny an employee from having her day in court concerning
+the civil rights claim. <u><strong><em>Many individual provisions of the
+contract are by themselves one-sided. </em></strong></u></li>
+</ul></li>
+</ul>
+</div>
+
+
+
+</div>
+</div>
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+<script>
+$(document).ready(function ()  {
+
+    // temporarily add toc-ignore selector to headers for the consistency with Pandoc
+    $('.unlisted.unnumbered').addClass('toc-ignore')
+
+    // move toc-ignore selectors from section div to header
+    $('div.section.toc-ignore')
+        .removeClass('toc-ignore')
+        .children('h1,h2,h3,h4,h5').addClass('toc-ignore');
+
+    // establish options
+    var options = {
+      selectors: "h1,h2,h3,h4,h5",
+      theme: "bootstrap3",
+      context: '.toc-content',
+      hashGenerator: function (text) {
+        return text.replace(/[.\\/?&!#<>]/g, '').replace(/\s/g, '_');
+      },
+      ignoreSelector: ".toc-ignore",
+      scrollTo: 0
+    };
+    options.showAndHide = true;
+    options.smoothScroll = true;
+
+    // tocify
+    var toc = $("#TOC").tocify(options).data("toc-tocify");
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>

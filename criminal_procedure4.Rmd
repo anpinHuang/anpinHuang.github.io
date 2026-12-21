@@ -82,4 +82,4 @@ You don't need to measure if the suspect's free will was overborne, because the 
 * "The officers are told by the manuals that the "*principal psychological factor contributing to a successful interrogation is privacy -- being alone with the person under interrogation*.""
 * "It is obvious that such an interrogation environment is created for no purpose other than to subjugate the individual to the will of his examiner. This atmosphere carries its own badge of intimidation. To be sure, this is not physical intimidation, but it is equally destructive of human dignity." 
 * "The current practice of incommunicado interrogation is ***at odds with one of our Nation's most cherished principles -- that the individual may not be compelled to incriminate himself***."
-* "Unless adequate protective devices are employed to dispel the compulsion inherent in custodial surroundings, no statement obtained from the defendant can truly be the product of his free choice."
+* "Unless adequate protective devices are employed to dispel the compulsion inherent in custodial surroundings, no statement obtained from the defendant can ***truly be the product of his free choice***."

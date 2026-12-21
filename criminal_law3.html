@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>Homocide &amp; the Allocation Chute</title>
+
+<script src="site_libs/header-attrs-2.24/header-attrs.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/bootstrap.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="site_libs/jqueryui-1.13.2/jquery-ui.min.js"></script>
+<link href="site_libs/tocify-1.9.1/jquery.tocify.css" rel="stylesheet" />
+<script src="site_libs/tocify-1.9.1/jquery.tocify.js"></script>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<link href="site_libs/highlightjs-9.12.0/default.css" rel="stylesheet" />
+<script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DH9DRW0BMM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-DH9DRW0BMM');
+</script>
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LLS7JTFH7K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LLS7JTFH7K');
+</script>
+
+<style>
+h3 {
+  color: #FF8250;
+  font-weight: bold;
+}
+
+/* TOC styling */
+#TOC .tocify-header.level3 {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #FF8250;
+}
+
+#TOC .tocify-header.level4 {
+  font-size: 0.1em;
+  font-weight: normal;
+  color: #666666;
+}
+
+</style>
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+<style type="text/css">code{white-space: pre;}</style>
+<script type="text/javascript">
+if (window.hljs) {
+  hljs.configure({languages: []});
+  hljs.initHighlightingOnLoad();
+  if (document.readyState && document.readyState === "complete") {
+    window.setTimeout(function() { hljs.initHighlighting(); }, 0);
+  }
+}
+</script>
+
+
+
+
+
+
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+<style type="text/css">
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #adb5bd;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script type="text/javascript">
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
+
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+<style type="text/css">
+
+#TOC {
+  margin: 25px 0px 20px 0px;
+}
+@media (max-width: 768px) {
+#TOC {
+  position: relative;
+  width: 100%;
+}
+}
+
+@media print {
+.toc-content {
+  /* see https://github.com/w3c/csswg-drafts/issues/4434 */
+  float: right;
+}
+}
+
+.toc-content {
+  padding-left: 30px;
+  padding-right: 40px;
+}
+
+div.main-container {
+  max-width: 1200px;
+}
+
+div.tocify {
+  width: 20%;
+  max-width: 260px;
+  max-height: 85%;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  div.tocify {
+    width: 25%;
+  }
+}
+
+@media (max-width: 767px) {
+  div.tocify {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+.tocify ul, .tocify li {
+  line-height: 20px;
+}
+
+.tocify-subheader .tocify-item {
+  font-size: 0.90em;
+}
+
+.tocify .list-group-item {
+  border-radius: 0px;
+}
+
+
+</style>
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+<!-- setup 3col/9col grid for toc_float and main content  -->
+<div class="row">
+<div class="col-xs-12 col-sm-4 col-md-3">
+<div id="TOC" class="tocify">
+</div>
+</div>
+
+<div class="toc-content col-xs-12 col-sm-8 col-md-9">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html">Ben Huang</a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li>
+  <a href="index.html">Home</a>
+</li>
+<li>
+  <a href="about.html">About me</a>
+</li>
+<li>
+  <a href="econometrics.html">Econometrics</a>
+</li>
+<li>
+  <a href="dataScienceML.html">Data Science</a>
+</li>
+<li>
+  <a href="Finance.html">Financial Math &amp; Credit Models</a>
+</li>
+<li>
+  <a href="Programming.html">Programming</a>
+</li>
+<li>
+  <a href="Law.html">Law</a>
+</li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+
+<div id="header">
+
+
+
+<h1 class="title toc-ignore">Homocide &amp; the Allocation Chute</h1>
+
+</div>
+
+
+<div id="first-degree-murder" class="section level3">
+<h3><u><em>First Degree Murder</em></u></h3>
+<ul>
+<li><strong><em>Specific Intent</em></strong> to kill:
+<strong><em>Premeditation and Deliberation</em></strong></li>
+<li>A cold blooded murder with a “Cool Mind”. The defendant didn’t just
+intend to kill. They thought about it, weigh their options, consider the
+consequences and then consciously and deliberately decided to
+proceed.</li>
+<li>Time alone isn’t the deciding factor to determine if there was
+premeditation. The state must prove that
+<ul>
+<li>the defendant actually weighed the decision to kill</li>
+<li>The mind must be clear enough to comprehend the nature of the
+act</li>
+</ul></li>
+<li>Anderson factor (form California)
+<ul>
+<li><strong>planning activity</strong> - anything prior to the killing
+that shows a design to take a life? e.g. grabbibg a specific weapon out
+of a drawer</li>
+<li><strong>motive</strong> - pre-existing reason to want this person
+dead beyond just the immediate argument?</li>
+<li><strong>manner of killing</strong> - was it so particular that it
+implies a preconceived design? e.g. execution style shot to the back of
+the head strongly suggests deliberation</li>
+</ul></li>
+<li><strong><em>Felony Murder Rule</em></strong>
+<ul>
+<li>shortcut to 1st degree murder without specific intent to kill</li>
+<li>if a death <u><strong><em>occurs</em></strong></u> during the
+commission of an <u><strong><em>inherently dangerous
+felony</em></strong></u>, the law artificially takes the intent to
+commit that felony and transfers it to the death
+<ul>
+<li>Burglary</li>
+<li>Arson</li>
+<li>Robbery</li>
+<li>Rape</li>
+<li>Kidnapping</li>
+</ul></li>
+<li>The law dictates that if you choose to cross the line and engage in
+a violent, inherently dangerous felony like an armed robbery, you are
+creating a chaotic highly volatile zone of extreme danger so you are
+responsible for whatever happens in that zone.</li>
+<li>The law uses your intent to commit the robbery as a complete legal
+substitute for the intent to kill.</li>
+<li>Agency theory (majority):
+<ul>
+<li>if a police officer or a victim fires the fatal shot to the felon,
+the other felons are NOT liable for that death because the shooter
+wasn’t their agent.</li>
+</ul></li>
+<li>Proximate cause theory (minority):
+<ul>
+<li>the felons set the dangerous chain of events in motion, they are
+liable for any death approximately results even if a police officer
+shoots a bystander or a co-felon.</li>
+</ul></li>
+</ul></li>
+</ul>
+</div>
+<div id="state-v.-guthrie-1995---cool-mind-can-take-just-seconds"
+class="section level3">
+<h3>State v. Guthrie (1995) - “Cool Mind” Can Take Just Seconds</h3>
+</div>
+<div id="people-v.-anderson-1968" class="section level3">
+<h3>People v. Anderson (1968)</h3>
+</div>
+<div id="second-degree-murder" class="section level3">
+<h3><u><em>Second Degree Murder</em></u></h3>
+<ul>
+<li>Described with words like:
+<ul>
+<li><strong><em>Depraved heart</em></strong> murder</li>
+<li><strong><em>Extreme Indifference</em></strong> to human life</li>
+<li>Total lack of social utility</li>
+<li>Extreme subjective recklessness that basically borders on
+certainty</li>
+</ul></li>
+<li>acting with such a grotesque blinding disregard for the value of
+human life that the law says we are treating your indifference as a
+morally equivalent to intentionally pulling a trigger</li>
+<li>e.g. firing a rifle at a train (though not specifically aiming
+anyone)
+<ul>
+<li>why it is not just recklessness? recklessness is consciously
+disregarding a substantial risk.</li>
+</ul></li>
+</ul>
+</div>
+<div id="berry-v.-superior-court-1989" class="section level3">
+<h3>Berry v. Superior Court (1989)</h3>
+</div>
+<div id="voluntary-manslaughter" class="section level3">
+<h3><u><em>Voluntary Manslaughter</em></u></h3>
+<ul>
+<li>the defendant DID intend to kill the victim
+<ul>
+<li>but why it’s not a murder?</li>
+<li>because of <strong><em>adequate provocation</em></strong>, the law
+drops the charge from murder down to manslaughter (mitigate from 2nd
+degree murder to voluntary manslaughter)</li>
+<li>the law recognizes the human nature that we are at our core
+emotional creatures</li>
+<li>it recognizes that the malice of murder was temporarily displaced by
+raw, <strong><em>uncontrollable passion</em></strong>.</li>
+</ul></li>
+<li>Common law traditionally recognizes below as objectively adequate
+provocation:
+<ul>
+<li>extreme assault or battery (BH: why it’s not self-defense?)</li>
+<li>mutual combat and sudden quarrel</li>
+<li>illegal arrest</li>
+<li>injury or serious abuse of a close relative of the defendent’s</li>
+<li>discovering of spouse in the act of adultery</li>
+</ul></li>
+<li>The cooling off period:
+<ul>
+<li></li>
+</ul></li>
+<li>The doctrine of rekindling:</li>
+</ul>
+</div>
+<div
+id="state-v.-faulkner-1984-maryland---imperfect-self-defense-as-migitant"
+class="section level3">
+<h3>State v. Faulkner (1984, Maryland) - <u>Imperfect self defense</u>
+as migitant</h3>
+<p>Imperfect self defense as mitigant to dowmgrade from murder to
+voluntary manslaughter.</p>
+<p><u>Situation</u>:</p>
+<p>Clear part:</p>
+<ul>
+<li>During the early evening hours of September 15, 1981, Jimmy Emanuel
+became embroiled in an argument with a young male outside of a Baltimore
+City bar.</li>
+<li>Shortly after Rickey broke up this argument, Jimmy began to argue
+with another person. Faulkner approached Jimmy and joined in the
+argument. That much is clear.</li>
+</ul>
+<p>Not so clear part - what immediately followed given the confusing and
+conflicting trial testimony of witnesses</p>
+<ul>
+<li>who started it?
+<ul>
+<li>According to Jimmy, Faulkner intervened without any encouragement or
+invitation by Jimmy.</li>
+<li>Faulkner, however, claimed that Jimmy directed an insulting remark
+to him. This argument quickly escalated into a fight between Jimmy and
+Faulkner.</li>
+</ul></li>
+<li>who started the lethal force?
+<ul>
+<li>At trial, Jimmy claimed that after he swung and kicked at Faulkner,
+Faulkner produced a handgun, placed it directly in Jimmy’s face, and
+pulled the trigger. The weapon, however, misfired.</li>
+<li>Faulkner disputed this account, arguing that Jimmy was the first
+participant to resort to lethal force. In support of his contention,
+Faulkner testified that he knew that Jimmy carried a knife and that
+someone in the crowd had yelled that Jimmy in fact had a knife. Indeed,
+Jimmy conceded at trial that at the time of this imbroglio he had an
+open pocket knife in his back pocket. Based upon these perceptions,
+Faulkner contended that he believed that Jimmy was approaching him with
+a knife with the intent to inflict death or serious bodily harm, in
+response to which Faulkner produced the handgun and began firing.
+Faulkner shot Rickey Emanuel twice in the chest as Rickey tried to push
+his brother from the handgun’s line of fire.</li>
+</ul></li>
+</ul>
+<p><u>Ruling</u>:</p>
+<ul>
+<li>“Logically, a defendant who commits a homicide while
+<u><strong><em>honestly, though unreasonably</em></strong>, believing
+that he is threatened with death or serious bodily harm</u>, does
+<strong><em>NOT act with malice</em></strong>.”</li>
+<li>“<strong><em>Absent malice he cannot be convicted of
+murder</em></strong>. Nevertheless, because the killing was committed
+without justification or excuse, the defendant is not entitled to full
+exoneration.”</li>
+<li>Based on these facts, the jury evidently concluded that a reasonable
+person would not have believed Jimmy to be so armed by virtue of the
+jury’s rejection of the perfect self defense theory.</li>
+<li>Whether the jury would have concluded that Faulkner had a
+<strong><em>subjectively honest but objectively unreasonable
+belief</em></strong> that he was in deadly peril is an open question
+that the jury never had an opportunity to answer.</li>
+<li>In sum, Faulkner produced evidence <strong><em>sufficient to
+generate a jury issue as to whether he had a subjectively honest but
+objectively unreasonable belief</em></strong> that he was in imminent
+danger of death or serious bodily injury, and the trial court should
+have granted his requested instruction on imperfect self defense.</li>
+</ul>
+</div>
+<div
+id="girouard-v.-state-1991---words-alone-do-not-constitute-adequate-provocation"
+class="section level3">
+<h3>Girouard v. State (1991) - Words alone do NOT constitute adequate
+provocation</h3>
+<p><u>Situation</u>:</p>
+<ul>
+<li><p>Petitioner argues that</p>
+<p>“manslaughter is a catchall for homicides which are criminal but that
+lack the malice essential for a conviction of murder. Steven argues that
+the trial judge did find provocation (although he held it inadequate to
+mitigate murder) and that the categories of provocation adequate to
+mitigate should be broadened to include factual situations such as this
+one.”</p></li>
+<li><p>The State counters by stating that</p>
+<p>“although there is no finite list of legally adequate provocations,
+the common law has developed to a point at which it may be said there
+are some concededly provocative acts that society is not prepared to
+recognize as reasonable. <strong><em>Words spoken by the victim, no
+matter how abusive or taunting, fall into a category society should not
+accept as adequate provocation</em></strong>. According to the State, if
+abusive words alone could mitigate murder to manslaughter, nearly every
+domestic argument ending in the death of one party could be mitigated to
+manslaughter.”</p></li>
+</ul>
+<p><u>Ruling</u>:</p>
+<ul>
+<li>Voluntary manslaughter has been defined as “<u>an
+<strong><em>intentional homicide</em></strong>, done in a
+<strong><em>sudden heat of passion</em></strong>, caused by adequate
+provocation, before there has been a reasonable opportunity for the
+passion to cool</u>”. Those acts mitigate homicide to manslaughter
+because they create passion in the defendant and are <u>not considered
+the product of free will</u>.</li>
+<li>whether the taunting words uttered by Joyce were enough to inflame
+the passion of a reasonable man so that that man would be sufficiently
+infuriated so as to strike out in hot-blooded blind passion to kill her.
+Although we agree with the trial judge that there was needless
+provocation by Joyce, we also agree with him that the provocation was
+not adequate to mitigate second degree murder to voluntary
+manslaughter.</li>
+<li>Most recently, in <em>Sims v. State</em>, we held that “[i]nsulting
+words or gestures, no matter how opprobrious, do not amount to an
+affray, and standing alone, do not constitute adequate provocation.”
+That case involved the flinging of <strong><em>racial
+slurs</em></strong> and derogatory comments by the victim at the
+defendant. That conduct did not constitute adequate provocation.</li>
+<li>The court in <em>Lang</em> did note, however, that words can
+constitute adequate provocation if they are accompanied by conduct
+indicating a present intention and ability to cause the defendant bodily
+harm. Id. Clearly, no such conduct was exhibited by Joyce in this
+case.</li>
+<li><em>Perkins</em> on <em>Criminal Law</em> states that it is “<u>with
+remarkable uniformity that even words generally regarded as ‘fighting
+words’ in the community <strong><em>have no recognition as adequate
+provocation</em></strong> in the eyes of the law.” It is noted that mere
+words or gestures, however offensive, insulting, or abusive they may be,
+are not, according to the great weight of authority, adequate to reduce
+a homicide, although committed in a passion provoked by them, from
+murder to manslaughter, especially when the homicide was intentionally
+committed with a deadly weapon</u>.</li>
+<li>We perceive no reason for a holding in favor of those who find the
+easiest way to end a domestic dispute is by killing the offending
+spouse.</li>
+<li>We will leave to another day the possibility of expansion of the
+categories of adequate provocation to mitigate murder to manslaughter.
+The facts of this case do not warrant the broadening of the categories
+recognized thus far.(BH: not saying we shouldn’t broadening the adequate
+provocation, but not by this)</li>
+</ul>
+</div>
+<div id="involuntary-manslaughter" class="section level3">
+<h3><u><em>Involuntary Manslaughter</em></u></h3>
+<ul>
+<li>There is NO intend to kill at all</li>
+</ul>
+</div>
+<div id="commonwealth-v.-welansky-1944" class="section level3">
+<h3>Commonwealth v. Welansky (1944)</h3>
+</div>
+
+
+
+</div>
+</div>
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+<script>
+$(document).ready(function ()  {
+
+    // temporarily add toc-ignore selector to headers for the consistency with Pandoc
+    $('.unlisted.unnumbered').addClass('toc-ignore')
+
+    // move toc-ignore selectors from section div to header
+    $('div.section.toc-ignore')
+        .removeClass('toc-ignore')
+        .children('h1,h2,h3,h4,h5').addClass('toc-ignore');
+
+    // establish options
+    var options = {
+      selectors: "h1,h2,h3,h4,h5",
+      theme: "bootstrap3",
+      context: '.toc-content',
+      hashGenerator: function (text) {
+        return text.replace(/[.\\/?&!#<>]/g, '').replace(/\s/g, '_');
+      },
+      ignoreSelector: ".toc-ignore",
+      scrollTo: 0
+    };
+    options.showAndHide = true;
+    options.smoothScroll = true;
+
+    // tocify
+    var toc = $("#TOC").tocify(options).data("toc-tocify");
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>

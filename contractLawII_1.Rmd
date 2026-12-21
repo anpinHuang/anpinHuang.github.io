@@ -1,0 +1,57 @@
+---
+title: "Capacity to Contract"
+output:
+  pdf_document:
+    toc: yes
+    toc_depth: '5'
+  html_document:
+    toc: yes
+    toc_depth: 5
+    toc_float:
+      collapsed: yes
+      smooth_scroll: yes
+    includes:
+      in_header: GA_Script.html
+bibliography: references.bib
+link-citations: yes
+---
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*Restatement §14*
+</div> 
+
+"Unless the statute provides otherwise, a natural person has the capacity to incur <u>***only voidable contractual duties***</u> until the beginning of the day before the person's eighteenth birthday."
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*Restatement §15 *
+</div> 
+
+(1) A person incurs only voidable contractual duties by entering into a transaction if by reason of mental illness or defect
+    a. he is unable to understand in a reasonable manner the nature and consequences of the transaction, or
+    b. he is unable to act in reasonable manner in relation to the transaction and <u>***the other party has reason to know***</u> of his condition 
+(2) Where the contract is made on fair terms and the other party is without knowledge of the mental illness or defect, the power of avoidance
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*Restatement (Second) §16 Intoxication (and Other Drug-Induced Incapacitation)*
+</div> 
+
+
+Reason to know?
+
+* The defense of infancy may be available even though the other party has no reason to suspect he was contracting with a minor. 
+* But the defense of mental incompetence focuses upon both the condition of the party seeking to avoid the contract and what the other party had reason to know. 
+
+### Infancy - Davis v. Clelland
+
+
+<u>Situation: </u>
+
+* the defendant sold a car to a minor after crashing the car into a telephone pole. 
+* The minor sought to rescind the transaction and get his money back.
+
+<u>Ruling: </u>
+
+* The court ruling for the minor "*Those who deal with a minor must do so charged with the knowledge of the controlling principle of law which, as here, may work some injustice in individual cases but affords, in general, the <u>**protection of minors**</u> against their own improvidence at a time when they are presumed to be incapable of protecting themselves.*" 
+
+<u>Summary: </u>
+

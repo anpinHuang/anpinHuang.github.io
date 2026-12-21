@@ -18,10 +18,49 @@ link-citations: yes
 
 Very different from Tort law, we are talking about taking away someone's freedom, putting someone behind bars.
 
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+MPC 2.02 (1)
+</div>
 
+Minimum Requirements of Culpability.  Except as provided in Section 2.05, a person is ***not guilty of an offense unless*** he acted purposely, knowingly, recklessly or negligently, as the law may require, with respect to each material element of the offense.
 
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+MPC 2.02 (2)
+</div>
 
+Kinds of Culpability Defined.
 
+a. <u>***Purposely***</u>.  A person acts purposely with respect to a material element of an offense when:
+  
+    i. if the element involves the nature of his conduct or a result thereof, it is his ***conscious object*** to engage in conduct of that nature or to cause such a result; ***and***
+    ii. if the element involves the attendant circumstances, he is aware of the existence of such circumstances or he believes or hopes that they exist.
+
+b. <u>***Knowingly***</u>.  A person acts knowingly with respect to a material element of an offense when:
+
+    i. if the element involves the nature of his conduct or the attendant circumstances, he is aware that his conduct is of that nature or that such circumstances exist; and
+    ii.if the element involves a result of his conduct, <u>he is aware that it is ***practically certain that his conduct will cause such a result***</u>.
+
+c. <u>***Recklessly***</u>.  A person acts recklessly with respect to a material element of an offense when he ***consciously disregards a substantial and unjustifiable risk*** that the material element exists or will result from his conduct.  The risk must be of such a nature and degree that, considering the nature and purpose of the actor’s conduct and the circumstances known to him, its disregard involves a ***gross deviation*** from the standard of conduct that a law-abiding person would observe in the actor’s situation.
+
+d. <u>***Negligently***</u>.  A person acts negligently with respect to a material element of an offense when he ***should be aware of a substantial and unjustifiable risk*** that the material element exists or will result from his conduct.  The risk must be of such a nature and degree that the actor’s failure to perceive it, considering the nature and purpose of his conduct and the circumstances known to him, involves a ***gross deviation*** from the standard of care that a ***reasonable person would observe*** in the actor’s situation.
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+MPC 2.02 (3)
+</div>
+
+Culpability Required Unless Otherwise Provided.  When the culpability sufficient to establish a material element of an offense is not prescribed by law, such element is established if a person acts purposely, knowingly or recklessly with respect thereto.
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+MPC 2.02 (4)
+</div>
+
+Prescribed Culpability Requirement Applies ***to All Material Elements***.  When the law defining an offense prescribes the kind of culpability that is sufficient for the commission of an offense, without distinguishing among the material elements thereof, <u>such provision shall ***apply to all the material elements of the offense***, unless a contrary purpose plainly appears</u>.
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+MPC 2.02 (7)
+</div>
+
+Requirement of Knowledge Satisfied by Knowledge of High Probability.  When knowledge of the existence of a particular fact is an element of an offense, such knowledge is established if a person is ***aware of a high probability*** of its existence, unless he actually believes that it does not exist.
 
 ### Under Common Law
 
@@ -52,9 +91,109 @@ Replace 80+ archaic terms and scrapped the specific versus general intent bucket
 All 3 things need to be proved:
 
 * conduct
-* circumstance
+* circumstance = background fact that exists in the universe at the time of the action which transforms a perfectly legal act into a criminal one
 * result
 
+For example, a statue that makes it a crime to knowingly drive a vehicle while your license is suspended, resulting in injury to a pedestrian.
 
+* conduct = physical act of driving the car
+* circumstance = driving a car is legal, but the circumstance of your license being suspended makes the conduct illegal
+* result = physical injury to the pedestrian
+
+-->
+
+* The defendant knowingly drive a car is not enough to be convicted
+* MPC requires to prove the mental state for each element independently*[MPC 2.02 (4)]*
+  * if the defense attorney prove that the defendant had no idea the license is suspended, then they win
+  
+MPC set default rules when the statue is silent on the mental state. The prosecution must prove that the defendant acted ***at least recklessly*** regarding every material element. *[MPC 2.02 (3)]*
+
+
+Minimum Requirements of Culpability:
+
+* Purposely
+  * goal oriented predator
+  * e.g. a contract assassin who meticulously plans a hit, tracks the target,....and pulls the trigger to eliminate that human being
+  * the death of the victim is NOT a tragic side effect, NOT a collateral damage
+  * the death of the victim is the specific driving goal of the entire enterprise
+* Knowingly
+  * ***practically certain*** or highly probable that their conduct will cause that specific result.
+  * You might not want the result to happen, you might even hope the result does NOT happen, but if you proceed with the action while practically certain that the result will occur, it is acting knowingly.
+  * Simply aware of a risk exists, even a serious one, it is NOT practically certain. Knowledge requires an exceptionally high probability. [*MPC 2.02 (7)*]
+  * For example, aware of a 5% chance of a ricochet hitting someone is NOT knowingly.
+  * I knew something bad might happen != I was practically certain it would
+  * Exception (a controversial one): Willful Blindness doctrine
+* Recklessly
+  * ***Consciously disregards*** - implies a requirement of ***subjective awareness of the risk***, acknowledge it, and then affirmatively choose to roll the dice anyway.
+  * if you don't even know the risk, you cannot be doing it recklessly.
+  * is the risk ***substantial***?
+    * e.g. firing a lethal weapon indoors during the commission of a violent felony is substantial
+  * is the risk ***unjustifiable***?
+    * e.g. she wasn't firing a gun at the ceiling to stop a terrorist, she was firing it to rob the bank
+  * is it ***gross deviation*** from what a law-abiding person would do?
+* Negligently
+  * This is a monumental shift from all the above that it ***lacks the subjective mind***. We were talking about how criminal law is different from tort that
+    * tort: about objective, reasonable person
+    * criminal law: about the subjective mind
+  * but why is THIS a crime not a civil lawsuit?
+    * it is indeed controversial that we are borrowing tort's external objective standard
+    * but the critical difference lies within the word "gross"
+      * civil tort - ordinary carelessness
+      * criminal negligence - gross deviation from reasonable person would do
+  * <u>***the difference between Recklessly or Negligently can mean difference between 10 years in prison and probation.***</u>
+
+### Strict Liability
+
+* A true strict liability crime, the mens reu does NOT need to exist. The prosecutor does not have to prove you acted purposely, knowingly, recklessly, or even you were grossly negligent. 
+* heavily debated, and philosophically troubling in criminal law
+* Apply to 2 primary domain
+  * <u>public welfare offenses</u>
+    * utilitarian philosophy
+    * e.g. doesn't care about how careful you were, if you sold tainted milk, you are guilty
+    * why send a farmer to jail when they did everything perfectly right and an accident occurred? Legal scholars have fought over it for decades
+    * The law recognizes that in a modern industrialized society, certain industries pose a uniquely catastrophic risk to the public. We are talking about mass scale of potential har like mass food poisoning, explosive chemical manufacturing, or toxic waste disposal.
+    * The message from the state is - you do not have to be a dairy farmer, but if you choose to profit from selling mass produced food to vulnerable citizens, you guarantee it's safety with your personal liberty.
+  * <u>statutory rape</u>
+    * In a strict liability jurisdiction, if an adult engages in sexual conduct with someone who is under the statutory age of consent, the adult's mental state regarding the victim's age is irrelevant.
+
+### Mistake of Fact Defense
+
+If you walk out the restaurant, instead of searching for your own umbrella you brought, you just randomly pick any one (probably with different color). You are genuinely wrong about the ownership. In fact, you have no idea whose umbrella you just took.
+
+* you did NOT knowingly taking someone's umbrella
+* but you recklessly taking someone's umbrella. You consciously disregarded the substantial and unjustifiable risk that you might be taking someone else's property.
+
+so depending on the jurisdiction, you might or might not be charged with a crime (e.g. does it need recklessly or knowingly to be a crime when taking others property).
+
+### Insanity Defense - M'Naghten vs. MPC
+
+Under M'Naghten (England 1843), defense has to prove that at the exact time the physical act
+
+* due to a severe disease of the mind, the defendant literally did not know the nature and quality of the act they were doing
+* OR if they did know what they were doing, they had no idea that it was wrong
+* --> stricter --> incredible rare
+
+Under MPC, defense has to prove that at the exact time the physical act
+
+* as a result of mental disease or defect, they ***lacked substantial capacity*** either to appreciate the criminality or wrongfulness of their conduct
+  * by "substantial capacity" we move away from Common Law's 100% cognitive blackout to be legally insane
+* OR to conform their conduct to the requirements of the law
+  * they might know it's wrong/illegal
+  * BUT a profound mental disease destroys their willpower to physically prevents them from stopping their own actions
+* --> broader standard
+
+
+### Concurrence
+
+The physical criminal act (Actus Reus) and the required criminal intent (Mens Reu) must exist at the exact same time. Examples of broken timeline
+
+* someone forms an intent on Monday, completely abandons the plan and regrets it on Tuesday, and then accidentally commits the physical act on Wednesday.
+* OR in reverse. someone accidentally hits a pedestrian, realizes who it is, and then retroactively forms a guilty mind to hide the body
+
+### Causation
+
+If you shoot someone purposely and they are rushed to the hospital in critical condition, but a rogue psychopathic doctor ***intentionally*** (not accident) unplugs their life support just to watch them die for unrelated reasons. The doctor's ***intervening malicious acts*** sever the thread of causation.
+
+--> you might be guilty of attempted murder, but your initial actus reus was not the legal cause of the deaths.
 
 

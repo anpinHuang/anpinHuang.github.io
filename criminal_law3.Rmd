@@ -1,0 +1,141 @@
+---
+title: "Homocide & the Allocation Chute"
+output:
+  pdf_document:
+    toc: yes
+    toc_depth: '5'
+  html_document:
+    toc: yes
+    toc_depth: 5
+    toc_float:
+      collapsed: yes
+      smooth_scroll: yes
+    includes:
+      in_header: GA_Script.html
+bibliography: references.bib
+link-citations: yes
+---
+
+### <u>*First Degree Murder*</u>
+
+* ***Specific Intent*** to kill: ***Premeditation and Deliberation***
+* A cold blooded murder with a "Cool Mind". The defendant didn't just intend to kill. They thought about it, weigh their options, consider the consequences and then consciously and deliberately decided to proceed.
+* Time alone isn't the deciding factor to determine if there was premeditation. The state must prove that
+  * the defendant actually weighed the decision to kill
+  * The mind must be clear enough to comprehend the nature of the act
+* Anderson factor (form California)
+  * **planning activity** - anything prior to the killing that shows a design to take a life? e.g. grabbibg a specific weapon out of a drawer
+  * **motive** - pre-existing reason to want this person dead beyond just the immediate argument?
+  * **manner of killing** - was it so particular that it implies a preconceived design? e.g. execution style shot to the back of the head strongly suggests deliberation
+* ***Felony Murder Rule***
+  * shortcut to 1st degree murder without specific intent to kill
+  * if a death <u>***occurs***</u> during the commission of an <u>***inherently dangerous felony***</u>, the law artificially takes the intent to commit that felony and transfers it to the death
+    * Burglary
+    * Arson
+    * Robbery
+    * Rape
+    * Kidnapping
+  * The law dictates that if you choose to cross the line and engage in a violent, inherently dangerous felony like an armed robbery, you are creating a chaotic highly volatile zone of extreme danger so you are responsible for whatever happens in that zone.
+  * The law uses your intent to commit the robbery as a complete legal substitute for the intent to kill.
+  * Agency theory (majority): 
+    * if a police officer or a victim fires the fatal shot to the felon, the other felons are NOT liable for that death because the shooter wasn't their agent. 
+  * Proximate cause theory (minority):
+    * the felons set the dangerous chain of events in motion, they are liable for any death approximately results even if a police officer shoots a bystander or a co-felon.
+
+
+### State v. Guthrie (1995) - "Cool Mind" Can Take Just Seconds
+
+
+### People v. Anderson (1968)
+
+
+
+### <u>*Second Degree Murder*</u>
+
+* Described with words like:
+  * ***Depraved heart*** murder
+  * ***Extreme Indifference*** to human life
+  * Total lack of social utility
+  * Extreme subjective recklessness that basically borders on certainty
+* acting with such a grotesque blinding disregard for the value of human life that the law says we are treating your indifference as a morally equivalent to intentionally pulling a trigger
+* e.g. firing a rifle at a train (though not specifically aiming anyone)
+  * why it is not just recklessness? recklessness is consciously disregarding a substantial risk.
+
+### Berry v. Superior Court (1989)
+
+
+### <u>*Voluntary Manslaughter*</u>
+
+* the defendant DID intend to kill the victim
+  * but why it's not a murder?
+  * because of ***adequate provocation***, the law drops the charge from murder down to manslaughter (mitigate from 2nd degree murder to voluntary manslaughter)
+  * the law recognizes the human nature that we are at our core emotional creatures
+  * it recognizes that the malice of murder was temporarily displaced by raw, ***uncontrollable passion***.
+* Common law traditionally recognizes below as objectively adequate provocation:
+  * extreme assault or battery (BH: why it's not self-defense?)
+  * mutual combat and sudden quarrel
+  * illegal arrest
+  * injury or serious abuse of a close relative of the defendent’s
+  * discovering of spouse in the act of adultery
+* The cooling off period:
+  * 
+* The doctrine of rekindling:
+
+### State v. Faulkner (1984, Maryland) - <u>Imperfect self defense</u> as migitant
+
+Imperfect self defense as mitigant to dowmgrade from murder to voluntary manslaughter.
+
+<u>Situation</u>: 
+
+Clear part:
+
+* During the early evening hours of September 15, 1981, Jimmy Emanuel became embroiled in an argument with a young male outside of a Baltimore City bar.
+* Shortly after Rickey broke up this argument, Jimmy began to argue with another person. Faulkner approached Jimmy and joined in the argument. That much is clear.
+
+Not so clear part - what immediately followed given the confusing and conflicting trial testimony of witnesses
+
+* who started it? 
+  * According to Jimmy, Faulkner intervened without any encouragement or invitation by Jimmy. 
+  * Faulkner, however, claimed that Jimmy directed an insulting remark to him. This argument quickly escalated into a fight between Jimmy and Faulkner.
+  
+* who started the lethal force?
+  * At trial, Jimmy claimed that after he swung and kicked at Faulkner, Faulkner produced a handgun, placed it directly in Jimmy’s face, and pulled the trigger. The weapon, however, misfired.
+  * Faulkner disputed this account, arguing that Jimmy was the first participant to resort to lethal force. In support of his contention, Faulkner testified that he knew that Jimmy carried a knife and that someone in the crowd had yelled that Jimmy in fact had a knife. Indeed, Jimmy conceded at trial that at the time of this imbroglio he had an open pocket knife in his back pocket. Based upon these perceptions, Faulkner contended that he believed that Jimmy was approaching him with a knife with the intent to inflict death or serious bodily harm, in response to which Faulkner produced the handgun and began firing. Faulkner shot Rickey Emanuel twice in the chest as Rickey tried to push his brother from the handgun’s line of fire.
+
+
+<u>Ruling</u>:
+
+* "Logically, a defendant who commits a homicide while <u>***honestly, though unreasonably***, believing that he is threatened with death or serious bodily harm</u>, does ***NOT act with malice***." 
+* "***Absent malice he cannot be convicted of murder***. Nevertheless, because the killing was committed without justification or excuse, the defendant is not entitled to full exoneration. "
+* Based on these facts, the jury evidently concluded that a reasonable person would not have believed Jimmy to be so armed by virtue of the jury’s rejection of the perfect self defense theory. 
+* Whether the jury would have concluded that Faulkner had a ***subjectively honest but objectively unreasonable belief*** that he was in deadly peril is an open question that the jury never had an opportunity to answer.
+* In sum, Faulkner produced evidence ***sufficient to generate a jury issue as to whether he had a subjectively honest but objectively unreasonable belief*** that he was in imminent danger of death or serious bodily injury, and the trial court should have granted his requested instruction on imperfect self defense.
+  
+### Girouard v. State (1991) - Words alone do NOT constitute adequate provocation
+
+<u>Situation</u>: 
+
+* Petitioner argues that
+
+    "manslaughter is a catchall for homicides which are criminal but that lack the malice essential for a conviction of murder. Steven argues that the trial judge did find provocation (although he held it inadequate to mitigate murder) and that the categories of provocation adequate to mitigate should be broadened to include factual situations such as this one."
+* The State counters by stating that 
+
+    "although there is no finite list of legally adequate provocations, the common law has developed to a point at which it may be said there are some concededly provocative acts that society is not prepared to recognize as reasonable. ***Words spoken by the victim, no matter how abusive or taunting, fall into a category society should not accept as adequate provocation***. According to the State, if abusive words alone could mitigate murder to manslaughter, nearly every domestic argument ending in the death of one party could be mitigated to manslaughter."
+
+<u>Ruling</u>:
+
+* Voluntary manslaughter has been defined as “<u>an ***intentional homicide***, done in a ***sudden heat of passion***, caused by adequate provocation, before there has been a reasonable opportunity for the passion to cool</u>”. Those acts mitigate homicide to manslaughter because they create passion in the defendant and are <u>not considered the product of free will</u>. 
+* whether the taunting words uttered by Joyce were enough to inflame the passion of a reasonable man so that that man would be sufficiently infuriated so as to strike out in hot-blooded blind passion to kill her. Although we agree with the trial judge that there was needless provocation by Joyce, we also agree with him that the provocation was not adequate to mitigate second degree murder to voluntary manslaughter.
+* Most recently, in *Sims v. State*,  we held that “[i]nsulting words or gestures, no matter how opprobrious, do not amount to an affray, and standing alone, do not constitute adequate provocation.” That case involved the flinging of ***racial slurs*** and derogatory comments by the victim at the defendant. That conduct did not constitute adequate provocation.
+* The court in *Lang* did note, however, that words can constitute adequate provocation if they are accompanied by conduct indicating a present intention and ability to cause the defendant bodily harm. Id. Clearly, no such conduct was exhibited by Joyce in this case. 
+* *Perkins* on *Criminal Law* states that it is “<u>with remarkable uniformity that even words generally regarded as ‘fighting words’ in the community ***have no recognition as adequate provocation*** in the eyes of the law.” It is noted that mere words or gestures, however offensive, insulting, or abusive they may be, are not, according to the great weight of authority, adequate to reduce a homicide, although committed in a passion provoked by them, from murder to manslaughter, especially when the homicide was intentionally committed with a deadly weapon</u>.
+* We perceive no reason for a holding in favor of those who find the easiest way to end a domestic dispute is by killing the offending spouse.
+* We will leave to another day the possibility of expansion of the categories of adequate provocation to mitigate murder to manslaughter. The facts of this case do not warrant the broadening of the categories recognized thus far.(BH: not saying we shouldn't broadening the adequate provocation, but not by this)
+
+### <u>*Involuntary Manslaughter*</u>
+
+* There is NO intend to kill at all
+
+### Commonwealth v. Welansky (1944)
+
+

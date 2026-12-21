@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>Duty of Good Faith</title>
+
+<script src="site_libs/header-attrs-2.24/header-attrs.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/bootstrap.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="site_libs/jqueryui-1.13.2/jquery-ui.min.js"></script>
+<link href="site_libs/tocify-1.9.1/jquery.tocify.css" rel="stylesheet" />
+<script src="site_libs/tocify-1.9.1/jquery.tocify.js"></script>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<link href="site_libs/highlightjs-9.12.0/default.css" rel="stylesheet" />
+<script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DH9DRW0BMM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-DH9DRW0BMM');
+</script>
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LLS7JTFH7K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LLS7JTFH7K');
+</script>
+
+<style>
+h3 {
+  color: #FF8250;
+  font-weight: bold;
+}
+
+/* TOC styling */
+#TOC .tocify-header.level3 {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #FF8250;
+}
+
+#TOC .tocify-header.level4 {
+  font-size: 0.1em;
+  font-weight: normal;
+  color: #666666;
+}
+
+</style>
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+<style type="text/css">code{white-space: pre;}</style>
+<script type="text/javascript">
+if (window.hljs) {
+  hljs.configure({languages: []});
+  hljs.initHighlightingOnLoad();
+  if (document.readyState && document.readyState === "complete") {
+    window.setTimeout(function() { hljs.initHighlighting(); }, 0);
+  }
+}
+</script>
+
+
+
+
+
+
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+<style type="text/css">
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #adb5bd;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script type="text/javascript">
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
+
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+<style type="text/css">
+
+#TOC {
+  margin: 25px 0px 20px 0px;
+}
+@media (max-width: 768px) {
+#TOC {
+  position: relative;
+  width: 100%;
+}
+}
+
+@media print {
+.toc-content {
+  /* see https://github.com/w3c/csswg-drafts/issues/4434 */
+  float: right;
+}
+}
+
+.toc-content {
+  padding-left: 30px;
+  padding-right: 40px;
+}
+
+div.main-container {
+  max-width: 1200px;
+}
+
+div.tocify {
+  width: 20%;
+  max-width: 260px;
+  max-height: 85%;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  div.tocify {
+    width: 25%;
+  }
+}
+
+@media (max-width: 767px) {
+  div.tocify {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+.tocify ul, .tocify li {
+  line-height: 20px;
+}
+
+.tocify-subheader .tocify-item {
+  font-size: 0.90em;
+}
+
+.tocify .list-group-item {
+  border-radius: 0px;
+}
+
+
+</style>
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+<!-- setup 3col/9col grid for toc_float and main content  -->
+<div class="row">
+<div class="col-xs-12 col-sm-4 col-md-3">
+<div id="TOC" class="tocify">
+</div>
+</div>
+
+<div class="toc-content col-xs-12 col-sm-8 col-md-9">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html">Ben Huang</a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li>
+  <a href="index.html">Home</a>
+</li>
+<li>
+  <a href="about.html">About me</a>
+</li>
+<li>
+  <a href="econometrics.html">Econometrics</a>
+</li>
+<li>
+  <a href="dataScienceML.html">Data Science</a>
+</li>
+<li>
+  <a href="Finance.html">Financial Math &amp; Credit Models</a>
+</li>
+<li>
+  <a href="Programming.html">Programming</a>
+</li>
+<li>
+  <a href="Law.html">Law</a>
+</li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+
+<div id="header">
+
+
+
+<h1 class="title toc-ignore">Duty of Good Faith</h1>
+
+</div>
+
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>Restatement (Second) §§ 174-177</em>:</p>
+</div>
+<p>every contract imposes upon each party a duty of good faith and fair
+dealing in its performance and its enforcement.</p>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>UCC CC § 1-304</em></p>
+</div>
+<p>Obligation of Good Faith: Every contract or duty within the Uniform
+Commercial Code imposes an obligation of good faith in its performance
+and enforcement</p>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>UCC CC § 2-103(b)</em>:</p>
+</div>
+<p>“Good faith” in the merchant means <strong>honesty in fact</strong>
+and the observance of reasonable commercial standards of fair dealing in
+the trade.</p>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>UCC § 2-306 </em></p>
+</div>
+<ol style="list-style-type: decimal">
+<li>A term which measures the quantity by the output of the seller or
+the requirements of the buyer means such actual output or requirements
+as may occur in good faith, except that no quantity unreasonably
+disproportionate to any stated estimated … may be tendered or
+demanded.</li>
+<li>A lawful agreement by either the seller or the buyer for the
+exclusive dealing in the kind of goods concerned imposes unless
+otherwise agreed an obligation by the seller to use best efforts to
+supply the goods and by the buyer to use best efforts to promote their
+sale.</li>
+</ol>
+<div id="unreleased-escrow-centronics-corp.-v.-genicom-corp"
+class="section level3">
+<h3>“Unreleased Escrow” Centronics Corp. v. Genicom Corp</h3>
+</div>
+<div id="market-street-associates-limited-prtnership-v.-dale-frey"
+class="section level3">
+<h3>Market Street Associates Limited Prtnership v. Dale Frey</h3>
+<ul>
+<li>Formation stage: “duty is minimized” - maybe just honesty</li>
+<li>Performance and Enforcement stage - duty is heightened because of
+changed circumstances greater reliance</li>
+<li>Equivalent to finding default conditions
+<ul>
+<li>The concept of the duty of good faith like the concept of fiduciary
+duty is a stab at approximating the terms the parties would have
+negotiated had they foreseen the circumstances that have given rise to
+their dispute</li>
+</ul></li>
+<li>Halfway - This duty is ,as it were, between a fiduciary duty (the
+duty of utmost good faith) and the duty merely to refrain from active
+fraud.</li>
+<li>Did Market Street Beach Its Duty of Good Faith?
+<ul>
+<li>“[Market Street and the Trust] want to minimize the costs of
+[contractual] performance. To the extent that a doctrine of good faith
+designed to do this by reducing defensive expenditures is a reasonable
+measure to this end, interpolating it into the contract advances the
+parties’ joint goal.”</li>
+<li>Sharp Dealing</li>
+</ul></li>
+<li>Summary
+<ul>
+<li>Good faith: implied duty not to intentionally take advantage of the
+other party’s ignorance of terms.</li>
+<li>Good faith requirements in the performance of a contract help
+prevent opportunistic and inefficient behavior.</li>
+</ul></li>
+</ul>
+</div>
+<div
+id="at-will-contract-termination---elaine-zapatha-v.-dairy-mart-inc."
+class="section level3">
+<h3>“At-will Contract Termination” - Elaine Zapatha v. Dairy Mart,
+Inc.</h3>
+<p><u> <em>Situation:</em> </u></p>
+<ul>
+<li>Zapatha purchased a franchise from the defendant, Dairy Mart, an
+operator of a chain of franchise convenience stores.</li>
+<li>Zapatha relied on representations by Dairy Mart that the franchise
+business would be his own, stable and secure.</li>
+<li>The franchise agreement allowed either party to terminate without
+cause on 90 days written notice.</li>
+<li>When plaintiff refused to sign a new agreement modifying the terms
+of the franchise, defendants sent written notice that the franchise was
+terminating.</li>
+<li>Zapatha sued, claiming that Dairy Mart’s termination was dishonest
+and in bad faith.</li>
+</ul>
+<p><u> <em>Central Issue &amp; Ruling:</em> </u></p>
+<p>Was Dairy Mart’s arbitrary termination of its franchise agreement
+with Zapatha invalid because of bad faith?</p>
+<ul>
+<li>The court found that the franchise agreement was not terminated in
+bad faith.</li>
+<li>The court turned to the UCC as adopted by Massachusetts which says
+that good faith requires among merchants
+<ul>
+<li>“<em>Honesty and fact</em>”, and</li>
+<li>“the observance of <u><strong><em>reasonable commercial standards of
+fair dealing</em></strong></u> in the trade.”</li>
+<li>The honesty and fact requirement of good faith is a bit redundant
+with fraud, so most of the action in these cases will be about whether
+there was an observance of reasonable commercial standards at fair
+dealing</li>
+</ul></li>
+<li>Holding:
+<ul>
+<li>“<em>There was no evidence that Dairy Mart failed to observe
+reasonable commercial standards of fair dealing in the trade in
+terminating the agreement</em>” and, although the termination “<em>may
+have been arbitrary, it was not dishonest.</em>”</li>
+<li>The legislature “has not adopted limitations on the right to
+terminate all franchise agreements in general.”</li>
+</ul></li>
+</ul>
+<p><u> <em>What is Bad Faith:</em> </u></p>
+<p>If terminating because the franchisee refuses to modify the franchise
+on terms more favorable to the franchisor is not a bad faith, what
+is?</p>
+<ul>
+<li>Any of these reasons might have been bad faith
+<ul>
+<li>franchisor <strong><em>discriminated</em></strong> against a
+minority franchisee, or</li>
+<li>termination was in <strong><em>retaliation</em></strong> because the
+franchisee had reported salmonella in the ice cream to state health
+authorities, or</li>
+<li>the purpose of the termination was to capture a thriving franchise
+for the benefit of the president’s brother-in-law.</li>
+</ul></li>
+<li>Federal and state statutes have increasingly regulated the power to
+terminate a franchise relationship.
+<ul>
+<li>One example is the Automobile Dealers Day in Court Act, which
+provides that a dealer may sue an automobile manufacturer for damages
+“<em>By reason of the failure of said automobile manufacturers to act in
+good faith in terminating, canceling, or not renewing the franchise with
+said dealer.</em>”</li>
+</ul></li>
+</ul>
+<p>Termination clauses are also relevant for <u><strong><em>at-will
+employees</em></strong></u>.</p>
+<ul>
+<li>For more than a century, American courts firmly adhered to the view
+that an employment contract of no fixed duration was terminable at-will.
+This means that an employee could quit or be fired <u><strong><em>for
+any reason, good or bad or even no reason at all</em></strong></u>.</li>
+<li><u><strong><em>In recent years</em></strong></u>, both judges and
+legislatures have significantly limited employers’ powers to discharge
+employees.
+<ul>
+<li>Legislatures have adopted statutory protections and</li>
+<li>judges have developed common law limitations on the ability of
+employers to fire employees at-will, especially limiting the ability to
+fire for bad reason.</li>
+<li>An employer will be liable if the employee terminates for a variety
+of bad reasons <u><em>including race and gender
+discrimination</em></u>.</li>
+</ul></li>
+<li>Tort Law allows a cause of action for wrongful discharge based on
+making the employee making public policy claims from being a
+whistleblower.</li>
+</ul>
+</div>
+<div id="good-faith-output---fred-feld-v.-henry-s.-levy-sons-inc."
+class="section level3">
+<h3>“Good Faith Output” - Fred Feld v. Henry S. Levy &amp; Sons,
+Inc.</h3>
+<ul>
+<li>Output and Requirements Contracts:
+<ul>
+<li><strong>Output contract</strong>: Buyer agrees to purchase all that
+seller makes.</li>
+<li><strong>Requirement contract</strong>: Seller agrees to make all
+that buyer needs.</li>
+<li>–&gt; note that only one side has discretion over another party</li>
+</ul></li>
+<li>Summary
+<ul>
+<li>In output and requirement contracts, the party with discretion over
+the quantity must act in good faith and stay reasonably close to
+estimates.</li>
+<li>if they have an exclusive deal, a party must use best efforts to
+secure business for the other party.</li>
+</ul></li>
+</ul>
+</div>
+
+
+
+</div>
+</div>
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+<script>
+$(document).ready(function ()  {
+
+    // temporarily add toc-ignore selector to headers for the consistency with Pandoc
+    $('.unlisted.unnumbered').addClass('toc-ignore')
+
+    // move toc-ignore selectors from section div to header
+    $('div.section.toc-ignore')
+        .removeClass('toc-ignore')
+        .children('h1,h2,h3,h4,h5').addClass('toc-ignore');
+
+    // establish options
+    var options = {
+      selectors: "h1,h2,h3,h4,h5",
+      theme: "bootstrap3",
+      context: '.toc-content',
+      hashGenerator: function (text) {
+        return text.replace(/[.\\/?&!#<>]/g, '').replace(/\s/g, '_');
+      },
+      ignoreSelector: ".toc-ignore",
+      scrollTo: 0
+    };
+    options.showAndHide = true;
+    options.smoothScroll = true;
+
+    // tocify
+    var toc = $("#TOC").tocify(options).data("toc-tocify");
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>

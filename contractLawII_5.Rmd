@@ -1,0 +1,132 @@
+---
+title: "Unconscionability"
+output:
+  pdf_document:
+    toc: yes
+    toc_depth: '5'
+  html_document:
+    toc: yes
+    toc_depth: 5
+    toc_float:
+      collapsed: yes
+      smooth_scroll: yes
+    includes:
+      in_header: GA_Script.html
+bibliography: references.bib
+link-citations: yes
+---
+
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*Court of Chancery in 1750*
+</div> 
+
+  * "unconscientious" bargain as one "such as no man in his senses and not under delusion would make on the one hand, and as no honest and fair man would accept on the other."
+
+    --> professor note: "Some bargains are so substantively unconscionable that <u>***there must have been some procedural defect in their formation***</u>. One of the parties must have been not in his senses or under delusion or somehow tricked into the contract. "
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*UCC 2-302. Unconscionable contract or Clause*
+</div> 
+
+(1) If the court as a matter of law finds the contract or any clause of the contract to have been <u>***unconscionable at the time it was made***</u> the court may refuse to enforce the contract, or it may enforce the remainder of the contract without the unconscionable clause, or it may so limit the application of any unconscionable clause as to avoid any unconscionable result.
+
+    --> professor note: "This language, unconscionable at the time it was made, makes clear that the doctrine is a <u>***formation defense to be judged at the time of a contract formation***</u>, as opposed to the impracticability defense that we'll study later, that often concerns impracticability or impossibility that arises after the contract is formed"
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*Contracts of Adhesion*
+</div> 
+
+* Standard form contracts presented on a take-it-or-leave-it basis are often referred to as "contracts of adhesion".
+  * <u>***California courts*** have taken the lead in holding that a contract of adhesion is ***always procedurally unconscionable***</u>.The unconscionability question in California then boils down to whether the bargain is sufficiently unconscionable from a substantive standpoint to warrant non enforcement.
+* However, notwithstanding California's position, Contracts of adhesion are generally enforceable.
+  * Thus, while the phrase "contract of adhesion" has a pejorative overtone, it's important to keep in mind that most adhesive contracts will be judicially enforced. 
+  * --> Merely arguing that your client signed a standardized contract, A contract of adhesion that was presented on a take-it-or-leave-it basis, <u>***will not normally be sufficient***</u> to avoid the finding of an enforceable agreement.
+  * If this were not the case, internet commerce would be dead because virtually all internet purchases come via click-it-or-leave-it contract she offers.
+
+
+***Procedural unconscionability:*** 
+
+how - how the contract is negotiated, does one party has more bargaining power over the other?
+
+***Substantive unconscionability:*** 
+
+what - whether the resulting terms were substantively one-sided or unfair
+
+### "Substantive Unconscionability" - Fleet v. U.S. Consumer Council
+
+<u> *Situation:* </u>
+
+* The defendant United States Consumer Counsel represented that it would be able to help consumers facing the loss of their homes through foreclosure. 
+* In fact, the USCC simply charge consumers for referring them to attorneys when free referrals were available to these consumers through their state bar associations. 
+* The plaintiff Fleet was a consumer who had paid defendant for this service. Fleet brought this consumer class action suit against USCC in the instant court, the Federal District Court for the Eastern District of Pennsylvania and the court found the USCC's practices were unconscionable.
+
+<u> *Central Issue & Ruling:* </u>
+
+Did USCC's practice of charging ill-informed consumers for a simple service that could be freely obtained elsewhere violate New Jersey's UDAP statute? 
+
+The court held that it did. The court first notes that unconscionability is hard to define but states that its purpose is to <u>establish a broad business ethic</u>.
+
+Among other factors, the court will consider whether:
+
+* "*the price grossly exceeded the price at which similar ... services were readily obtainable in similar transactions by like consumers.*"
+* "*the professional seller is seeking the trade of those most subject to exploitation.*"
+
+The court found that:
+
+* "*Goods sold have little or no value to the consumer for the purposes for which she was persuaded to buy them,*" and
+* "*The consumers who turned to USCC for help were financially troubled and distraught.*"
+  * The court noted that unconscionability is more likely to be applicable when a professional seller is seeking to the trade of those most subject to exploitation, the uneducated, the inexperienced and people of low incomes. 
+  * Applying this asymmetry to the case at hand, the Court observed the consumers who turn to USCC for help were financially troubled and distraught. Some were unemployed or disabled. Many were facing the loss of their homes through foreclosure. 
+  * These factors were indicative of imposition. They had nothing to do with what the contract said the substantive terms but it helped explain <u>***how these unfair terms came about***</u>. 
+
+<u> *Summary:* </u>
+
+* under the unconscionability doctrine, a contract will not be enforced if its terms are seriously unfair to one of the parties. 
+* However, such substantive unfairness is not usually enough to set aside a contract. The complaining party must also demonstrate some flaw in the bargaining process that allowed the unfair terms to arise.
+
+
+### "One Sided Arbitration" Ferguson v. Countrywide Credit Industries, Inc
+
+<u> *Situation:* </u>
+
+* Misty Ferguson was an employee of Countrywide. 
+* When she began working there, she signed a contract which included a provision mandating that certain types of disputes between her and Countrywide would be arbitrated rather than going to court. 
+* She later filed a lawsuit in court for sexual harassment against Countrywide and her manager Leo Deleon. 
+When Countrywide tried to force Ferguson to go to arbitration, 
+* the court refused to enforce the arbitration clause finding it to be unconscionable
+
+<u> *What is Arbitration:* </u>
+
+* A neutral 3rd party looks at the evidence, hears argument, and makes a decision.
+* The decision is binding on the parties and cannot be appealed.
+* How the arbitration works is determined by the contract between the parties
+* Some state courts have been skeptical about the impartiality of arbitrators and the fairness of the arbitration process, but Congress in 1925 passed the <u>*Federal Arbitration Act (FAA)*</u> to ensure that courts would enforce arbitration agreements unless those agreements were unenforceable because of some generally applicable state contract law doctrine. 
+* Under the *FAA*, a state cannot carve out special rules limiting enforcement of arbitration agreements.Those agreements can only be set aside for reasons that might also render other types of agreements unenforceable. 
+
+
+<u> *California's Hostility against Arbitration:*</u> (BH: and so do I. The day in court is a civil human right that should not be contracted around, just like you can't sell your kidney) 
+
+* Notwithstanding the FAA, some state courts have remained hostile to the enforcement of arbitration clause, so much so that states like California have been willing to distort their generally applicable law in order to reduce enforceability of arbitration agreements. 
+* Under California law, to find an arbitration clause unconscionable, the judge must find both procedural unconscionability and substantive unconscionability,
+* but the precise mix of these two elements can vary. "*The more substantively impressive the contract term, the less evidence of procedural unconscionability is required to come to the conclusion that the term is unenforceable.*"
+* In two recent cases, the United States Supreme Court has overturned California law about the unconscionability of arbitration clauses. 
+  * AT&T Mobility versus Concepcion in 2011, and 
+  * American Express versus Italian Colors in 2013. 
+  * Both of these cases dealt with provisions preventing class arbitration, the arbitration equivalent of class action lawsuits, and in both cases, the US Supreme Court overturned California decisions to say that arbitration clauses were valid and enforceable. 
+  * The US Supreme Court, in a sense understands that states like California are manipulating unconscionability law to end-run the FAA, and these two sovereigns can be seen as in a struggle over arbitration enforceability.
+
+<u> *Ruling:*</u> 
+
+* the court finds both procedural and substantive unconscionability and so the arbitration clause is unenforceable. 
+* <u>Procedural unconscionability:</u> The court looks at two factors to determine procedural unconscionability, which is about the fairness of the process by which the parties arrived at the contract. 
+  * ***Oppression:*** Did the parties have unequal bargaining power? Was there actual meaningful negotiation between the parties? Did both parties have a choice? Here, Ferguson had no ability to bargain to vary the terms of the agreement. The contract was offered on a <u>***take-it-or-leave-it basis***</u>. 
+  * ***Surprise:*** Was the arbitration clause ***hidden***? The court didn't discuss the surprise question in detail but it seems to reject the Countrywide's claim that, "The contract was written ***in plain language***." 
+  * One way that California's hostility to arbitration clauses has distorted unconscionability doctrine is by changing what constitutes procedural unconscionability. <u>Today, in California, any form contract that is offered on a take-it-or-leave-it basis is going to be treated as having at least some degree of procedural unconscionability. This means that the ***vast majority of consumer and employment contracts*** have, are going to be procedurally unconscionable </u> so that the question of unconscionability and setting aside the term will turn solely on whether the contract is sufficiently unconscionable in a substantive sense. 
+* <u>Substantive unconscionability:</u> Judge Pregerson focuses on the question of whether the terms of the agreement, "*Are so one-sided as to shock the conscience.*" He finds three ways in which they are substantively unconscionable. 
+  * First, the arbitration clause only applies to the sorts of claims and employee like Ferguson might bring against Countrywide, discrimination or harassment, tort claims, but the clause leaves Countrywide free to go to court for the sorts of claims that it might bring against Ferguson, violations of intellectual property or unauthorized disclosure of trade secrets. 
+  * Second, the contract forces Ferguson to bear a significant portion of the costs of arbitration. <u>An earlier California Supreme Court decision had held that mandatory arbitration clauses in employment contracts could only be enforceable if the cost to the employee for arbitration was no more than the cost of going to court.</u> Splitting the arbitration fees with the employee by itself can be substantively unconscionable. The court found that Countrywide's fees to be substantially unconscionable because they might be higher than employee would pay in going to court. 
+  * Third, the provisions of the contract that ***limit discovery*** in a way that disproportionately disadvantages Ferguson was found to be substantively unconscionable. Countrywide, as the employer, likely has access to all sorts of information about what happened without needing discovery, while Ferguson needs discovery to have any information at all. 
+  * These three one-sided aspects of the arbitration provisions seem to Judge Pregerson like an intentional attempt by Countrywide to bias the arbitration process in its own favor, and so he ruled that the whole arbitration clause was unconscionable and therefore unenforceable.
+  * However, the court's analysis of substantive unconscionability is hard to understand, except as an expression of judicial hostility toward enforcement of arbitration agreements, possibly especially when they are being used to deny an employee from having her day in court concerning the civil rights claim. <u>***Many individual provisions of the contract are by themselves one-sided. ***</u>
+

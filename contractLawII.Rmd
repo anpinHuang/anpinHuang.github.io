@@ -89,13 +89,13 @@ A party bears the risk of a mistake when
 
 * What happens when both parties to a contract base their agreement to the contract on a mistaken understanding of the situation?
 
-  * Justice Morse: "A party who has given apparent consent to a contract ... may refuse to execute it...if the assent was founded, or the contract made, upon the mistake of a material fact...and this can be done when the mistake is mutual"
+  * Justice Morse: "*A party who has given apparent consent to a contract ... may refuse to execute it...if the assent was founded, or the contract made, upon the mistake of a **material fact**...and this can be done when the mistake is mutual*"
 * but what counts as a mistake of a material fact? 
   * "A difference of misapprehension as to the <u>***substance of the thing bargained for***</u>". 
   
       --> For Justice Morse the question of whether a cow is barren or not gets to the very core of the substance of what sort of creature Rose is.
   * NOT "a difference in some quality or accident, even though the mistake may have been the actuating motive to the purchaser ro sell" (e.g. how fast a horse can run)
-  * Justice Sherwood's descent: the plaintiffs, suspected all along that Rose wasn't barren. He bought her on the hope that she might turn out to be able to bear calves and give milk. On this view, at most, one of the parties was truly mistaken about Rose's condition.
+  * Justice Sherwood's descent: the plaintiffs, suspected all along that Rose wasn't barren. He bought her on the hope that she might turn out to be able to bear calves and give milk. ***On this view, at most, one of the parties was truly mistaken about Rose's condition***. --> BH: it's not really a "mutual mistake". Both of them is making a bet on the opposite side, one of them turned out to be the winner. I am with Sherwood.
   
 <u>*Summary:* </u>
 

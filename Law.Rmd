@@ -6,9 +6,36 @@ output:
        in_header: GA_Script.html
 ---
 
-#### Contract Law
+#### Contract Law I
 
 * [Contract Law I](contractLawI.html) 
+
+
+#### Contract Law II
+<u>Formation Defenses</u>
+
+* [Capacity to Contract](contractLawII_1.html) 
+* [Unilateral and Mutual Mistake](contractLawII_2.html) 
+* [Fraud](contractLawII_3.html) 
+* [Duress and Undue Influence](contractLawII_4.html) 
+* [Unconscionability](contractLawII_5.html) 
+* [Illegality](contractLawII_6.html) 
+
+<u>Content of the Deal</u>
+
+* [The Scope of the Obligation](contractLawII_7.html) 
+* [Interpretation](contractLawII_8.html) 
+* [Duty of Good Faith](contractLawII_9.html) 
+* [Warranties and Representations](contractLawII_10.html) 
+
+<u>Contract Performance</u>
+
+* [Express Conditions](contractLawII_11.html) 
+* [Excuse of Conditions](contractLawII_12.html) 
+* [Excuse for impracticibility](contractLawII_13.html) 
+
+<u>Remedies</u>
+
 * [Contract Law II](contractLawII.html) 
 
 #### Criminal Procedure
@@ -19,4 +46,8 @@ output:
 * [The Fifth Amendment - Privilege Against Self-Incrimination](criminal_procedure4.html) 
 
 #### Criminal Law
-* [The Mechanics of Actus Reus - The Voluntary Act Trigger](criminal_law1.html) 
+* [The Mechanics of *Actus Reus* - The Voluntary Act Trigger](criminal_law1.html) 
+* [The Mind in the Machine, *Mens Reu*](criminal_law2.html) 
+* [Homocide & the Allocation Chute](criminal_law3.html) 
+
+

@@ -1,0 +1,115 @@
+---
+title: "Duty of Good Faith"
+output:
+  pdf_document:
+    toc: yes
+    toc_depth: '5'
+  html_document:
+    toc: yes
+    toc_depth: 5
+    toc_float:
+      collapsed: yes
+      smooth_scroll: yes
+    includes:
+      in_header: GA_Script.html
+bibliography: references.bib
+link-citations: yes
+---
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*Restatement (Second) §§ 174-177*:
+</div>  
+
+every contract imposes upon each party a duty of good faith and fair dealing in its performance and its enforcement.
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*UCC CC § 1-304*
+</div>  
+
+Obligation of Good Faith: Every contract or duty within the Uniform Commercial Code imposes an obligation of good faith in its performance and enforcement
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*UCC CC § 2-103(b)*:
+</div>  
+
+"Good faith" in the merchant means **honesty in fact** and the observance of reasonable commercial standards of fair dealing in the trade.
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*UCC § 2-306 *
+</div>  
+1. A term which measures the quantity by the output of the seller or the requirements of the buyer means such actual output or requirements as may occur in good faith, except that no quantity unreasonably disproportionate to any stated estimated ... may be tendered or demanded.
+2. A lawful agreement by either the seller or the buyer for the exclusive dealing in the kind of goods concerned imposes unless otherwise agreed an obligation by the seller to use best efforts to supply the goods and by the buyer to use best efforts to promote their sale.
+
+### "Unreleased Escrow" Centronics Corp. v. Genicom Corp
+
+### Market Street Associates Limited Prtnership v. Dale Frey
+
+* Formation stage: "duty is minimized" - maybe just honesty
+* Performance and Enforcement stage - duty is heightened because of changed circumstances greater reliance
+* Equivalent to finding default conditions
+  * The concept of the duty of good faith like the concept of fiduciary duty is a stab at         approximating the terms the parties would have negotiated had they foreseen the               circumstances that have given rise to their dispute
+* Halfway - This duty is ,as it were, between a fiduciary duty (the duty of utmost good faith) and the duty merely to refrain from active fraud.
+* Did Market Street Beach Its Duty of Good Faith?
+  * "[Market Street and the Trust] want to minimize the costs of [contractual] performance. To the extent that a doctrine of good faith designed to do this by reducing defensive expenditures is a reasonable measure to this end, interpolating it into the contract advances the parties' joint goal."
+  * Sharp Dealing
+* Summary
+  * Good faith: implied duty not to intentionally take advantage of the other party's ignorance of terms.
+  * Good faith requirements in the performance of a contract help prevent opportunistic and inefficient behavior.
+
+
+
+### "At-will Contract Termination" - Elaine Zapatha v. Dairy Mart, Inc.
+
+<u> *Situation:* </u>
+
+* Zapatha purchased a franchise from the defendant, Dairy Mart, an operator of a chain of franchise convenience stores. 
+* Zapatha relied on representations by Dairy Mart that the franchise business would be his own, stable and secure. 
+* The franchise agreement allowed either party to terminate without cause on 90 days written notice. 
+* When plaintiff refused to sign a new agreement modifying the terms of the franchise, defendants sent written notice that the franchise was terminating. 
+* Zapatha sued, claiming that Dairy Mart's termination was dishonest and in bad faith.
+
+<u> *Central Issue & Ruling:* </u>
+
+Was Dairy Mart's arbitrary termination of its franchise agreement with Zapatha invalid because of bad faith? 
+
+* The court found that the franchise agreement was not terminated in bad faith.
+* The court turned to the UCC as adopted by Massachusetts which says that good faith requires among merchants 
+  * "*Honesty and fact*", and 
+  * "the observance of <u>***reasonable commercial standards of fair dealing***</u> in the trade." 
+  * The honesty and fact requirement of good faith is a bit redundant with fraud, so most of the action in these cases will be about whether there was an observance of reasonable commercial standards at fair dealing
+* Holding:
+  * "*There was no evidence that Dairy Mart failed to observe reasonable commercial standards of fair dealing in the trade in terminating the agreement*" and, although the termination "*may have been arbitrary, it was not dishonest.*"
+  * The legislature "has not adopted limitations on the right to terminate all franchise agreements in general."
+
+<u> *What is Bad Faith:* </u>
+
+If terminating because the franchisee refuses to modify the franchise on terms more favorable to the franchisor is not a bad faith, what is?
+
+* Any of these reasons might have been bad faith
+  * franchisor ***discriminated*** against a minority franchisee, or 
+  * termination was in ***retaliation*** because the franchisee had reported salmonella in the ice cream to state health authorities, or 
+  * the purpose of the termination was to capture a thriving franchise for the benefit of the president's brother-in-law. 
+* Federal and state statutes have increasingly regulated the power to terminate a franchise relationship. 
+  * One example is the Automobile Dealers Day in Court Act, which provides that a dealer may sue an automobile manufacturer for damages "*By reason of the failure of said automobile manufacturers to act in good faith in terminating, canceling, or not renewing the franchise with said dealer.*" 
+
+Termination clauses are also relevant for <u>***at-will employees***</u>. 
+
+* For more than a century, American courts firmly adhered to the view that an employment contract of no fixed duration was terminable at-will. This means that an employee could quit or be fired <u>***for any reason, good or bad or even no reason at all***</u>. 
+* <u>***In recent years***</u>, both judges and legislatures have significantly limited employers' powers to discharge employees. 
+  * Legislatures have adopted statutory protections and 
+  * judges have developed common law limitations on the ability of employers to fire employees at-will, especially limiting the ability to fire for bad reason. 
+  * An employer will be liable if the employee terminates for a variety of bad reasons <u>*including race and gender discrimination*</u>. 
+* Tort Law allows a cause of action for wrongful discharge based on making the employee making public policy claims from being a whistleblower. 
+
+### "Good Faith Output" - Fred Feld v. Henry S. Levy & Sons, Inc.
+
+* Output and Requirements Contracts:
+  * **Output contract**: Buyer agrees to purchase all that seller makes.
+  * **Requirement contract**: Seller agrees to make all that buyer needs.
+  * --> note that only one side has discretion over another party
+
+
+
+* Summary
+  * In output and requirement contracts, the party with discretion over the quantity must act in good faith and stay reasonably close to estimates.
+  * if they have an exclusive deal, a party must use best efforts to secure business for the other party.

@@ -1,0 +1,82 @@
+---
+title: "Illegality"
+output:
+  pdf_document:
+    toc: yes
+    toc_depth: '5'
+  html_document:
+    toc: yes
+    toc_depth: 5
+    toc_float:
+      collapsed: yes
+      smooth_scroll: yes
+    includes:
+      in_header: GA_Script.html
+bibliography: references.bib
+link-citations: yes
+---
+
+Why an illegal contract between A and B can be unenforeacable? 
+
+One important reason is because of the <u>***negative externalities***</u> of the agreement with regard to person Z. Formation defenses, can be seen as policing the revealed preference inference to make sure that the contract is value enhancing. Formation defenses, tend to render contracts voidable, when courts aren't confident that the agreement really is in the party's joint interest. But illegality doctrine sets aside contracts when the agreement may not be welfare enhancing because of <u>***net negative effects on people outside the contract***</u>. The illegality defense can thus, set aside contracts even when there is no defect in the bargaining process. Even if the parties manifest sufficient assent, courts can set aside the agreement if one of the promises exchanged is illegal or violates public policy.
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*Restatement (First) §512 *
+</div> 
+
+""*[a] bargain is illegal within the meaning of the Restatement of this Subject if either its formation or its performance is criminal, tortious, or otherwise opposed to public policy*"
+
+* As the comments to this section make clear an agreement could be illegal either because 
+  * the ***statute*** specifically prescribed the conduct which was the agreement subject or 
+  * because ***courts had determined***, that such agreements were opposed to public policy.
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*Restatement (First) §598 *
+</div> 
+
+"*A party to an illegal bargain can neither recover damages for breach thereof nor, by rescinding the bargain, recover the performance that he has rendered thereunder or its value.*"
+
+  * If you pay a scalper, for a ticket, when the sale is prohibited by law, courts under the first restatement standard, would normally not force the scalper to give you your money back.
+  * --> the comment provided justification for this effect is further <u>***deterrence***</u>. According to the comment, denied the plaintiffs in such cases recovery, court tends to diminish the number of illegal agreements. Ticket purchasers may be less likely to pay for tickets. If the law says the scalper can take the money and run. 
+  * The no restitution rule, help support the maxim of there being no honor among thieves. In fact, while most of the formation defenses try to police certain types of sharp dealing. Illegality is a circumstance where the law is trying to facilitate and foster opportunism in order to <u>***drive out illegal contracting***</u>.    
+  * There are ***limited exceptions*** to this no restitution rule. 
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*Restatement (Second) §178 *
+</div> 
+
+"*a promise or other term of agtreement is unenforceable on grounds of public policy if legislation provides that it is unenforeable or the interest in its enforcement is clearly outweighed in the circumstances by a public policy against the enforcement of its terms.*"
+
+Subsection two offers factors, in the interest of enforcing an agreement and subsection three, list factors weighing against enforcement:
+
+| For Enforcement | Against Enforcement |
+| --- | ---|
+| Parties' Justified Expectations | Strength of Public Policy in Question (manifested by legislation / judicial decisions) |
+| Resulting Forfeiture if Enforcement Were Denied | Likelihood that No Enforcement Furthers Public Policy in Question |
+| Any Special Public Interest in Enforcement | Seriousness / Deliberateness of Misconduct Involved | 
+|  | Connection Between Misconduct and Contractual Terms |
+
+professor note: The second restatement however, has introduced a more flexible (vs 1st restatement) balancing test on enforceability of illegal agreements. Courts have significantly more discretion to determine whether to enforce an agreement, ​even if it may violate public policy.
+
+### "Beer Bribe" - Siinar v. Le Roy
+
+<u> *Situation:* </u>
+
+* Sinnar a grocery store owner, applied to the Washington State Liquor Control Board for a license to sell beer. But his application was denied. 
+* He and Le Roy a friend of his agreed that he would pay Le Roy 450 dollars, so that Le Roy could get a city official Le Roy knew to secure Sinnar a license. * If this was unsuccessful, Le Roy would return the 450 dollars back to Sinnar. Sinnar did not get his license, and Le Roy did not return the bribe money. 
+* Sinnar sued to recover the funds, in the trial Le Roy did not raise an illegality defense. And the trial court found for Sinnar. An appeal to the state Supreme Court. Le Roy raised the defense of illegality. 
+
+<u> *Central Issues & Ruling:* </u>
+
+* the first question before the court was whether, illegality as a procedural matter, could be raised for the first time on appeal? 
+
+    * Usually parties are procedurally barred from raising defenses on appeal that were not pledged at the trial stage. But the court held not only that Le Roy could raise it, but also that the court could bring up illegality on its own, ***sua sponte***. "Illegality, if of a serious nature, need not be pleaded. If it appears in the evidence, the court of its own motion will deny relief to the plaintiff. The defendant cannot waive the defense, if he wishes to do so. Indeed, if the court suspects illegality, it may examine witnesses and develop facts not brought out by the parties and thereby establish illegality that precludes recovery by the plaintiff."
+    
+    * Professor note: Why the court resolved this issue where the court of its own motion can raise the question and decide the question of illegality? 
+
+    -> Probably because, illegality implicates the public interest to a far greater extent than other defenses that a defendant might raise in a contractual dispute. <u>***The negative externalities of illegality, mean the court shouldn't rely on private incentives of the parties to raise the defense.***</u>
+
+* It was clear that there was in fact illegality in this case. So the next question became whether, that fact would bar the plaintiff from recovery? 
+  * Not every instance of illegality, the court suggested would necessarily have the result of barring restitution. If however, the legality is not serious and neither public policy nor statute clearly requires denial relief, courts refuse to give effect to facts showing illegality, unless those facts are essential to establish a prima facie right of recovery or pleaded by the defendant.
+  * According to the court, the illegality at issue was of a serious nature and concerned a matter which is exclusively within the realm of public policy. Further, the evidence suggested that the parties planned on using only illegal means presumably, bribery of a city official to accomplish their aims. Therefore, the court asserted <u>***it would not knowingly aid in the furtherance of an illegal transaction, but will leave the parties where it finds them***</u>.
+

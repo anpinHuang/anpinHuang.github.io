@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>Unilateral and Mutual Mistake</title>
+
+<script src="site_libs/header-attrs-2.24/header-attrs.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/bootstrap.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="site_libs/jqueryui-1.13.2/jquery-ui.min.js"></script>
+<link href="site_libs/tocify-1.9.1/jquery.tocify.css" rel="stylesheet" />
+<script src="site_libs/tocify-1.9.1/jquery.tocify.js"></script>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<link href="site_libs/highlightjs-9.12.0/default.css" rel="stylesheet" />
+<script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DH9DRW0BMM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-DH9DRW0BMM');
+</script>
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LLS7JTFH7K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LLS7JTFH7K');
+</script>
+
+<style>
+h3 {
+  color: #FF8250;
+  font-weight: bold;
+}
+
+/* TOC styling */
+#TOC .tocify-header.level3 {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #FF8250;
+}
+
+#TOC .tocify-header.level4 {
+  font-size: 0.1em;
+  font-weight: normal;
+  color: #666666;
+}
+
+</style>
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+<style type="text/css">code{white-space: pre;}</style>
+<script type="text/javascript">
+if (window.hljs) {
+  hljs.configure({languages: []});
+  hljs.initHighlightingOnLoad();
+  if (document.readyState && document.readyState === "complete") {
+    window.setTimeout(function() { hljs.initHighlighting(); }, 0);
+  }
+}
+</script>
+
+
+
+
+
+
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+<style type="text/css">
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #adb5bd;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script type="text/javascript">
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
+
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+<style type="text/css">
+
+#TOC {
+  margin: 25px 0px 20px 0px;
+}
+@media (max-width: 768px) {
+#TOC {
+  position: relative;
+  width: 100%;
+}
+}
+
+@media print {
+.toc-content {
+  /* see https://github.com/w3c/csswg-drafts/issues/4434 */
+  float: right;
+}
+}
+
+.toc-content {
+  padding-left: 30px;
+  padding-right: 40px;
+}
+
+div.main-container {
+  max-width: 1200px;
+}
+
+div.tocify {
+  width: 20%;
+  max-width: 260px;
+  max-height: 85%;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  div.tocify {
+    width: 25%;
+  }
+}
+
+@media (max-width: 767px) {
+  div.tocify {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+.tocify ul, .tocify li {
+  line-height: 20px;
+}
+
+.tocify-subheader .tocify-item {
+  font-size: 0.90em;
+}
+
+.tocify .list-group-item {
+  border-radius: 0px;
+}
+
+
+</style>
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+<!-- setup 3col/9col grid for toc_float and main content  -->
+<div class="row">
+<div class="col-xs-12 col-sm-4 col-md-3">
+<div id="TOC" class="tocify">
+</div>
+</div>
+
+<div class="toc-content col-xs-12 col-sm-8 col-md-9">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html">Ben Huang</a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li>
+  <a href="index.html">Home</a>
+</li>
+<li>
+  <a href="about.html">About me</a>
+</li>
+<li>
+  <a href="econometrics.html">Econometrics</a>
+</li>
+<li>
+  <a href="dataScienceML.html">Data Science</a>
+</li>
+<li>
+  <a href="Finance.html">Financial Math &amp; Credit Models</a>
+</li>
+<li>
+  <a href="Programming.html">Programming</a>
+</li>
+<li>
+  <a href="Law.html">Law</a>
+</li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+
+<div id="header">
+
+
+
+<h1 class="title toc-ignore">Unilateral and Mutual Mistake</h1>
+
+</div>
+
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>Restatement § 152</em></p>
+</div>
+<p>“Where a mistake of both parties at the time a contract was made as
+to a <u><strong><em>basic assumption</em></strong></u> on which the
+contract was made has a <u><strong><em>material effect</em></strong></u>
+on the agreed exchange of performances, the contract is
+<u><strong><em>voidable</em></strong> by the adversely affected
+party</u> unless he bears the risk of the mistake under the rule stated
+in § 154.”</p>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>Restatement § 154 </em></p>
+</div>
+<p>A party bears the risk of a mistake when</p>
+<ol style="list-style-type: lower-alpha">
+<li>the risk is allocated to him by agreement of the parties OR</li>
+<li>he is aware, at the time the contract is made, that he has only
+limited knowledge with respect to facts to which the mistake relates but
+treats his limited knowledge as sufficient, OR</li>
+<li>the risk is allocated to him by the court on the ground that it is
+reasonable in the circumstances to do so.</li>
+</ol>
+<div id="mutual-mistake---pregnant-cow---sherwood-v.-walker"
+class="section level3">
+<h3>Mutual Mistake - “Pregnant Cow” - Sherwood v. Walker</h3>
+<p><u><em>Situation:</em> </u></p>
+<ul>
+<li>Mr. Sherwood was a banker, and he wanted to buy some cattle from
+Mr. Walker who imported inbred black Angus cattle.</li>
+<li>He went to one of Walker’s farms but didn’t like any of the cattle
+there. He then went to a second farm where he was told the cows were
+probably barren. And he decided to buy a cow named Rose the II of
+Aberlone.</li>
+<li>Sherwood called up Walker, and they agreed to a price that came to
+about $80 at $0.05 per pound. But when Sherwood went to pay for and pick
+up Rose, Walker refused to sell, because Rose had turned out to be
+pregnant.</li>
+<li>This is a suit for replevin, that is, Sherwood is claiming that
+Walker should be ordered by the court to give Sherwood his, namely Rose
+the II of Aberlone.</li>
+</ul>
+<p><u><em>Central Issue &amp; Ruling:</em> </u></p>
+<ul>
+<li><p>What happens when both parties to a contract base their agreement
+to the contract on a mistaken understanding of the situation?</p>
+<ul>
+<li>Justice Morse: “<em>A party who has given apparent consent to a
+contract … may refuse to execute it…if the assent was founded, or the
+contract made, upon the mistake of a <strong>material fact</strong>…and
+this can be done when the mistake is mutual</em>”</li>
+</ul></li>
+<li><p>but what counts as a mistake of a material fact?</p>
+<ul>
+<li><p>“A difference of misapprehension as to the
+<u><strong><em>substance of the thing bargained
+for</em></strong></u>”.</p>
+<p>–&gt; For Justice Morse the question of whether a cow is barren or
+not gets to the very core of the substance of what sort of creature Rose
+is.</p></li>
+<li><p>NOT “a difference in some quality or accident, even though the
+mistake may have been the actuating motive to the purchaser ro sell”
+(e.g. how fast a horse can run)</p></li>
+<li><p>Justice Sherwood’s descent: the plaintiffs, suspected all along
+that Rose wasn’t barren. He bought her on the hope that she might turn
+out to be able to bear calves and give milk. <strong><em>On this view,
+at most, one of the parties was truly mistaken about Rose’s
+condition</em></strong>. –&gt; BH: it’s not really a “mutual mistake”.
+Both of them is making a bet on the opposite side, one of them turned
+out to be the winner. I am with Sherwood.</p></li>
+</ul></li>
+</ul>
+<p><u><em>Summary:</em> </u></p>
+<ul>
+<li>When parties make a contract based on a material false assumption
+about the world, the party who came off worse because of the mistake may
+void the contract.</li>
+<li>restatement more clearly establish that the mutual mistake
+voidability is merely a <strong><em>default allocation of
+risks</em></strong> that can be contracted around by the parties
+themselves.</li>
+</ul>
+</div>
+<div id="mutual-mistake---lenawee-county-board-of-health-v.-messerly"
+class="section level3">
+<h3>Mutual Mistake - Lenawee County Board of Health v. Messerly</h3>
+<p><u><em>Situation:</em> </u></p>
+<ul>
+<li>Initial owner, Bloom, installed septic tank on the property without
+a permit and in violation of the Lenawee County Health Code</li>
+<li>Messerlys purchased the property as an <u><strong><em>income
+investment property</em></strong> </u></li>
+<li>Barneses bought property from Messerlys and then defaulted on the
+contract</li>
+<li>Barneses executed a quitclaim, conveying their interest back to the
+Messerlys</li>
+<li>Pickleses bought the land from Messerlys</li>
+<li>The provision in the contract includes: “Purchaser has examined this
+property and agrees to accept the same <u><strong><em>in its present
+condition</em></strong></u>. There are no other written or oral
+understandings”</li>
+<li>A few days later, the new owners, Pickleses discovered raw sewage
+seeping out of the ground</li>
+<li>Messerlys invoked the case of <strong><em>A&amp;M Development Co. v.
+Miller</em></strong>:
+<ul>
+<li>Mistakes that go to the <u><strong><em>value or
+quality</em></strong></u> of real estate are collateral to an
+agreement.</li>
+<li>Such mistakes, even if mutual, do not warrant rescission.</li>
+</ul></li>
+<li>Pickleses invoked the case of <strong><em>Sherwood v.
+Walker</em></strong>
+<ul>
+<li><p>Mutual mistake as to the <u><strong><em>essence of the
+consideration</em></strong></u> are not collateral to an agreement.</p>
+<p>–&gt; “The income producing capacity of the property in question and
+the property was uninhabitable. And therefore, unsuitable for
+residential use.”</p></li>
+<li><p>Such mistakes do warrant rescission.</p></li>
+</ul></li>
+</ul>
+<p><u><em>Central issue &amp; Ruling:</em> </u></p>
+<p>Is this mistake as to value/quality, or is it a mistake that
+<u><strong><em>materially affect the essence of the
+consideration</em></strong></u>?</p>
+<ul>
+<li><p>the mistake was about the quality and value of the land but the
+court found it was also simultaneously and materially affected the
+essence of the contractual consideration.</p></li>
+<li><p>“<em>The inexact and confusing distinction between contractual
+mistakes running to value and those touching the substance of
+considerations serves only as an impediment to a clear and helpful
+analysis for the equitable resolution of cases in which mistake is
+alleged and proven. Accordingly, the holdings of A&amp;M Land
+Development and Sherwood with respect to material or collateral nature
+of a mistake are limited to the facts of those cases.</em>”</p>
+<p>–&gt; This is a polite way for the Michigan Supreme Court to overrule
+<em>Sherwood and A&amp;M Land</em> or at least overrule it with regard
+to future disputes.</p></li>
+<li><p>Instead, the court looked to two provisions of the restatement of
+contracts. Section 152 of the restatement advises that, “<em>Where a
+mistake of both parties at the time a contract was made as to a basic
+assumption on which the contract was made has a material effect on the
+agreed exchange of performances, the contract is voidable by the
+adversely affected party.</em>”</p></li>
+<li><p>The court pointed to the <u><strong><em>as-is
+clause</em></strong></u> of the contract. Purchaser has examined the
+property and agrees to accept same in its present condition. This clause
+indicated the parties <u><strong><em>had allocated
+risk</em></strong></u> regarding the present condition of the land to
+the purchasers. Because of this, rescission based on mistake was not
+available to the purchasers.</p></li>
+</ul>
+<p><u><em>Summary:</em> </u></p>
+<ul>
+<li><strong>Rejection of Sherwood v. Walker </strong>: the court limit
+the holding of Sherwood v. Walker to the facts of that case. The court
+adopt the Restatement standard for mutual mistake.</li>
+<li><strong>Discretion of court</strong>: Rescission is an equitable
+remedy and courts NEED NOT grant it if justice doesn’t demand it. BH:
+This is awfully vague…</li>
+<li><strong>Assumption of risk</strong>: If there weren’t “as-is” clause
+in the contract, the judge might have favored the Pickleses.</li>
+</ul>
+</div>
+
+
+
+</div>
+</div>
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+<script>
+$(document).ready(function ()  {
+
+    // temporarily add toc-ignore selector to headers for the consistency with Pandoc
+    $('.unlisted.unnumbered').addClass('toc-ignore')
+
+    // move toc-ignore selectors from section div to header
+    $('div.section.toc-ignore')
+        .removeClass('toc-ignore')
+        .children('h1,h2,h3,h4,h5').addClass('toc-ignore');
+
+    // establish options
+    var options = {
+      selectors: "h1,h2,h3,h4,h5",
+      theme: "bootstrap3",
+      context: '.toc-content',
+      hashGenerator: function (text) {
+        return text.replace(/[.\\/?&!#<>]/g, '').replace(/\s/g, '_');
+      },
+      ignoreSelector: ".toc-ignore",
+      scrollTo: 0
+    };
+    options.showAndHide = true;
+    options.smoothScroll = true;
+
+    // tocify
+    var toc = $("#TOC").tocify(options).data("toc-tocify");
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>

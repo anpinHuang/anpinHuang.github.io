@@ -1,0 +1,1490 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>Excuse for impracticibility</title>
+
+<script src="site_libs/header-attrs-2.24/header-attrs.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/bootstrap.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="site_libs/jqueryui-1.13.2/jquery-ui.min.js"></script>
+<link href="site_libs/tocify-1.9.1/jquery.tocify.css" rel="stylesheet" />
+<script src="site_libs/tocify-1.9.1/jquery.tocify.js"></script>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<link href="site_libs/highlightjs-9.12.0/default.css" rel="stylesheet" />
+<script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DH9DRW0BMM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-DH9DRW0BMM');
+</script>
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LLS7JTFH7K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LLS7JTFH7K');
+</script>
+
+<style>
+h3 {
+  color: #FF8250;
+  font-weight: bold;
+}
+
+/* TOC styling */
+#TOC .tocify-header.level3 {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #FF8250;
+}
+
+#TOC .tocify-header.level4 {
+  font-size: 0.1em;
+  font-weight: normal;
+  color: #666666;
+}
+
+</style>
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+<style type="text/css">code{white-space: pre;}</style>
+<script type="text/javascript">
+if (window.hljs) {
+  hljs.configure({languages: []});
+  hljs.initHighlightingOnLoad();
+  if (document.readyState && document.readyState === "complete") {
+    window.setTimeout(function() { hljs.initHighlighting(); }, 0);
+  }
+}
+</script>
+
+
+
+
+
+
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+<style type="text/css">
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #adb5bd;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script type="text/javascript">
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
+
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+<style type="text/css">
+
+#TOC {
+  margin: 25px 0px 20px 0px;
+}
+@media (max-width: 768px) {
+#TOC {
+  position: relative;
+  width: 100%;
+}
+}
+
+@media print {
+.toc-content {
+  /* see https://github.com/w3c/csswg-drafts/issues/4434 */
+  float: right;
+}
+}
+
+.toc-content {
+  padding-left: 30px;
+  padding-right: 40px;
+}
+
+div.main-container {
+  max-width: 1200px;
+}
+
+div.tocify {
+  width: 20%;
+  max-width: 260px;
+  max-height: 85%;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  div.tocify {
+    width: 25%;
+  }
+}
+
+@media (max-width: 767px) {
+  div.tocify {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+.tocify ul, .tocify li {
+  line-height: 20px;
+}
+
+.tocify-subheader .tocify-item {
+  font-size: 0.90em;
+}
+
+.tocify .list-group-item {
+  border-radius: 0px;
+}
+
+
+</style>
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+<!-- setup 3col/9col grid for toc_float and main content  -->
+<div class="row">
+<div class="col-xs-12 col-sm-4 col-md-3">
+<div id="TOC" class="tocify">
+</div>
+</div>
+
+<div class="toc-content col-xs-12 col-sm-8 col-md-9">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html">Ben Huang</a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li>
+  <a href="index.html">Home</a>
+</li>
+<li>
+  <a href="about.html">About me</a>
+</li>
+<li>
+  <a href="econometrics.html">Econometrics</a>
+</li>
+<li>
+  <a href="dataScienceML.html">Data Science</a>
+</li>
+<li>
+  <a href="Finance.html">Financial Math &amp; Credit Models</a>
+</li>
+<li>
+  <a href="Programming.html">Programming</a>
+</li>
+<li>
+  <a href="Law.html">Law</a>
+</li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+
+<div id="header">
+
+
+
+<h1 class="title toc-ignore">Excuse for impracticibility</h1>
+
+</div>
+
+
+<ul>
+<li><div
+style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>Restatement (Second) § 262 - Doctrine of impossibility</em></p>
+</div>
+<p>“If the existence of a particular person is necessary for the
+performance of a duty, <strong>his death or such incapacity as makes
+performance impracticable</strong> is an event the non-occurrence of
+which was a <strong>basic assumption</strong> on which the contract was
+made.”</p></li>
+<li><div
+style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>Restatement (Second) § 263 - Doctrine of impossibility</em></p>
+</div>
+<p>“If the existence of a specific thing is necessary for the
+performance of a duty, <strong>its failure to come into
+existence</strong>, destruction, or such deterioration as makes
+performance impracticable is an even the non-occurrence of which was a
+<strong>basic assumption</strong> on which the contract was
+made”</p></li>
+<li><div
+style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>Restatement (Second) § 265 - Doctrine of frustration of
+purpose</em></p>
+</div>
+<p>“Where, after a contract is made, a party’s <strong>principal purpose
+is substantially frustrated</strong> without his fault by the occurrence
+of an event the non-occurrence of which was a <strong>basic
+assumption</strong> on which the contract was made, his remaining duties
+to render performance are discharged, unless the language or the
+circumstances indicate the contrary.”</p></li>
+</ul>
+<div id="technological-difficulties---u.s.-v.-wegematic-corp."
+class="section level4">
+<h4>13.1 “Technological Difficulties” - U.S. v. Wegematic Corp.</h4>
+<ul>
+<li><p>Situation: FRB agree to pay $231,000 and Wegematic to deliver in
+9 months the most cutting edge computer with liquidated damage of $100
+per day for delay. FRB can procure the service from other providers if
+Wegematic failed to and Wegematic would have to pay the excess cost. A
+few months later, Wegematic requested to postpone, and later claim that
+the due to the technology difficulties, the delivery date is
+impractical.</p></li>
+<li><p>It is ruled that the technology difficulties is not sufficient to
+establish impracticality.</p></li>
+</ul>
+</div>
+<div id="theater-fire---taylor-v.-caldwell" class="section level3">
+<h3>“Theater Fire” - Taylor v. Caldwell</h3>
+<ul>
+<li>Due to the fire that destroyed the theater, the venue owner is
+relieved from the contract.</li>
+<li>Although both parties might not have thought of that the theater’s
+existence is the prerequisite condition for the contract, the theater’s
+existence is still an implied condition of the contract. Thus, when the
+theater ceased to exist, the owner is relieved from the contract.</li>
+</ul>
+</div>
+<div id="postponed-coronation---krell-v.-henry---frustration-of-purpose"
+class="section level3">
+<h3>“Postponed Coronation” - Krell v. Henry - Frustration of
+Purpose</h3>
+<p><u>Situation</u>:</p>
+<p>Krell owns the apartment that can see the King’s coronation. Henry
+booked the apartment for this purpose and paid the deposit. However, the
+coronation is postponed. Both party sued each other, one for the
+remaining payable, and one for the deposit.</p>
+<p>Key question: Was the coronation and implied condition precedent for
+the rental contract</p>
+<p><u>Holding</u>:</p>
+<p>Court ruled that the coronation is the <u><strong><em>implied
+condition</em></strong></u> for the contract The impossibility does not
+stop the transaction to happen as it is still possible to rent the room
+given the delay of the coronation. However, the principle purpose of the
+contract is <u><strong><em>substantially frustrated</em></strong></u>
+and therefore the obligation is excused.</p>
+</div>
+<div id="right-to-suspend-performance" class="section level3">
+<h3>Right to Suspend Performance</h3>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>Restatement (Second) § 250 </em></p>
+</div>
+<p>“A repudiation is</p>
+<ol style="list-style-type: lower-alpha">
+<li>a statement by the obligor to the obligee indicating that the
+obligor <strong><em>will commit a breach</em></strong> that would of
+itself give the obligee a claim for damages for total breach under §
+243, or</li>
+<li>a voluntary affirmation act which renders the obligor
+<strong><em>unable or apparently unable</em></strong> to perform without
+such a breach.”</li>
+</ol>
+<p>When one party indicates by <strong>word or action</strong> that it
+will breach its contractual obligation, the other party get both of the
+rights below.</p>
+<ul>
+<li>immediate right to <strong>sue for damage</strong></li>
+<li>immediately <strong>released from its contractual
+obligations</strong></li>
+</ul>
+<p>Repudiation can be seen as an offer to cancel an agreement which can
+be which can be rejected by the other party or retracted by the
+repudiating party.</p>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>UCC § 2-610: </em></p>
+</div>
+<p><strong><em>Anticipatory Repudiation</em></strong></p>
+<p>When either party repudiates the contract with respect to a
+performance not yet due the loss of which will substantially impair the
+value of the contract to the other, the aggrieved party may</p>
+<ol style="list-style-type: lower-alpha">
+<li>for a commercially reasonable time <strong>await
+performance</strong> by the repudiating party; or</li>
+<li>resort to any <strong>remedy for breach</strong> (Section 2-703 or
+Section 2-711) even though he has notified the repudiating party that he
+would await the latter’s performance and has urge retraction; and</li>
+<li>in either case <strong>suspend his own performance</strong> or
+proceed in accordance with the provisions of this Article on the
+seller’s right to identify goods to the contract notwithstanding breach
+or to salvage unfinished goods (Section 2-704).</li>
+</ol>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>UCC § 2-609: </em></p>
+</div>
+<p><strong><em>Adequate assurance</em></strong></p>
+<ol style="list-style-type: decimal">
+<li>A contract for sale imposes an obligation on each party that the
+other’s expectation of receiving due performance will not be impaired.
+When <strong><em>reasonable grounds for insecurity arise</em></strong>
+with respect to the performance of either party the other may
+<strong><em>in writing</em></strong> demand adequate assurance of due
+performance and until he receives such assurance may if commercially
+reasonable suspend any performance for which he has not already received
+the agreed return.</li>
+<li>Between merchants the reasonableness of grounds for insecurity and
+the adequacy of any assurance offered shall be determined according to
+commercial standards.</li>
+<li>Acceptance of any improper delivery or payment does not prejudice
+the aggrieved party’s right to demand adequate assurance of future
+performance.</li>
+<li>After receipt of a justified demand failure to provide
+<strong><em>within a reasonable time not exceeding 30 days</em></strong>
+such assurance of due performance as is adequate under the circumstances
+of the particular case is a repudiation of the contract.</li>
+</ol>
+<p>Professor’s opinion: UCC 2-609 is a fuzzy one:</p>
+<ul>
+<li>what’s a <strong>reasonable grounds</strong> for insecurity?</li>
+<li>what’s considered an <strong>adequate</strong> assurance?</li>
+<li>how long is considered within a <strong>reasonable
+time</strong>?</li>
+<li>the only rule-like requirement is the demand for assurance should be
+<strong>in writing</strong></li>
+</ul>
+<p>However, the promisee seeking adequate assurance can also be a risky
+strategy. If the reasonable grounds for insecurity is not sufficed. Then
+by treated as repudiation and cancelling the contract, the promisee can
+be itself breaching the contract. From this respect, it’s possible that
+the “fuzziness” of UCC 2-609 is by design but not a mistake in order for
+drive promisee and promisor negotiate a ompromise and dampen the
+likilhood for the promisee to overuse UCC 2-609.</p>
+<p>The UCC only applies to sale of goods. The adequate assurance
+doctrine of the Common law rule also concerns the service and non-goods
+contracting:</p>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>Restatement (Second) § 251</em></p>
+</div>
+<ol style="list-style-type: decimal">
+<li>Where reasonable grounds arise to believe that the obligor will
+commit a breach by non-performance that would itself give the obligee a
+<strong>claim for damages</strong> for total breach under § 243, that
+the obligee may <strong>demand adequate assurance</strong> of due
+performance and may, if reasonable, <strong>suspend any
+performance</strong> for which he has not already received the agreed
+exchange until he receives such assurance.</li>
+<li>The obligee may treat as repudiation the obligor’s failure to
+provide within a reasonable time such assurance of due performance as is
+adequate in the circumstances of the particular case.</li>
+</ol>
+<p>However, not all States embrace the adequate assurance doctrine
+outside of UCC cases.</p>
+<div
+id="anticipatory-breach---couriers-alternative---hochster-v.-de-la-tour"
+class="section level4">
+<h4>14.1 Anticipatory Breach - “Courier’s Alternative” - Hochster v. De
+La Tour</h4>
+<p><u><em>Situation:</em> </u></p>
+<ul>
+<li>Edgar De La Tour planned a three month grand tour of the European
+continent for the summer of 1852. He decided to hire a courier to
+accompany him on his travels. And so, in April, he hired Albert Hochster
+to serve as his courier on the trip which was to begin on June 1st.</li>
+<li>But De La Tour soon changed his mind. On May 11th he wrote that he
+no longer required Hochster services, and that Hochster would receive no
+compensation.</li>
+<li>On May 22nd, Hochster sued De La Tour for breach of contract. And
+then sometime between then and June 1st, he managed to find another job
+on just as good terms, but not beginning until July 4th.</li>
+</ul>
+<p><u><em>Central Issue &amp; Ruling from Lord Campbell (England):</em>
+</u></p>
+<ul>
+<li><p>Were Hochster’s contractual obligations still holds after De La
+Tour’s repudiation? Note that this would have prevented him from
+accepting the alternative employment beginning on July 4th.</p></li>
+<li><p>Could Hochster bring suit before June 1 given that De La Tour had
+not yet failed to meet any of his contractual obligations.?</p>
+<ul>
+<li><strong><em>Doctrinal Reason</em></strong>: Lord Campbell finds no
+universal rule that whereby agreement and act is to be done on a future
+day, no action can be brought for a breach of the agreement till the day
+for doing the act has arrived. Courts had allowed such suits and
+contracts of
+<ul>
+<li>marriage where one party marries someone else.</li>
+<li>in contracts to lease a particular property, the lessor leases it to
+someone else for the same time period.</li>
+<li>Ending contracts for purchase of goods where the seller sells them
+to someone else.</li>
+</ul>
+–&gt; In this case, he suggests that if De La Tour had set to sail for
+Australia before June 1st arrived, Hochster could have sued for breach
+under the same precedents. When someone marries someone other than his
+or her fiance, or as in this case a party renounces a commitment, that
+person has breached “<em>An implied contract if either of them renounces
+the engagement</em>”</li>
+</ul></li>
+</ul>
+<p>This case comes from England and we’re reading the decision from the
+Court of Queens Bench on appeal after Hochster won a trial. There were
+two legal questions for the appeals court to answer. The first was
+whether Hochster was obligated even after receiving De La Tour’s letter
+to be ready to accompany him on a three month tour of Europe beginning
+on June 1st. Note that this would have prevented him from accepting the
+alternative employment beginning on July 4th. The second question was
+whether Hochster could sue De La Tour before June 1st given that De La
+Tour had not yet failed to meet any of his contractual obligations.</p>
+<p>Lord Campbell also makes <strong>economic argument</strong>:
+“[I]nstead of remaining idle and laying out money in preparations which
+might be useless, he is at liberty to service under another company”.
+<strong>–&gt;</strong> This would allow for “mitigation of the damages
+to which he would otherwise be entitled for a breach of the
+contract”</p>
+<p><u><em>Summary:</em> </u></p>
+<ul>
+<li><p>Doctrinal argument:</p>
+<ul>
+<li>Implied “promise that in the meantime neither will do anything to
+the prejudice of the other inconsistent with that [contractual]
+relation”</li>
+<li>“Breach of implied contract if either of them renounces the
+engagement”</li>
+</ul></li>
+<li><p>Economic argument:</p>
+<ul>
+<li>“[I]nstead of remaining idle and laying out money in preparations
+which might be useless, he is at liberty to seek service under another
+employer”</li>
+<li>This would allow for “mitigation of the damages to which he would
+otherwise be entitled for a breach of the contract.”</li>
+</ul></li>
+<li><p>When one party indicates <strong><em>by word or
+action</em></strong> that it will breach its contractual obligation, the
+other party:</p>
+<ol style="list-style-type: decimal">
+<li>gets an immediate right to sue</li>
+<li>Is released from its contractual obligations</li>
+</ol></li>
+</ul>
+</div>
+<div
+id="premature-breeding-cancellation---anticipatory-breach---h.b.-taylor-v.-elizabeth-johnston--"
+class="section level4">
+<h4>14.2 “Premature Breeding Cancellation - Anticipatory Breach” - H.B.
+Taylor v. Elizabeth Johnston -</h4>
+<p>Situation:</p>
+<ol style="list-style-type: decimal">
+<li>Taylor (plantiff) bred, raised horses in LA. Two of them mares named
+Sunday Slippers and Sandy Fork</li>
+<li>Johnston (defendant) operated Old English Rancho, a well-known horse
+farm that provided stallion stud services</li>
+<li>Taylor sought to have Sunday Slipper and Sandy Fork breed with Fleet
+Nashrullah, a Johnston’s stallion</li>
+<li>They entered into a contract that in 1966 Fleet Nashrullah would
+would provide breeding services</li>
+<li>However, in Octobor 1965, Johnston sold Fleet Nasrullah to breeders
+in Kentucky</li>
+<li>Johnston informed the Taylor of the sale, stating Taylor is released
+from their reservation</li>
+<li>After the Taylor’s attorney wrote back demanding performance and
+threatening suit, Johnston changed their tone and explained that they
+had made arrangement with the buyer to breed the Taylor’s mares to Fleet
+Nasrullah in Kentucky.</li>
+<li>Sunday Slipper and Sandy Fork were then shipped to Kentucky to await
+breeding, but each time when they try to book, Fleet Nasrullah was
+already booked. Eventually Sunday Slipper and Sandy Fork were bred to
+the stallion Chateaugay.</li>
+<li>Because of it, Taylor didn’t have to pay for the fee for the Fleet
+Nasruhall’s stallion services. The Taylor ultimately sued the Johnston
+for breach of contract</li>
+</ol>
+<p><strong><em>Anticipatory Breach</em></strong>:</p>
+<ol style="list-style-type: decimal">
+<li>Occurs when a party repudiates the contract.
+<ul>
+<li><strong><em>Express Repudiation (words) </em></strong> : a clear,
+positive, unequivocal refusal to perform</li>
+<li><strong><em>Implied Repudiation (actions) </em></strong>: when the
+promisor puts it out of his power to perform so as to make substantial
+performance of his promise impossible</li>
+</ul></li>
+<li>When a party repudiates, the other party can either treat it as:
+<ul>
+<li>Anticipatory breach: treat the repudiation as an anticipatory breach
+and seak damage</li>
+<li>Contract still in force: treat the contract as still in force until
+the time of performance. If a party treats the contract as still in
+force, <em>“the repudiation is nullified”</em></li>
+<li>-&gt; think of the repudiation as offer from the promisor to cancel
+that the promisee can either accept or reject</li>
+</ul></li>
+</ol>
+<p><u>The Supreme Court of California found that:</u></p>
+<ul>
+<li>The letter to the Taylors after Johnstons sold Fleet Nasrullah is an
+<strong>Express Repudiation</strong></li>
+<li>However, since the Taylors still demanded the service and threatened
+to sue, they are treating the contract as still in force, rejecting the
+“offer” to cancel, and thus nullified the repudiation</li>
+<li>The court found that after maces were shipped to Kenkachy, there was
+no express nor implied repudiation. There was only postponed, and the
+postpone never went beyond the term of the contract, and thus no
+anticipatory breach.</li>
+</ul>
+</div>
+<div
+id="cash-for-cash-registers---adequate-assurance---amf-v.-mcdonalds"
+class="section level4">
+<h4>14.3 “Cash for Cash Registers - Adequate Assurance” - AMF v.
+McDonalds</h4>
+<p>About promisee’s right to suspend performance before a promisor’s
+breach, and right to adequate assurance for performance in case of
+anticipatory repudiation.</p>
+<p>Situation:</p>
+<ol style="list-style-type: decimal">
+<li>McDonald’s (defendant) paid AMF (plaintiff) $20,000 cash
+registers</li>
+<li>McDonald’s ordered more later</li>
+<li>AMF kept push the delivery date and the test unit did not test
+satisfactory</li>
+<li>McDonald’s requested the production to be stop until they
+negotiation the performance and reliability the register machines. The
+parties were unable to reach agreement</li>
+<li>McDonald’s remove the machine from their stores and cancel the
+contract</li>
+<li>AMF sued for wrongful cancellation and McDonald’s sued to recovered
+the purchase price. The cases were trialed together.</li>
+</ol>
+<p>The steps that the court used for finding McDonald’s rightfully
+cancelled the contract:</p>
+<ol style="list-style-type: decimal">
+<li><em>UCC § 2-609 (1)</em> : Reasonable grounds for insecurity
+<ul>
+<li><strong>-&gt;</strong> the court found that McDonald’s had
+reasonable ground for insecurity</li>
+</ul></li>
+<li><em>UCC § 2-609 (1)</em> : Excused lack of written demand
+<ul>
+<li>McDonald’s never gave written demand for adequate assurance</li>
+<li>The court excused McDonald’s and claimed that UCC is to be liberally
+construed.</li>
+</ul></li>
+<li><em>UCC § 2-609 (4)</em> : AMF Failed to give assurance to perform
+is considered a repudiation</li>
+<li><em>UCC § 2-610 (b)</em> : Repudiation entitles aggrieved party to
+remedies</li>
+<li><em>UCC § 2-711 (1)</em> : Buyer can cancel a contract as
+remedy</li>
+</ol>
+</div>
+</div>
+<div id="breach-by-the-buyer" class="section level3">
+<h3>15. Breach by the Buyer</h3>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>Restatement § 350</em></p>
+</div>
+<ol style="list-style-type: decimal">
+<li>Except as stated in Subsection (2), damages are not recoverable for
+loss that the injured party could have avoided without undue risk,
+burden or humiliation.</li>
+<li>The injured party is not precluded from recovery by the rule stated
+in Subsection (1) to the extent that <strong>he has made reasonable but
+unsuccessful efforts to avoid loss</strong>.</li>
+</ol>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>Restatement (Second) § 371 - calculating restitution
+damages</em></p>
+</div>
+<p>If a sum of money is awarded to protect a party’s restitution
+interest, it may as justice requires be measured by either</p>
+<ol style="list-style-type: lower-alpha">
+<li>the reasonable value to the other party of what he received in terms
+of <strong><em>what it would have cost him to obtain it</em></strong>
+from a person in the claimant’s position, OR</li>
+<li>the extent to which <strong><em>the other party’s property has been
+increased in value</em></strong> or his other interests advanced.</li>
+</ol>
+<p><u>Burden of proof:</u></p>
+<ul>
+<li>The plaintiff has the burden of <strong>proving
+damages</strong>.</li>
+<li>The defendant has the burden to <strong>show that the plaintiff did
+not mitigate damages</strong>. BH: how is the defendant going to know if
+plaintiff did or did not do anything to mitigate at all?</li>
+</ul>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>UCC § 2-708(1)</em></p>
+</div>
+<p>“<em>The measure of damages for non-acceptance or repudiation by the
+buyer is the <strong>difference between the market price at the time and
+place for tender and the unpaid contract price</strong>, together with
+any incidental damages … but less expenses saved in consequence of the
+buyer’s breach.</em>”</p>
+<p>professor note: if the market price of the goods at the specified
+performance time and place is less than the amount specified in the
+contract, the seller can recover the difference. But if the market price
+is the same, 2-708(1) wouldn’t provide damages for the seller. This is
+where 2-708(2) comes in.</p>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>UCC § 2-708(2)</em></p>
+</div>
+<p>“<em>If … subsection (1) is inadequate to put the seller in as good a
+position as performance would have done then the measure of damages is
+the <strong>profit … which the seller would have made from full
+performance by the buyer</strong>. together with any incidental damages
+… due allowance for costs reasonably incurred and due credit for
+payments or proceeds of resale.</em>”</p>
+<div id="duty-to-mitigate---american-mech.-corp.-v.-union-of-lynn"
+class="section level4">
+<h4>15.1 “Duty to Mitigate” - American Mech. Corp. v. Union of Lynn</h4>
+<p>To learn:</p>
+<ol style="list-style-type: decimal">
+<li>How to calculate contractual damages available to a seller when the
+buyer breaches</li>
+<li>seller’s duty to mitigate damages</li>
+</ol>
+<p>Traditional rule of calculating</p>
+<ul>
+<li>contract price: 100,000</li>
+<li>date of breach: 75,000</li>
+<li>date set for closing: 70,000</li>
+</ul>
+<p>-&gt; traditional rule: damage = diff(contract price, <strong>market
+price at the date of breach</strong>)</p>
+<p><u>Trial Court Ruling:</u></p>
+<ul>
+<li>The price at the date of breach is unavailable, so only nominal
+damage is awarded</li>
+</ul>
+<p><u>Appellate Court Holding: </u></p>
+<ul>
+<li>although the American Mech. Corp didn’t prove market value</li>
+<li>it did prove a foreseeable loss (also known as “consequential
+damages”)</li>
+</ul>
+<p><u>Duty to Mitigate: </u></p>
+<ul>
+<li><p>Union would be entitled to the amount of American’s damage
+reduced by the loss that American could have reasonably avoided</p></li>
+<li><p>-&gt; If once it knew the breach, American could have sold the
+property to someone else, then the it would be entitled to damage &lt;=
+(contract price - the price it could have sold to someone else)</p></li>
+<li><p>However, the burden is under Union to prove that the losses by
+American could have been avoided by reasonable effort</p></li>
+<li><p>“[T]he aim in measuring damages in the event of a breach is to
+place the injured party in as good a position as he would have been in
+had the contract been performed”</p></li>
+<li><p>Since “Union knew that, if the sale of the property go through,
+the result would be that [Saugus Bank] would enforce it’s rights under
+the mortgage and that a foreclosure sale was likely”, the “correct
+measure of damages, on traditional contract principles, was the full
+amount of actual loss, the contract price less the amount received for
+the property at the foreclosure sale”</p></li>
+</ul>
+</div>
+<div id="restitution-and-losing-contract---bernstein-v.-nemeyer"
+class="section level4">
+<h4>15.2 “Restitution and Losing Contract” - Bernstein v. Nemeyer</h4>
+<p><u>Situation: </u></p>
+<ul>
+<li>Defendant (Nemeyer) promised the plaintiff (Bernstein) to loan money
+to cover any negative cash-flow</li>
+<li>Take priority in having loan paid off in future before other
+investors</li>
+<li>The apartment decline in value and the defendant loaned $3mm to the
+plaintiff due to the negative cash-flow</li>
+<li>defendant stopped loaning money to the plaintiff, then the whole
+investment was lost</li>
+<li>Bernstein and other limited partners then sued the general partner
+Nemeyer for rescission of the contract and restitution of their
+investment</li>
+<li>trial court ruled that the defendant’s breach was not material</li>
+</ul>
+<p><u>Take from Chief Justice Peters: </u></p>
+<ul>
+<li>Supreme Court of Connecticut Chief Justice Peters found the breach
+of <u>not lending money that one promised to lend to be
+<strong><em>material</em></strong></u>. Then can the plaintiff get
+restitution?</li>
+<li>Then the question: May a plaintiff obtain restitution
+<u><strong><em>when the breaching defendant obtained no benefit from the
+contract</em></strong></u>?
+<ul>
+<li>Plaintiffs have not tried to put defendants back in their original
+position (prerequisite for restitution, though meaningless in this case
+since the shares are already worthless).</li>
+<li>No unjust enrichment: defendants lost money due to the
+contract.</li>
+</ul></li>
+</ul>
+<p><u>Review types of recovery for damages: </u></p>
+<ul>
+<li><strong>Expectation:</strong><br />
+“put the non-breaching (injured) party in as good a position as he would
+have been <strong>if the contract had been performed</strong>”</li>
+<li><strong>Reliance:</strong><br />
+“put the injured party back in the position he would have been in
+<strong>if the contract had not been made</strong>”</li>
+<li><strong>Restitution:</strong><br />
+“put the <strong>party in breach</strong> back in the position he would
+have been in if the contract had not been made”. <strong>The calculation
+focuses on the defendant, not on the plaintiff.</strong> The goal of
+restitution is to prevent defendants from being <strong>unjustly
+enriched</strong> by their breach of contract.</li>
+<li>plaintiffs are usually limited to <u><strong><em>the lesser of
+reliance and expectation damages</em></strong></u>.<br />
+If a plaintiff elects to pursue reliance damages, courts will reduce
+them to the expectation about if the defendants persuade the court that
+expectation damages would be smaller. (BH: if your reliance damage is
+higher than expectation damage, then you must be doing something wrong
+because your expected value could be negative)</li>
+<li>At common law,
+<ul>
+<li>the plaintiff initially gets to choose among any of the three
+classic measures, for damages - expectation, reliance, or
+restitution.</li>
+<li>the plaintiff has the burden of proving the amount of the elected
+damage measure.</li>
+<li>If the plaintiff chooses reliance or restitution and meets her
+burden of proving these damages, the burden then shifts to the defendant
+to show that expectation damages would be smaller.</li>
+</ul></li>
+</ul>
+<p>–&gt; in this case the plaintiff sue for
+<strong>restitution</strong>.</p>
+<p>–&gt; However, since the “unjustly enriched” amount of the defendants
+is negative, the plaintiff cannot receive the amount of “unjustly
+enriched” which is negative</p>
+<p>Election of Remedies:</p>
+<ul>
+<li>Plaintiff gets to elects reliance, restitution or expectation and
+has burden of proving that measure</li>
+<li>If plaintiff elects reliance or restitution, burden shifts to
+defendant to prove that <strong>expectation</strong> would be
+lower.</li>
+</ul>
+<p>Example:</p>
+<ol style="list-style-type: decimal">
+<li>A homeowner hires a gardener to landscape the front and back yard
+for $25,000.</li>
+<li>The homeowner breaches when the gardener finished the front
+yard</li>
+<li>it costs the gardener $8,000</li>
+<li>the market price of the complete work is $10,000</li>
+<li>it increased the home’s value by $12,000</li>
+<li>the whole job (front and back) would have cost the gardener
+$16,000</li>
+</ol>
+<p>then</p>
+<ul>
+<li>Expectation damages = 17,000 = $25,000 - ($16,000 - $8,000)</li>
+<li>Reliance damages = $8,000 (the <strong>cost</strong> that the
+gardener already spent on doing the front yard)</li>
+<li>Restitution damages (371a) = $10,000 (the plaintiff gets back the
+<strong>market price of the services</strong> that the defendant
+received)</li>
+<li>Restitution damages (371b) = $12,000 (the effect/change on the
+property value because of the service from plaintiff)</li>
+</ul>
+</div>
+<div id="lost-volume-profits---locks-v.-wade" class="section level4">
+<h4>“Lost Volume Profits” - Locks v. Wade</h4>
+<p><u><em>Situation:</em> </u></p>
+<ul>
+<li>Jerry Locks was in the business of leasing music equipment. He
+contracted to lease a jukebox to the defendant Gerald Wade for two
+years. Lock would provide records and replace the worn out parts on the
+jukebox.</li>
+<li>He and Wade would split the profits and with Wade paying Lock a
+minimum of $20 per week.</li>
+<li>Wade, the lessee <strong><em>repudiated</em></strong> the agreement
+before the jukebox was installed</li>
+<li>Lock’s leased the equipment to others. But he sued Wade for breach
+of contract and recovered $836 an amount representing the $20 per week
+for the two years that he would have received if the contract had been
+performed minus the cost Locks would have had to put in the jukebox and
+to maintain it.</li>
+<li>Wade appealed. He argued at because the plaintiff was able to lease
+the equipment elsewhere, he hadn’t really lost those two years of
+profits. To the extent he owed anything, Wade argued, he only owed the
+amount that remained after the amount he’d gained from the leases were
+taken into account. Considering our home sale example again, suppose a
+court awarded you the full purchase price for the first buyer’s breach
+even though you’d completed the sale with a different buyer. Wade argued
+this was essentially what happened in this case.</li>
+</ul>
+<p><u> <em>Ruling:</em></u></p>
+<ul>
+<li>The court disagreed. It explained that <strong><em>Locks had many
+jukeboxes to sell or rent</em></strong>. Where in our earlier
+hypothetical, you only had one house you could sell. Locks had many
+jukeboxes. Because of this <u><strong><em>ample supply and limited
+demand</em></strong></u>, if Wade had kept his promise and leased the
+jukebox equipment, Locks still would have been able to lease additional
+jukebox equipment to the same people that wanted the equipment after
+Wade breached. He would have realized the profits from both
+agreements.</li>
+<li>“<em>Where, as here, a plaintiff lessor agrees to lease an article
+of which the <u></em><strong>supply in the market is for practical
+purposes not limited</strong><em></u>, then the law would be depriving
+him of the benefit of his bargain if, on the breach of the agreement, it
+required his claim against the lessee to be reduced by the amount he
+actually did or reasonably could realize on a reletting of the
+article.</em>”</li>
+<li>Lost-volume damages should only be awarded if the breach is
+<strong><em>but-for cause</em></strong> of a change in the seller’s
+volume.</li>
+<li>It is the <u><strong><em>breaching lessees burdened to prove that
+there was no lost volume in these cases</em></strong></u>.</li>
+</ul>
+</div>
+</div>
+<div id="breach-by-the-seller" class="section level3">
+<h3>Breach by the Seller</h3>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>UCC § 2-610: </em></p>
+</div>
+<p>When either party repudiates the contract with respect to a
+performance not yet due the loss of which will substantially impair the
+value of the contract to the other, the aggrieved party may</p>
+<ol style="list-style-type: lower-alpha">
+<li>for a commercially reasonable time <strong>await
+performance</strong> by the repudiating party, or …</li>
+</ol>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>UCC § 2-713 (1): </em></p>
+</div>
+<p>The measure of damage for non-delivery or repudiation by the seller
+is the difference between the market price <strong><em>at the time when
+the buyer learned of the breach</em></strong> and the contract price</p>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>UCC § 2-712 (Cover): </em></p>
+</div>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>Restatement § 346(1)(a)</em></p>
+</div>
+<p>The Restatement on Economic Waste</p>
+<p>[The promisee in defective or unfinished construction contract is
+entitled to:]</p>
+<ol style="list-style-type: lower-roman">
+<li>the reasonable cost of construction and completion in accordance
+with the contract, if this is possible and does not involve unreasonable
+economic waste; or</li>
+<li>the difference between the value that the product contracted for
+would have had and the value of the performance that has been received
+by the plaintiff; if construction and completion in accordance with the
+contract would involve unreasonable economic waste.</li>
+</ol>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>Restatement § 351</em></p>
+</div>
+<div id="mitigation---reliance-cooperage-corp.-vs.-treat"
+class="section level4">
+<h4>“Mitigation” - Reliance Cooperage Corp. vs. Treat</h4>
+<p>Main issue: Was the plaintiff under an unconditional duty to mitigate
+damages upon learning of defendant’s anticipatory repudiation?</p>
+<p>Answer: No - there is no duty to mitigate until the date of
+performance</p>
+<p>Does covering that satisfies UCC § 2-712 preclude a claim under §
+2-713?</p>
+<p>Summary:</p>
+<ul>
+<li>This case (Common law), the court rules that - No obligation to
+mitigate <strong><em>until date of performance</em></strong></li>
+<li>UCC: Obligation to mitigate starts <strong><em>at the time the buyer
+learns of breach</em></strong></li>
+</ul>
+</div>
+<div id="peevyhouse-vs.-garland-coal-mining-co." class="section level4">
+<h4>16.2 Peevyhouse vs. Garland Coal &amp; Mining Co.</h4>
+<p><u>Central Issue:</u></p>
+<p>Is the measure of contract damages the <strong><em>cost of
+performance</em></strong> or the <strong><em>diminution in
+value</em></strong> as a result of the breach?</p>
+<p><u><em>Holding:</em> </u></p>
+<p>The court relied on <strong><em>Oklahoma statues</em></strong>
+which</p>
+<ul>
+<li>“limit the damages recoverable to a reasonable amount not ‘contrary
+to substantial justice’” and</li>
+<li>“prevent plaintiffs from recovering a ‘greater amount in damages for
+the breach of an obligation’ than they would have ‘gained by the full
+performance thereof.’”</li>
+</ul>
+<p>The majority referenced the restatement on economic waste -
+346(1)(a)</p>
+<p><u><em>Dissent by Justice Erwin:</em></u></p>
+<p>The “defendant had knowledge, when it prevailed upon the plaintiffs
+to execute the lease, that the cost of performance might be
+disproportionate to the value or benefits received by plaintiff for the
+performance” and that “there were several negotiations between the
+plaintiffs and defendant before the contract is executed.</p>
+<p><u><em>Professor:</em></u></p>
+<p>There might be a reason why Garland agreed to the contract but then
+later breach, that is close to <strong><em>promissory
+fraud</em></strong>, i.e. Garland in making the promise to restore never
+intended to perform.</p>
+</div>
+<div id="american-standard-inc-vs.-harold-schectman"
+class="section level4">
+<h4>16.3 American Standard Inc vs. Harold Schectman</h4>
+<p><u>Angles to consider: </u></p>
+<ul>
+<li>Intentional or un-intentional breach</li>
+<li>subjective value or objective value. e.g. does the owner intend to
+use the land himself or to sell it?</li>
+</ul>
+</div>
+<div id="hadley-vs.-baxendale" class="section level4">
+<h4>16.4 Hadley vs. Baxendale</h4>
+<p><u>Situation: </u></p>
+<p><u> Ruling:</u></p>
+<p>The judge pretty much left the jury to decide, and the jury award the
+damage of</p>
+<p><u> Direct vs. Consequential damage </u></p>
+<ul>
+<li>Direct damages: The damages need to acquire substitute goods or
+services or their equivalent</li>
+<li>Consequential damages: The damages flowing from the loss incurred as
+a consequence the plaintiff not having the promised goods or
+services</li>
+</ul>
+<p><u> Why the Hadley Rule </u></p>
+<p><u> Example: FedEx’s shipping contract </u></p>
+<p>FedEx’s liability for each package is limited to US$100 unless a
+higher value is declared and the charge for the higher value is paid.
+See the FedEx Service Guide for full terms and conditions regarding
+declared value and our shipping services in general</p>
+<p>If not for this provision, then FedEx would have to increase the
+shipping price for everyone (also those who ship low value packages) to
+cover the cost when it accidently damages some package of high value</p>
+</div>
+</div>
+<div id="mental-anguish-and-punitive-damages" class="section level3">
+<h3>17. Mental Anguish and Punitive Damages</h3>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>Restatement § 353</em></p>
+</div>
+<p>Loss Due to Emotional Disturbance</p>
+<p>Recovery for emotional disturbance will be excluded unless the breach
+<strong><em>also caused bodily harm</em></strong> or the contract or the
+breach is of such a kind that serious emotional disturbance was a
+<strong><em>particularly likely result</em></strong>.</p>
+<p><u>Professor:</u></p>
+<p>The focus for the second restatement, is the likelihood of emotional
+disturbance at the time of breach, not the time of contracting.</p>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>Second Restatement of Torts § 766</em></p>
+</div>
+<p>One who intentionally and improperly interferes with the performance
+of a contract (except a contract to marry) between another and a third
+person by inducing or otherwise causing the third</p>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>California’s Seamans Rule</em></p>
+</div>
+<p>A contracting party seeking to avoid all liability on a meritorious
+contract claim by adopting a “stonewall” position (“see you in court”)
+without probable cause and with no belief in the existence of a defense.
+Such conduct goes beyond the mere breach of contract. It offends
+accepted notions of business ethics….Acceptance of tort remedies in such
+a situation is not likely to intrude upon the bargaining relationship or
+upset reasonable expectations of the contracting parties.</p>
+<p>Seaman’s Direct Buying Service, Inc v. Standard Oil Company of
+California, 36 Cal.3d 752 (1984)</p>
+<div id="janice-bohac-vs.-department-of-agriculture---emotional-damages"
+class="section level4">
+<h4>17.1 Janice Bohac vs. Department of Agriculture - Emotional
+Damages</h4>
+<p><u>Main Issue:</u></p>
+<p>Do <strong><em>non-pecuniary emotional damages</em></strong>
+constitute consequential damages?</p>
+<p>Recalling from Hadley vs. Baxendale, the court ruled that a breaching
+party is liable for consequential damages, for losses that the
+contracting parties should have foreseen.</p>
+<p>–&gt; question then becomes, is the non-pecuniary damages foreseeable
+when the contract is signed?</p>
+<p>Court’s Answer is No.</p>
+<ul>
+<li>non-pecuniary damages are <strong><em>NOT sufficient
+foreseeable</em></strong> to be awarded. Non pecuniary damages are
+general unforeseeable when the contract is signed</li>
+<li>–&gt; Consequential damages are limited to pecuniary damages and
+out-of-pocket costs.</li>
+</ul>
+<p><u> Tort or Contract ? </u></p>
+<ul>
+<li>The emotional disturbance results from a breach of contract
+(e.g. wrongful termination), but the injury might be called a tort
+instead of a contract interest</li>
+<li>In addition to losing the value from the contract, the plaintiff is
+worse off physically than before the contract</li>
+</ul>
+</div>
+<div id="rite-aid-corp-vs.-lake-shore-investors---punitive-damages"
+class="section level4">
+<h4>Rite Aid Corp vs. Lake Shore Investors - Punitive damages</h4>
+<p><u>Situation:</u></p>
+<ul>
+<li>Lake Shore sued the defendant, Rite Aid, for falsely claiming that a
+valid lease agreement existed between the two of them, when it did
+not.</li>
+<li>Lake Shore also sued Rite Aid for interference with another
+contract, because Rite Aid refused to provide a release allowing a third
+party purchaser to withdraw from its deal with Lake Shore if the right
+aid claim over the property became an issue.</li>
+</ul>
+<p><u> Trial count ruling: </u></p>
+<ul>
+<li>The trial court did not distinguish between these two separate
+causes of action.</li>
+<li>And it also refused to award punitive damages.</li>
+</ul>
+<p><u> Court of Special Appeals reversed: </u></p>
+<p>Lake Shore should have been able to prove damages that would
+“reasonably” flow from a tortious contractual interference.</p>
+<p><u> Main issue: </u></p>
+<p><u> Factors required to award punitive damages: </u></p>
+<ul>
+<li>Compensatory damages are also awarded.</li>
+<li>There is actual malice.</li>
+</ul>
+</div>
+</div>
+<div id="injunctions-and-specific-performance" class="section level3">
+<h3>Injunctions and Specific Performance</h3>
+<p>In contract law, there is strong preference to compensate the
+plaintiff instead of to punish the defendant.</p>
+<p>–&gt; severe limitations on punitive damages in contract cases</p>
+<p>–&gt; courts reluctant to enforce conditions that work forfeitures on
+defendants</p>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>Theory of Efficient Breach</em></p>
+</div>
+<p>A promisor should be allowed to breach his as long as he compensates
+the promisee, because this allows for a more efficient allocation of
+resources in the event that performance becomes relatively less
+economical.</p>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>UCC § 2-718(1): </em></p>
+</div>
+<p>Damages for breach by either party may be liquidated in the agreement
+but only at an amount which is reasonable in the light of</p>
+<ul>
+<li>the anticipated or actual harm caused by the breach, (–&gt; They
+cannot be unreasonably large)</li>
+<li>(AND) the difficulties of proof of loss, ( –&gt; the actual loss
+from the breach must be difficult to calculate)</li>
+<li>and the inconvenience or nonfeasibility of otherwise obtaining an
+adequate remedy.</li>
+</ul>
+<p>A term fixing unreasonably large liquidated damages is void as a
+penalty.</p>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>Economic (severe) critique on the doctrine on liquidated
+damages</em></p>
+</div>
+<ul>
+<li>Rationality: Parties can bargain for other advantages in exchange
+for a liquidated damages clause.</li>
+<li>Informational advantage: parties know more about the value of a
+breach.</li>
+<li>Distributional bias: courts prevent parties from shifting risk.</li>
+<li>They argue without the doctrine, court can still strike down the
+provision if it’s considered procedurally or substantively
+unconscionable</li>
+<li>–&gt; State courts have varied in the extent to which they’ve
+engaged with these economic arguments with some more willing to enforce
+liquidated damage provisions than others</li>
+</ul>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>UCC § 2-719: </em></p>
+</div>
+<ol style="list-style-type: decimal">
+<li>Subject to the provisions of subsection (2) and (3) of this section
+and of the preceding section on liquidation and limitation of damages,
+<ol style="list-style-type: lower-alpha">
+<li>the agreement may provide for remedies in addition to or in
+substitution for those provided in this Article and may limit or alter
+the measure of damages recoverable under this Article and may limit or
+alter the measure of damages recoverable under this Article, as by
+limiting the buyer’s remedies to return of the goods and repayment of
+the price or to repair an replacement of non-conforming goods or parts;
+and</li>
+<li>resort to a remedy as provided is optional unless the remedy is
+expressly agreed to be exclusive, in which case it is the sole
+remedy.</li>
+</ol></li>
+<li>Where circumstances cause an exclusive or limited remedy to fail of
+its essential purpose, remedy may be had as provided in this Act</li>
+</ol>
+<div
+id="northern-indiana-public-service-co.-vs.-carbon-country-coal---specific-performance"
+class="section level4">
+<h4>18.1 Northern Indiana Public Service Co. vs. Carbon Country Coal -
+Specific Performance</h4>
+<p><u> Summary: </u></p>
+<ul>
+<li>Under the remedy of specific performance, the breaching party is
+required to perform</li>
+<li>Specific performance is available only if monetary damages are an
+inadequate remedy.</li>
+</ul>
+</div>
+<div
+id="cellphone-early-termination-fee-case---liquidated-damages-and-settlements"
+class="section level4">
+<h4>18.2 Cellphone Early Termination Fee Case - Liquidated Damages and
+Settlements</h4>
+<p><u> <em>Liquidated damages:</em></u></p>
+<ul>
+<li>Liquidated damages = present damages in the contract</li>
+<li>Unenforceable if serving as a penalty</li>
+<li>Courts will enforce only “<em>if the amount liquidated bears a
+</em><strong>reasonable proportion to the probable loss</strong>* and
+the amount of the actual loss is incapable or difficult of precise
+estimation.*”</li>
+<li>NOT enforced if “<strong><em>plainly or grossly
+disproportionate</em></strong> to the probable loss.”</li>
+</ul>
+<p><u> <em>Situation:</em> </u></p>
+<ul>
+<li>Back in the 1990’s, Sprint found that it had excessive churn in it’s
+cell phone customers. (too many customers were backing out of their
+contracts and going with other providers.)</li>
+<li>In 2000, it introduced an early termination fee of $150 and saw a
+significant decrease in churn. In 2005, it increased the termination
+fees to $200 over the period covered by this case, which is a class
+action on behalf of California Sprint customers. It managed to collect
+nearly $74 million in early termination fees from just it’s California
+customers.</li>
+</ul>
+<p><u> <em>Central Issue</em> </u></p>
+<p>Did Sprint’s early termination fees act as invalid liquidated
+damages?</p>
+<p><u> <em>Trial Court:</em> </u></p>
+<p>The trial court found the early termination fee to be an
+<strong><em>unlawful penalty</em></strong>, and so it enjoined Sprint
+from continuing to collect it and awarded damages of the full amount
+collected. But the jury had also found that the actual damages to Sprint
+were more than $225 million equal to the amount of unpaid early
+termination fees which indicated that they had misunderstood the
+question and the testimony.</p>
+<p><u> <em>Appeal Court, Justice Terence L. Bruiniers, Mar 3,
+2011</em></u></p>
+<p>The court applied a two-part test to determine whether the early
+termination fees served as a penalty and was therefore
+unenforceable.</p>
+<ol style="list-style-type: decimal">
+<li><p>It must be impracticable or extremely difficult to determine the
+amount of damages. Here, the trial court had found that it was very
+difficult to calculate Sprint’s avoidable costs from any given
+termination, and so, Sprint passed this first test and the plaintiffs
+didn’t dispute that</p></li>
+<li><p>Sprint failed the second part, however. This required not merely
+as Judge Kaufman and the UCC had it that liquidated damages be
+reasonable, rather, the amount of the damages must have been set by a
+reasonable endeavor to determine what is fair compensation for the
+loss.</p>
+<p>–&gt; <u><strong><em>It’s not enough that the amount be reasonable,
+but the process to reach that amount must have been based on an
+estimation of actual damages.</em></strong></u> Here, Sprint failed. It
+set the amount with an eye <u>toward reducing churn by imposing
+penalties on customers who left, not with an eye toward compensating
+itself for their lost business.</u></p></li>
+</ol>
+</div>
+</div>
+<div id="final-review" class="section level3">
+<h3>Final Review</h3>
+<ol style="list-style-type: decimal">
+<li><p>Contract formation</p>
+<ul>
+<li>who are you contracting with?
+<ul>
+<li>capacity?</li>
+<li>merchant or not? does UCC applies?</li>
+</ul></li>
+<li>consideration</li>
+<li></li>
+</ul></li>
+</ol>
+</div>
+
+
+
+</div>
+</div>
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+<script>
+$(document).ready(function ()  {
+
+    // temporarily add toc-ignore selector to headers for the consistency with Pandoc
+    $('.unlisted.unnumbered').addClass('toc-ignore')
+
+    // move toc-ignore selectors from section div to header
+    $('div.section.toc-ignore')
+        .removeClass('toc-ignore')
+        .children('h1,h2,h3,h4,h5').addClass('toc-ignore');
+
+    // establish options
+    var options = {
+      selectors: "h1,h2,h3,h4,h5",
+      theme: "bootstrap3",
+      context: '.toc-content',
+      hashGenerator: function (text) {
+        return text.replace(/[.\\/?&!#<>]/g, '').replace(/\s/g, '_');
+      },
+      ignoreSelector: ".toc-ignore",
+      scrollTo: 0
+    };
+    options.showAndHide = true;
+    options.smoothScroll = true;
+
+    // tocify
+    var toc = $("#TOC").tocify(options).data("toc-tocify");
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>

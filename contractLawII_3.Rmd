@@ -1,0 +1,195 @@
+---
+title: "Fraud"
+output:
+  pdf_document:
+    toc: yes
+    toc_depth: '5'
+  html_document:
+    toc: yes
+    toc_depth: 5
+    toc_float:
+      collapsed: yes
+      smooth_scroll: yes
+    includes:
+      in_header: GA_Script.html
+bibliography: references.bib
+link-citations: yes
+---
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*Restatement (Second) § 159*
+</div>
+"A misrepresentation is an assertion that is not in accord with the facts"
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*Restatement (Second) § 169*
+</div>
+"To the extent that an assertion is one of **opinion only**, the recipient is NOT justified on relying on it UNLESS the recipient 
+
+  a. stands in such a <u>***relation of trust and confidence***</u> to the person whose opinion is asserted that the recipient is reasonable in relying on it, or
+  b. reasonably believes that, as compared with himself, the person whose opinion is asserted <u>***has special skill, judgment or objectivity***</u> with respect to the subject matter, or
+  c. is for some other special reason particularly susceptible to a misrepresentation of the type involved."
+
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*Restatement (Second) § 164*
+</div>  
+If a party's manifestation of assent is <u>***induced by*** either a ***fraudulent*** or a ***material misrepresentation***</u> by the other party upon which the recipient is justified in relying, the contract is <u>***voidable*** by the recipient</u>.
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*Restatement (Second) § 161*
+</div>  
+"<u>***Affirmative duty***</u> to disclose material facts where:
+
+1. Disclosure is necessary to prevent a <u>***previous assertion***</u> from being misrepresentation or from being fraudulent or material;
+2. Disclosure would <u>***correct a mistake of the other party***</u> as to a basic assumption on which that party is making the contract and if nondisclosure amounts to a failure to act in good faith and in accordance with reasonable standards of fair dealing; (it requires disclosure when one party knows the other's agreement to the contract is based on a mistake and where non disclosure would not be in accordance with principle of good faith and fair dealing)"
+
+
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*Anthony Kronman on information*
+</div>  
+
+* Deliberately acquired
+* Casually acquired
+* --> Casually-acquired facts must be disclosed.
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*Cooter & Ulen on information*
+</div>  
+
+* Productive facts: can be used to create value
+* Redistributive facts: simply transfer wealth between parties
+* --> Redistributive facts must be disclosed.
+
+
+### Disclosure and Misrepresentation - Laidlaw v. Organ
+
+<u> *Situation:* </u>
+
+* The plaintiff, appellee and buyer Organ, entered into a deal to buy a 111 hogsheads of tobacco from the defendant, appellant, seller Laidlaw, for $7,545.
+* The purchase was made around the time that news broke of the Peace Treaty of Ghent, which ended the war of 1812. 
+* During the war, the price of tobacco was very low because of the British naval embargo around the city of New Orleans. Because of the war, literally, tons of tobacco were going unsold, warehoused on the docks of New Orleans. Once the war was over and the embargo lifted, this tobacco would be worth a lot more money. 
+* Defendant Laidlaw initially delivered tobacco to the plaintiff, but later retook the hogsheads by force. The defendant alleged plaintiff had heard from the British fleet the news about the signing of the peace treaty before this news was made public and Wisconsin currently able to buy at an artificially depressed embargo price. 
+* When the defendant asked if there was any news which was calculated to enhance the price or value of the article about to be purchase, the plaintiff apparently <u>***remained silent***</u>. 
+* When the signing of the treaty was announced to the public, the value of tobacco increased from 30 to 50 percent
+
+<u> *Main Issue:* </u>
+
+
+<u> *Summary:* </u>
+
+* No duty to disclose in arms-length negotiations
+  * It was only until recently that courts have imposed a duty of disclosure in certain circumstances.
+* Silence in the face of a question <u>***could***</u> constitute implicit misrepresentation
+* Making a representation might force other side to disclose information
+
+### Misrepresentation of Opinion - "Dance Class Ripoff" - Audrey E. Vokes v. Arthur Murray
+
+
+<u>*Situation:* </u> 
+
+* Vokes was a 51-year-old widow who desired to become an accomplished dancer. 
+* She spent over \$31,000, and that's in 1968 dollars, over 16 months on dance lessons provided by the defendant, Arthur Murray Incorporated 
+* <u>***relying upon***</u> the defendant's elaborate assurances that she was dramatically improving and would become an excellent dancer. 
+* The complaint alleged that she was a poor dancer in spite of the instruction and that the defendant's encouragements were designed to deceive her and induce her into purchasing additional lessons. 
+* Vokes sued to rescind the contracts for all of the lessons paid for but not completed and for the return of her \$31,000 less the cost of lessons that she had received.
+
+
+<u>*Main Issue & Ruling:* </u> 
+
+May a contract be rescinded for fraud consisting of misrepresenting one's dancing abilities?
+
+* Generally a contract can only be rescinded for fraud following a misrepresentation of fact. Not opinions.
+* But exceptions exist where
+  * there is a fiduciary relationship between the parties, OR
+  * there has been some artifice or trick employed by the representer, OR
+  * the parties do not in general deal at arm's length, OR
+  * representee does not have the equal opportunity to become apprised of the truth or falsity of the fact represented
+  * "*a party having superior knowledge may be regarded as a statement of fact although it would be considered as opinion if the parties were dealing on equal terms*"
+  --> the court said that it could be reasonably supposed that Arthur Murray had "superior knowledge" about Vokes' dancing ability and potential. 
+
+
+<u>*The Reach of "Misrepresentation"* </u> 
+
+Courts have expanded "mistrepresentations" beyond fraudulent statements of facts or opinions to include 
+
+* half-truths
+  * e.g. after repeated inquiries by the buyer about an oil storage facility, the seller disclosed the existence of one leak but not others of which you'd allegedly knew
+  * The court held that the disclosure of one leak carried with it <u>"***some implication of exclusivity.***"</u> That is an implication that the seller knew of no other leaks. 
+* concealment & failures to disclose
+  * e.g. covering up of some facts such as painting over water damage on basement walls or hiding evidence of termite damages
+  * While concealment is not exactly a falsehood or at least not an expressed misrepresentation, courts have held that such acts constitute actionable falsehoods by hearing <u>***implicit misrepresentations***</u>
+
+
+<u>*The Elements of the Defense* </u> 
+
+* There must be a representation, express or implied.
+* This representation must be untrue.
+
+<u>*Summary:  * </u> 
+
+* A contract <u>***may be rescinded***</u> if one party made fraudulent misrepresentations to <u>***induce***</u> the other party to agree to the contract.
+* Generally, this rule applies to **misrepresentations of fact**.
+* But misrepresentation may also be expanded, for example to cover misrepresentations of <u>***professional opinions***</u>.
+
+### The Duty to Disclose - "Terminte Infestation" - Warren G. and Gloria R. Hill v. Ora G. and Barnara R.Jones 
+
+<u>*Situation:* </u>
+
+* In 1963, under earlier owners, the house received its first treatment for termites from Truly Nolen
+* Nolen then gave the owners termite guarantees, which entitled them to semi-annual inspections and annual termite booster treatments
+* When the Joneses subsequently bought the house in 1974, they renewed these guarantees and continued paying Nolen annual fees for inspection and treatment, as well as diagrams as where in the house there had been termite damage. During their ownership, there was additional evidence of infestation including streamers in the wood tile floor near the entryway and Truly Nolen came back and treated the house and fence
+* 1982 when the Joneses are selling the house. The Hill's are attracted to it because of the parquet floors, but they notice a ripple in the wood. <u>***When Mr. Hill asks whether the ripple is termite damage, Mrs. Jones says that it is water damage.***</u> They enter into an agreement for the Hill's to buy the house <u>***dependent on the results of the termite inspection***</u>
+  * The Joneses however, do NOT give the termite inspector the information they have about the past termite damage and so, he does not notice that the house is infested. In part, this may be because of strategically placed boxes and plants that hide all evidence of the past termite treatments, holes in the patio and the like
+* After they move in, the Hills discovered a serious infestation in the house which would cost them $5,000 to repair.
+* The Hills sued the Joneses for <u>***rescission of the contract***</u>, arguing that the termite report was fraudulent because of the Jones's misrepresentations.
+
+<u> *Key Questions & Ruling* </u>
+
+1. Does the <u>***integration clause***</u> prevent the court from considering defendant's silence?
+
+    * Judge Meyerson: "*Where a misrepresentation is <u>**fraudulent**</u> or where a negligent misrepresentation is one of material factor , the policy of finality rightly gives way to the <u>policy of promoting honest dealings between the parties</u>.*"
+
+2. Did the defendants have a duty to disclose the possibility of termite infestation?
+
+    * Florida Supreme Court's language that quote, "*Where the seller of a home knows of facts <u>materially affecting the value</u> of the property which are <u>NOT readily observable</u> and are not known to the buyer, the seller is under a duty to disclose them to the buyer.*"
+    * Another way to think about this issue is in terms of <u>***implicit default representations***</u>. A jury might find that when sellers don't mention termite infestations, they are by default, representing that house has no termite infestations. The buyer could then reasonably rely on that implied representation, and the seller would have a duty to disclose termite infestations to contract around the default
+    * Judge Meyerson found that there was enough evidence that the trial court should let a jury decide 
+      * whether the information about past infestations was material,
+      * whether the Joneses had misrepresented it, and 
+      * whether the Hills had <u>***relied***</u> on it. 
+      
+      
+### Promissory Fraud
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*Restatement of Torts § 530*
+</div> 
+
+* "*a representation of the maker's own intention to do or not do a particular thing is fraudulent if he does not have that intention*"
+* "*Since a promise necessarily carries with it the implied assertion of an intention to perform it, it follows that a promise made without such an intention is fraudulent and actionable*" - cmt. (c)
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*Restatement of Contracts § 171*
+</div> 
+
+* "*If it is reasonable to do so, the promisee may properly interpret a promise as an assertion that the promisor intends to perform the promise.*"
+* "*It is ordinarily reasonable for the promisee to infer from the making of a promise that the promisor intends to perform it. If, therefore, the promise is made with the intention of not performing it, this implied assertion is false and a misrepresentation.*" - cmt. (b)
+
+
+<u>*Proving Insincere Intent:* </u>
+
+* The tort restatement adds as well that the promisor's nonperformance doesn't place on the promisor the burden of showing that he failed to carry out his promise for reasons that didn't arise until after the party's entered in to an agreement.
+* It's the promisee that retains the burden in a promise or a fraud claim of actually proving that the promisor did not intend to perform.
+* Evidence:
+  * Pattern Evidence
+  * No changed Circumstances
+  * Impossibility of Performance
+  * Internal Documents
+
+<u>*Summary:* </u>
+
+* A promise usually includes an implied intent to perform the promise
+* Misrepresenting an intention to perform can result in ***punitive damages*** under promissory fraud doctrine
+

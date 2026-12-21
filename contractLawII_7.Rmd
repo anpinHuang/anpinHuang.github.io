@@ -1,0 +1,33 @@
+---
+title: "The Scope of the Obligation"
+output:
+  pdf_document:
+    toc: yes
+    toc_depth: '5'
+  html_document:
+    toc: yes
+    toc_depth: 5
+    toc_float:
+      collapsed: yes
+      smooth_scroll: yes
+    includes:
+      in_header: GA_Script.html
+bibliography: references.bib
+link-citations: yes
+---
+
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+*UCC § 2-202: *
+</div> 
+
+***Final Written Expression: Parol or Extrinsic Evidence***
+
+Terms with respect to which the confirmatory memorenda of the parties agree or which are otherwise set forth in a writing intended by the parties as a final expression of their agreement with respect to such terms as are included therein <u>***may not be contradicted by evidence of any prior agreement***</u> or of a contemporaneous oral agreement ***but may be explained or supplemented***
+
+(a) by course of dealing or usage of trade (Section 1-205) or by course of performance (Section 2-208); and
+
+(b) by evidence of consistent additional terms unless the court finds the writing to have been intended also as a complete and exclusive statement of the terms of the agreement .
+
+#### 7.1 Alaska Northern Dev. INc. v. Alyeska Pipeline Service Co.
+
+

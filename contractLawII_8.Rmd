@@ -1,0 +1,22 @@
+---
+title: "Interpretation"
+output:
+  pdf_document:
+    toc: yes
+    toc_depth: '5'
+  html_document:
+    toc: yes
+    toc_depth: 5
+    toc_float:
+      collapsed: yes
+      smooth_scroll: yes
+    includes:
+      in_header: GA_Script.html
+bibliography: references.bib
+link-citations: yes
+---
+
+
+### "Steam Turbine Accident" - Pacific Gas & Electric Co. v. G. W. Thomas Drayage & Rigging Co.
+
+### "Friendly Chicken" Frigaliment Importing Co. v. B.N.S. International Sales Corp.

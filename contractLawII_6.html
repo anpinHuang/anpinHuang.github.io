@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+
+
+
+<title>Illegality</title>
+
+<script src="site_libs/header-attrs-2.24/header-attrs.js"></script>
+<script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="site_libs/bootstrap-3.3.5/css/bootstrap.min.css" rel="stylesheet" />
+<script src="site_libs/bootstrap-3.3.5/js/bootstrap.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/html5shiv.min.js"></script>
+<script src="site_libs/bootstrap-3.3.5/shim/respond.min.js"></script>
+<style>h1 {font-size: 34px;}
+       h1.title {font-size: 38px;}
+       h2 {font-size: 30px;}
+       h3 {font-size: 24px;}
+       h4 {font-size: 18px;}
+       h5 {font-size: 16px;}
+       h6 {font-size: 12px;}
+       code {color: inherit; background-color: rgba(0, 0, 0, 0.04);}
+       pre:not([class]) { background-color: white }</style>
+<script src="site_libs/jqueryui-1.13.2/jquery-ui.min.js"></script>
+<link href="site_libs/tocify-1.9.1/jquery.tocify.css" rel="stylesheet" />
+<script src="site_libs/tocify-1.9.1/jquery.tocify.js"></script>
+<script src="site_libs/navigation-1.1/tabsets.js"></script>
+<link href="site_libs/highlightjs-9.12.0/default.css" rel="stylesheet" />
+<script src="site_libs/highlightjs-9.12.0/highlight.js"></script>
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DH9DRW0BMM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-DH9DRW0BMM');
+</script>
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LLS7JTFH7K"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-LLS7JTFH7K');
+</script>
+
+<style>
+h3 {
+  color: #FF8250;
+  font-weight: bold;
+}
+
+/* TOC styling */
+#TOC .tocify-header.level3 {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #FF8250;
+}
+
+#TOC .tocify-header.level4 {
+  font-size: 0.1em;
+  font-weight: normal;
+  color: #666666;
+}
+
+</style>
+
+<style type="text/css">
+  code{white-space: pre-wrap;}
+  span.smallcaps{font-variant: small-caps;}
+  span.underline{text-decoration: underline;}
+  div.column{display: inline-block; vertical-align: top; width: 50%;}
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+  ul.task-list{list-style: none;}
+    </style>
+
+<style type="text/css">code{white-space: pre;}</style>
+<script type="text/javascript">
+if (window.hljs) {
+  hljs.configure({languages: []});
+  hljs.initHighlightingOnLoad();
+  if (document.readyState && document.readyState === "complete") {
+    window.setTimeout(function() { hljs.initHighlighting(); }, 0);
+  }
+}
+</script>
+
+
+
+
+
+
+
+
+
+<style type = "text/css">
+.main-container {
+  max-width: 940px;
+  margin-left: auto;
+  margin-right: auto;
+}
+img {
+  max-width:100%;
+}
+.tabbed-pane {
+  padding-top: 12px;
+}
+.html-widget {
+  margin-bottom: 20px;
+}
+button.code-folding-btn:focus {
+  outline: none;
+}
+summary {
+  display: list-item;
+}
+details > summary > p:only-child {
+  display: inline;
+}
+pre code {
+  padding: 0;
+}
+</style>
+
+
+<style type="text/css">
+.dropdown-submenu {
+  position: relative;
+}
+.dropdown-submenu>.dropdown-menu {
+  top: 0;
+  left: 100%;
+  margin-top: -6px;
+  margin-left: -1px;
+  border-radius: 0 6px 6px 6px;
+}
+.dropdown-submenu:hover>.dropdown-menu {
+  display: block;
+}
+.dropdown-submenu>a:after {
+  display: block;
+  content: " ";
+  float: right;
+  width: 0;
+  height: 0;
+  border-color: transparent;
+  border-style: solid;
+  border-width: 5px 0 5px 5px;
+  border-left-color: #cccccc;
+  margin-top: 5px;
+  margin-right: -10px;
+}
+.dropdown-submenu:hover>a:after {
+  border-left-color: #adb5bd;
+}
+.dropdown-submenu.pull-left {
+  float: none;
+}
+.dropdown-submenu.pull-left>.dropdown-menu {
+  left: -100%;
+  margin-left: 10px;
+  border-radius: 6px 0 6px 6px;
+}
+</style>
+
+<script type="text/javascript">
+// manage active state of menu based on current page
+$(document).ready(function () {
+  // active menu anchor
+  href = window.location.pathname
+  href = href.substr(href.lastIndexOf('/') + 1)
+  if (href === "")
+    href = "index.html";
+  var menuAnchor = $('a[href="' + href + '"]');
+
+  // mark the anchor link active (and if it's in a dropdown, also mark that active)
+  var dropdown = menuAnchor.closest('li.dropdown');
+  if (window.bootstrap) { // Bootstrap 4+
+    menuAnchor.addClass('active');
+    dropdown.find('> .dropdown-toggle').addClass('active');
+  } else { // Bootstrap 3
+    menuAnchor.parent().addClass('active');
+    dropdown.addClass('active');
+  }
+
+  // Navbar adjustments
+  var navHeight = $(".navbar").first().height() + 15;
+  var style = document.createElement('style');
+  var pt = "padding-top: " + navHeight + "px; ";
+  var mt = "margin-top: -" + navHeight + "px; ";
+  var css = "";
+  // offset scroll position for anchor links (for fixed navbar)
+  for (var i = 1; i <= 6; i++) {
+    css += ".section h" + i + "{ " + pt + mt + "}\n";
+  }
+  style.innerHTML = "body {" + pt + "padding-bottom: 40px; }\n" + css;
+  document.head.appendChild(style);
+});
+</script>
+
+<!-- tabsets -->
+
+<style type="text/css">
+.tabset-dropdown > .nav-tabs {
+  display: inline-table;
+  max-height: 500px;
+  min-height: 44px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.tabset-dropdown > .nav-tabs > li.active:before, .tabset-dropdown > .nav-tabs.nav-tabs-open:before {
+  content: "\e259";
+  font-family: 'Glyphicons Halflings';
+  display: inline-block;
+  padding: 10px;
+  border-right: 1px solid #ddd;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li.active:before {
+  content: "\e258";
+  font-family: 'Glyphicons Halflings';
+  border: none;
+}
+
+.tabset-dropdown > .nav-tabs > li.active {
+  display: block;
+}
+
+.tabset-dropdown > .nav-tabs > li > a,
+.tabset-dropdown > .nav-tabs > li > a:focus,
+.tabset-dropdown > .nav-tabs > li > a:hover {
+  border: none;
+  display: inline-block;
+  border-radius: 4px;
+  background-color: transparent;
+}
+
+.tabset-dropdown > .nav-tabs.nav-tabs-open > li {
+  display: block;
+  float: none;
+}
+
+.tabset-dropdown > .nav-tabs > li {
+  display: none;
+}
+</style>
+
+<!-- code folding -->
+
+
+
+<style type="text/css">
+
+#TOC {
+  margin: 25px 0px 20px 0px;
+}
+@media (max-width: 768px) {
+#TOC {
+  position: relative;
+  width: 100%;
+}
+}
+
+@media print {
+.toc-content {
+  /* see https://github.com/w3c/csswg-drafts/issues/4434 */
+  float: right;
+}
+}
+
+.toc-content {
+  padding-left: 30px;
+  padding-right: 40px;
+}
+
+div.main-container {
+  max-width: 1200px;
+}
+
+div.tocify {
+  width: 20%;
+  max-width: 260px;
+  max-height: 85%;
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  div.tocify {
+    width: 25%;
+  }
+}
+
+@media (max-width: 767px) {
+  div.tocify {
+    width: 100%;
+    max-width: none;
+  }
+}
+
+.tocify ul, .tocify li {
+  line-height: 20px;
+}
+
+.tocify-subheader .tocify-item {
+  font-size: 0.90em;
+}
+
+.tocify .list-group-item {
+  border-radius: 0px;
+}
+
+
+</style>
+
+
+
+</head>
+
+<body>
+
+
+<div class="container-fluid main-container">
+
+
+<!-- setup 3col/9col grid for toc_float and main content  -->
+<div class="row">
+<div class="col-xs-12 col-sm-4 col-md-3">
+<div id="TOC" class="tocify">
+</div>
+</div>
+
+<div class="toc-content col-xs-12 col-sm-8 col-md-9">
+
+
+
+
+<div class="navbar navbar-default  navbar-fixed-top" role="navigation">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-bs-toggle="collapse" data-target="#navbar" data-bs-target="#navbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="index.html">Ben Huang</a>
+    </div>
+    <div id="navbar" class="navbar-collapse collapse">
+      <ul class="nav navbar-nav">
+        <li>
+  <a href="index.html">Home</a>
+</li>
+<li>
+  <a href="about.html">About me</a>
+</li>
+<li>
+  <a href="econometrics.html">Econometrics</a>
+</li>
+<li>
+  <a href="dataScienceML.html">Data Science</a>
+</li>
+<li>
+  <a href="Finance.html">Financial Math &amp; Credit Models</a>
+</li>
+<li>
+  <a href="Programming.html">Programming</a>
+</li>
+<li>
+  <a href="Law.html">Law</a>
+</li>
+      </ul>
+      <ul class="nav navbar-nav navbar-right">
+        
+      </ul>
+    </div><!--/.nav-collapse -->
+  </div><!--/.container -->
+</div><!--/.navbar -->
+
+<div id="header">
+
+
+
+<h1 class="title toc-ignore">Illegality</h1>
+
+</div>
+
+
+<p>Why an illegal contract between A and B can be unenforeacable?</p>
+<p>One important reason is because of the <u><strong><em>negative
+externalities</em></strong></u> of the agreement with regard to person
+Z. Formation defenses, can be seen as policing the revealed preference
+inference to make sure that the contract is value enhancing. Formation
+defenses, tend to render contracts voidable, when courts aren’t
+confident that the agreement really is in the party’s joint interest.
+But illegality doctrine sets aside contracts when the agreement may not
+be welfare enhancing because of <u><strong><em>net negative effects on
+people outside the contract</em></strong></u>. The illegality defense
+can thus, set aside contracts even when there is no defect in the
+bargaining process. Even if the parties manifest sufficient assent,
+courts can set aside the agreement if one of the promises exchanged is
+illegal or violates public policy.</p>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>Restatement (First) §512 </em></p>
+</div>
+<p>““<em>[a] bargain is illegal within the meaning of the Restatement of
+this Subject if either its formation or its performance is criminal,
+tortious, or otherwise opposed to public policy</em>”</p>
+<ul>
+<li>As the comments to this section make clear an agreement could be
+illegal either because
+<ul>
+<li>the <strong><em>statute</em></strong> specifically prescribed the
+conduct which was the agreement subject or</li>
+<li>because <strong><em>courts had determined</em></strong>, that such
+agreements were opposed to public policy.</li>
+</ul></li>
+</ul>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>Restatement (First) §598 </em></p>
+</div>
+<p>“<em>A party to an illegal bargain can neither recover damages for
+breach thereof nor, by rescinding the bargain, recover the performance
+that he has rendered thereunder or its value.</em>”</p>
+<ul>
+<li>If you pay a scalper, for a ticket, when the sale is prohibited by
+law, courts under the first restatement standard, would normally not
+force the scalper to give you your money back.</li>
+<li>–&gt; the comment provided justification for this effect is further
+<u><strong><em>deterrence</em></strong></u>. According to the comment,
+denied the plaintiffs in such cases recovery, court tends to diminish
+the number of illegal agreements. Ticket purchasers may be less likely
+to pay for tickets. If the law says the scalper can take the money and
+run.</li>
+<li>The no restitution rule, help support the maxim of there being no
+honor among thieves. In fact, while most of the formation defenses try
+to police certain types of sharp dealing. Illegality is a circumstance
+where the law is trying to facilitate and foster opportunism in order to
+<u><strong><em>drive out illegal contracting</em></strong></u>.<br />
+</li>
+<li>There are <strong><em>limited exceptions</em></strong> to this no
+restitution rule.</li>
+</ul>
+<div style="background-color:white;color:#0000FF;matrixOperation:20px;">
+<p><em>Restatement (Second) §178 </em></p>
+</div>
+<p>“<em>a promise or other term of agtreement is unenforceable on
+grounds of public policy if legislation provides that it is unenforeable
+or the interest in its enforcement is clearly outweighed in the
+circumstances by a public policy against the enforcement of its
+terms.</em>”</p>
+<p>Subsection two offers factors, in the interest of enforcing an
+agreement and subsection three, list factors weighing against
+enforcement:</p>
+<table>
+<colgroup>
+<col width="50%" />
+<col width="50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>For Enforcement</th>
+<th>Against Enforcement</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Parties’ Justified Expectations</td>
+<td>Strength of Public Policy in Question (manifested by legislation /
+judicial decisions)</td>
+</tr>
+<tr class="even">
+<td>Resulting Forfeiture if Enforcement Were Denied</td>
+<td>Likelihood that No Enforcement Furthers Public Policy in
+Question</td>
+</tr>
+<tr class="odd">
+<td>Any Special Public Interest in Enforcement</td>
+<td>Seriousness / Deliberateness of Misconduct Involved</td>
+</tr>
+<tr class="even">
+<td></td>
+<td>Connection Between Misconduct and Contractual Terms</td>
+</tr>
+</tbody>
+</table>
+<p>professor note: The second restatement however, has introduced a more
+flexible (vs 1st restatement) balancing test on enforceability of
+illegal agreements. Courts have significantly more discretion to
+determine whether to enforce an agreement, ​even if it may violate public
+policy.</p>
+<div id="beer-bribe---siinar-v.-le-roy" class="section level3">
+<h3>“Beer Bribe” - Siinar v. Le Roy</h3>
+<p><u> <em>Situation:</em> </u></p>
+<ul>
+<li>Sinnar a grocery store owner, applied to the Washington State Liquor
+Control Board for a license to sell beer. But his application was
+denied.</li>
+<li>He and Le Roy a friend of his agreed that he would pay Le Roy 450
+dollars, so that Le Roy could get a city official Le Roy knew to secure
+Sinnar a license. * If this was unsuccessful, Le Roy would return the
+450 dollars back to Sinnar. Sinnar did not get his license, and Le Roy
+did not return the bribe money.</li>
+<li>Sinnar sued to recover the funds, in the trial Le Roy did not raise
+an illegality defense. And the trial court found for Sinnar. An appeal
+to the state Supreme Court. Le Roy raised the defense of
+illegality.</li>
+</ul>
+<p><u> <em>Central Issues &amp; Ruling:</em> </u></p>
+<ul>
+<li><p>the first question before the court was whether, illegality as a
+procedural matter, could be raised for the first time on appeal?</p>
+<ul>
+<li><p>Usually parties are procedurally barred from raising defenses on
+appeal that were not pledged at the trial stage. But the court held not
+only that Le Roy could raise it, but also that the court could bring up
+illegality on its own, <strong><em>sua sponte</em></strong>.
+“Illegality, if of a serious nature, need not be pleaded. If it appears
+in the evidence, the court of its own motion will deny relief to the
+plaintiff. The defendant cannot waive the defense, if he wishes to do
+so. Indeed, if the court suspects illegality, it may examine witnesses
+and develop facts not brought out by the parties and thereby establish
+illegality that precludes recovery by the plaintiff.”</p></li>
+<li><p>Professor note: Why the court resolved this issue where the court
+of its own motion can raise the question and decide the question of
+illegality?</p></li>
+</ul>
+<p>-&gt; Probably because, illegality implicates the public interest to
+a far greater extent than other defenses that a defendant might raise in
+a contractual dispute. <u><strong><em>The negative externalities of
+illegality, mean the court shouldn’t rely on private incentives of the
+parties to raise the defense.</em></strong></u></p></li>
+<li><p>It was clear that there was in fact illegality in this case. So
+the next question became whether, that fact would bar the plaintiff from
+recovery?</p>
+<ul>
+<li>Not every instance of illegality, the court suggested would
+necessarily have the result of barring restitution. If however, the
+legality is not serious and neither public policy nor statute clearly
+requires denial relief, courts refuse to give effect to facts showing
+illegality, unless those facts are essential to establish a prima facie
+right of recovery or pleaded by the defendant.</li>
+<li>According to the court, the illegality at issue was of a serious
+nature and concerned a matter which is exclusively within the realm of
+public policy. Further, the evidence suggested that the parties planned
+on using only illegal means presumably, bribery of a city official to
+accomplish their aims. Therefore, the court asserted <u><strong><em>it
+would not knowingly aid in the furtherance of an illegal transaction,
+but will leave the parties where it finds them</em></strong></u>.</li>
+</ul></li>
+</ul>
+</div>
+
+
+
+</div>
+</div>
+
+</div>
+
+<script>
+
+// add bootstrap table styles to pandoc tables
+function bootstrapStylePandocTables() {
+  $('tr.odd').parent('tbody').parent('table').addClass('table table-condensed');
+}
+$(document).ready(function () {
+  bootstrapStylePandocTables();
+});
+
+
+</script>
+
+<!-- tabsets -->
+
+<script>
+$(document).ready(function () {
+  window.buildTabsets("TOC");
+});
+
+$(document).ready(function () {
+  $('.tabset-dropdown > .nav-tabs > li').click(function () {
+    $(this).parent().toggleClass('nav-tabs-open');
+  });
+});
+</script>
+
+<!-- code folding -->
+
+<script>
+$(document).ready(function ()  {
+
+    // temporarily add toc-ignore selector to headers for the consistency with Pandoc
+    $('.unlisted.unnumbered').addClass('toc-ignore')
+
+    // move toc-ignore selectors from section div to header
+    $('div.section.toc-ignore')
+        .removeClass('toc-ignore')
+        .children('h1,h2,h3,h4,h5').addClass('toc-ignore');
+
+    // establish options
+    var options = {
+      selectors: "h1,h2,h3,h4,h5",
+      theme: "bootstrap3",
+      context: '.toc-content',
+      hashGenerator: function (text) {
+        return text.replace(/[.\\/?&!#<>]/g, '').replace(/\s/g, '_');
+      },
+      ignoreSelector: ".toc-ignore",
+      scrollTo: 0
+    };
+    options.showAndHide = true;
+    options.smoothScroll = true;
+
+    // tocify
+    var toc = $("#TOC").tocify(options).data("toc-tocify");
+});
+</script>
+
+<!-- dynamically load mathjax for compatibility with self-contained -->
+<script>
+  (function () {
+    var script = document.createElement("script");
+    script.type = "text/javascript";
+    script.src  = "https://mathjax.rstudio.com/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML";
+    document.getElementsByTagName("head")[0].appendChild(script);
+  })();
+</script>
+
+</body>
+</html>
