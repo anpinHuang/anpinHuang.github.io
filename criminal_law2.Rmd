@@ -1,5 +1,5 @@
 ---
-title: "The Mind in the Machine, Mens Reu"
+title: "The Mind in the Machine, Mens Rea"
 output:
   pdf_document:
     toc: yes
@@ -144,7 +144,7 @@ Minimum Requirements of Culpability:
 
 ### Strict Liability
 
-* A true strict liability crime, the mens reu does NOT need to exist. The prosecutor does not have to prove you acted purposely, knowingly, recklessly, or even you were grossly negligent. 
+* A true strict liability crime, the mens rea does NOT need to exist. The prosecutor does not have to prove you acted purposely, knowingly, recklessly, or even you were grossly negligent. 
 * heavily debated, and philosophically troubling in criminal law
 * Apply to 2 primary domain
   * <u>public welfare offenses</u>
@@ -185,7 +185,7 @@ Under MPC, defense has to prove that at the exact time the physical act
 
 ### Concurrence
 
-The physical criminal act (Actus Reus) and the required criminal intent (Mens Reu) must exist at the exact same time. Examples of broken timeline
+The physical criminal act (Actus Reus) and the required criminal intent (Mens Rea) must exist at the exact same time. Examples of broken timeline
 
 * someone forms an intent on Monday, completely abandons the plan and regrets it on Tuesday, and then accidentally commits the physical act on Wednesday.
 * OR in reverse. someone accidentally hits a pedestrian, realizes who it is, and then retroactively forms a guilty mind to hide the body

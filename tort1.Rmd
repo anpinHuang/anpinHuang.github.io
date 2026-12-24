@@ -1,0 +1,31 @@
+---
+title: "Intentional Torts and Privileges"
+output:
+  pdf_document:
+    toc: yes
+    toc_depth: '5'
+  html_document:
+    toc: yes
+    toc_depth: 5
+    toc_float:
+      collapsed: yes
+      smooth_scroll: yes
+    includes:
+      in_header: GA_Script.html
+bibliography: references.bib
+link-citations: yes
+---
+
+
+### Intent
+
+
+* Purpose
+* Substantial certainty
+  * it is not reckless - high probability is not enough
+  
+BH: is it like criminally law (purposely & knowingly?)
+
+
+### Beyond Physical Harm: Battery and Bodily Autonomy
+

@@ -59,9 +59,45 @@ link-citations: yes
   * Extreme subjective recklessness that basically borders on certainty
 * acting with such a grotesque blinding disregard for the value of human life that the law says we are treating your indifference as a morally equivalent to intentionally pulling a trigger
 * e.g. firing a rifle at a train (though not specifically aiming anyone)
-  * why it is not just recklessness? recklessness is consciously disregarding a substantial risk.
+* why it is not just recklessness? 
+  * recklessness is consciously disregarding a substantial risk.
+  * yea..but is it extreme indifference to human life?
 
-### Berry v. Superior Court (1989)
+### Berry v. Superior Court (1989, California)
+
+<u>*Situation*</u>: 
+
+* on June 13, 1987, James Soto, then aged two years and eight months, was killed by a pit bull dog named “Willy” owned by defendant. 
+* The area is behind a fence but is accessible to anyone:
+  * The animal was tethered near defendant's house but ***no obstacle prevented access to the dog's area***.
+  * Willy was tethered in such location that anyone wanting to approach the plants (marijuana) would have to cross the area the dog could reach. ***That area was readily accessible to anyone***.
+  * The victim and his family lived in a house which stood on the same lot, sharing a common driveway. 
+* The dog is dangerous:
+  * There was no evidence that Willy had ever before attacked a human being, but there was considerable evidence that he was bred and trained to be a fighting dog and that he posed a known threat to people.
+  * The breeder told defendant that in a dog fight “a dog won't go an hour with Willy and live.”
+  * the animal control officers consider a pit bull dangerous unless proved otherwise.
+  * defendant had warned Arthur to “keep the kids away from the killer dog,” meaning Willy.
+* defendant claims that as a matter of law the record does not show implied malice sufficient to require him to stand trial for a charge of second degree murder  
+  
+<u>*Ruling*</u>:
+
+* Under *People v. Watson*: 
+  * "the test of ***implied malice*** in an ***unintentional killing*** is actual appreciation of a high degree of risk that is objectively present". 
+  * The conduct in Watson, held sufficient to ground a finding of malice, was reckless speeding while intoxicated. Defendant ***had prior knowledge of the hazards*** of drunk driving.
+* Under *People v. Protopappas (1988)*: 
+  * appellate court found sufficient evidence of malice because the jury could infer from his conduct that he actually appreciated the risk to his patients and exhibited ***extreme indifference*** to their welfare in failing to provide the proper treatment and care and in administering anaesthesia to them in ***grossly negligent*** fashion. 
+  * The court found substantial evidence Protopappas's treatment of his patients was “‘“aggravated, culpable, gross, or reckless” neglect․ [which] involved such a ***high degree of probability*** that it would result in death that it constituted “a ***wanton disregard for human life***” making it second degree murder.’”
+  * “the health care equivalent of shooting into a crowd or setting a lethal mantrap in a dark alley.”
+* there is a basis from which the trier of fact could derive the ***two required elements of implied malice***, namely ***existence of an objective risk*** and ***subjective awareness of that risk***. 
+  * he kept the dog chained (he knew the dog is dangerous, so chained it)
+  * he warned the child's parents that the dog was dangerous to children, and he spoke of the dog as dangerous.
+  * the testimony of the animal control officer could support an inference that fighting pit bull dogs are dangerous to human beings, and 
+  * the record of defendant's extensive knowledge of the breed could support an inference that he knew such dogs are dangerous.
+* the dog was kept chained lessened little the risk which he posed, in view of the close proximity of very young children, the obvious risk of a child's wandering near, and indeed being attracted to a ***seemingly harmless pet***, and the easy accessibility to his vicinity.
+* In jurisdictions where liability for a dogbite cannot be imposed on the owner unless he knew of the dog's viciousness, the fact that the dog has previously attacked a person is strong evidence of his viciousness but is not necessarily the only kind of evidence which may be used to show scienter.
+* We conclude that it is for the jury to resolve the factual issues of <u>probability of death and subjective mental state (is he actually extreme indifferent to human life?)</u>. There is ***sufficient evidence to justify trial for murder on an implied malice theory***.
+* [note!!] the court only decided whether a jury could reasonably find implied malice (probable cause), not whether Berry was guilty of murder beyond a reasonable doubt. Berry was convicted of involuntary manslaughter at trial, and sentenced to imprisonment for 3 years and 8 months. 
+
 
 
 ### <u>*Voluntary Manslaughter*</u>
@@ -70,7 +106,9 @@ link-citations: yes
   * but why it's not a murder?
   * because of ***adequate provocation***, the law drops the charge from murder down to manslaughter (mitigate from 2nd degree murder to voluntary manslaughter)
   * the law recognizes the human nature that we are at our core emotional creatures
-  * it recognizes that the malice of murder was temporarily displaced by raw, ***uncontrollable passion***.
+    * it recognizes that the ***malice of murder*** was temporarily displaced by raw, ***uncontrollable passion***.
+    * BH: Above is missing something..."difference between murder and manslaughter is the ***presence or absence of malice***. --> State must prove malice to establish murder, and heat of passion is not the only way. Imperfect self defense (subjectively honest but objectively unreasonable belief that he was in deadly peril) is also one way.
+  
 * Common law traditionally recognizes below as objectively adequate provocation:
   * extreme assault or battery (BH: why it's not self-defense?)
   * mutual combat and sudden quarrel
@@ -84,29 +122,28 @@ link-citations: yes
 ### State v. Faulkner (1984, Maryland) - <u>Imperfect self defense</u> as migitant
 
 Imperfect self defense as mitigant to dowmgrade from murder to voluntary manslaughter.
+Note...this varies by jurisdications and statues...
 
-<u>Situation</u>: 
+<u>*Situation*</u>: 
 
-Clear part:
+* Clear part:
+  * During the early evening hours of September 15, 1981, Jimmy Emanuel became embroiled in an argument with a young male outside of a Baltimore City bar.
+  * Shortly after Rickey broke up this argument, Jimmy began to argue with another person. Faulkner approached Jimmy and joined in the argument. That much is clear.
 
-* During the early evening hours of September 15, 1981, Jimmy Emanuel became embroiled in an argument with a young male outside of a Baltimore City bar.
-* Shortly after Rickey broke up this argument, Jimmy began to argue with another person. Faulkner approached Jimmy and joined in the argument. That much is clear.
-
-Not so clear part - what immediately followed given the confusing and conflicting trial testimony of witnesses
-
-* who started it? 
-  * According to Jimmy, Faulkner intervened without any encouragement or invitation by Jimmy. 
-  * Faulkner, however, claimed that Jimmy directed an insulting remark to him. This argument quickly escalated into a fight between Jimmy and Faulkner.
-  
-* who started the lethal force?
-  * At trial, Jimmy claimed that after he swung and kicked at Faulkner, Faulkner produced a handgun, placed it directly in Jimmy’s face, and pulled the trigger. The weapon, however, misfired.
-  * Faulkner disputed this account, arguing that Jimmy was the first participant to resort to lethal force. In support of his contention, Faulkner testified that he knew that Jimmy carried a knife and that someone in the crowd had yelled that Jimmy in fact had a knife. Indeed, Jimmy conceded at trial that at the time of this imbroglio he had an open pocket knife in his back pocket. Based upon these perceptions, Faulkner contended that he believed that Jimmy was approaching him with a knife with the intent to inflict death or serious bodily harm, in response to which Faulkner produced the handgun and began firing. Faulkner shot Rickey Emanuel twice in the chest as Rickey tried to push his brother from the handgun’s line of fire.
+* Not so clear part - what immediately followed given the confusing and conflicting trial testimony of witnesses
+  * who started it? 
+    * According to Jimmy, Faulkner intervened without any encouragement or invitation by Jimmy. 
+    * Faulkner, however, claimed that Jimmy directed an insulting remark to him. This argument quickly escalated into a fight between Jimmy and Faulkner.
+  * who started the lethal force?
+    * At trial, Jimmy claimed that after he swung and kicked at Faulkner, Faulkner produced a handgun, placed it directly in Jimmy’s face, and pulled the trigger. The weapon, however, misfired.
+    * Faulkner disputed this account, arguing that Jimmy was the first participant to resort to lethal force. In support of his contention, Faulkner testified that he knew that Jimmy carried a knife and that someone in the crowd had yelled that Jimmy in fact had a knife. Indeed, Jimmy conceded at trial that at the time of this imbroglio he had an open pocket knife in his back pocket. Based upon these perceptions, Faulkner contended that he believed that Jimmy was approaching him with a knife with the intent to inflict death or serious bodily harm, in response to which Faulkner produced the handgun and began firing. Faulkner shot Rickey Emanuel twice in the chest as Rickey tried to push his brother from the handgun’s line of fire.
 
 
-<u>Ruling</u>:
+<u>*Ruling*</u>:
 
-* "Logically, a defendant who commits a homicide while <u>***honestly, though unreasonably***, believing that he is threatened with death or serious bodily harm</u>, does ***NOT act with malice***." 
-* "***Absent malice he cannot be convicted of murder***. Nevertheless, because the killing was committed without justification or excuse, the defendant is not entitled to full exoneration. "
+* "Logically, a defendant who commits a homicide while <u>***honestly, though unreasonably***, believing that he is threatened with death or serious bodily harm</u>, does ***NOT act with malice***." (Pennsylvania)
+* Our review of the development of the imperfect defense doctrine and examination of the jurisdictions that have addressed circumstances when the doctrine is applicable convinces us that the ***honest but unreasonable belief standard of imperfect self defense*** is the proper one to be followed in Maryland.
+* "***Absent malice he cannot be convicted of murder***. Nevertheless, because the killing was committed without justification or excuse, the defendant is ***NOT entitled to full exoneration***."
 * Based on these facts, the jury evidently concluded that a reasonable person would not have believed Jimmy to be so armed by virtue of the jury’s rejection of the perfect self defense theory. 
 * Whether the jury would have concluded that Faulkner had a ***subjectively honest but objectively unreasonable belief*** that he was in deadly peril is an open question that the jury never had an opportunity to answer.
 * In sum, Faulkner produced evidence ***sufficient to generate a jury issue as to whether he had a subjectively honest but objectively unreasonable belief*** that he was in imminent danger of death or serious bodily injury, and the trial court should have granted his requested instruction on imperfect self defense.

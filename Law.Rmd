@@ -6,48 +6,110 @@ output:
        in_header: GA_Script.html
 ---
 
+<style>
+.law-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  align-items: start;
+  margin-top: 1.25rem;
+}
+
+.law-col {
+  padding: 0 1.25rem;
+  border-right: 1px solid #d0d7de;
+}
+
+.law-col:first-child {
+  padding-left: 0;
+}
+
+.law-col:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.law-col h4 {
+  margin-top: 0;
+}
+
+@media (max-width: 768px) {
+  .law-col {
+    border-right: none;
+    border-bottom: 1px solid #d0d7de;
+    padding: 1rem 0;
+  }
+  .law-col:last-child {
+    border-bottom: none;
+  }
+}
+</style>
+
+<div class="law-grid">
+
+
+<div class="law-col">
+
 #### Contract Law I
 
-* [Contract Law I](contractLawI.html) 
-
+- [Contract Law I](contractLawI.html)
 
 #### Contract Law II
+
 <u>Formation Defenses</u>
 
-* [Capacity to Contract](contractLawII_1.html) 
-* [Unilateral and Mutual Mistake](contractLawII_2.html) 
-* [Fraud](contractLawII_3.html) 
-* [Duress and Undue Influence](contractLawII_4.html) 
-* [Unconscionability](contractLawII_5.html) 
-* [Illegality](contractLawII_6.html) 
+- [Capacity to Contract](contractLawII_1.html)
+- [Unilateral and Mutual Mistake](contractLawII_2.html)
+- [Fraud](contractLawII_3.html)
+- [Duress and Undue Influence](contractLawII_4.html)
+- [Unconscionability](contractLawII_5.html)
+- [Illegality](contractLawII_6.html)
 
 <u>Content of the Deal</u>
 
-* [The Scope of the Obligation](contractLawII_7.html) 
-* [Interpretation](contractLawII_8.html) 
-* [Duty of Good Faith](contractLawII_9.html) 
-* [Warranties and Representations](contractLawII_10.html) 
+- [The Scope of the Obligation](contractLawII_7.html)
+- [Interpretation](contractLawII_8.html)
+- [Duty of Good Faith](contractLawII_9.html)
+- [Warranties and Representations](contractLawII_10.html)
 
 <u>Contract Performance</u>
 
-* [Express Conditions](contractLawII_11.html) 
-* [Excuse of Conditions](contractLawII_12.html) 
-* [Excuse for impracticibility](contractLawII_13.html) 
+- [Express Conditions](contractLawII_11.html)
+- [Excuse of Conditions](contractLawII_12.html)
+- [Excuse for impracticability](contractLawII_13.html)
 
 <u>Remedies</u>
 
-* [Contract Law II](contractLawII.html) 
+- [Contract Law II](contractLawII.html)
+
+</div>
+
+
+<div class="law-col">
+
+#### Criminal Law
+
+- [The Mechanics of *Actus Reus* - The Voluntary Act Trigger](criminal_law1.html)
+- [The Mind in the Machine, *Mens Rea*](criminal_law2.html)
+- [Homicide & the Allocation Chute](criminal_law3.html)
 
 #### Criminal Procedure
 
-* [The Fourth Amendment - Foundations of Search and Seizure](criminal_procedure1.html) 
-* [Warrents & Warrent Exceptions](criminal_procedure2.html) 
-* [Terry Stops & Special Needs & Exclusionary Rule](criminal_procedure3.html) 
-* [The Fifth Amendment - Privilege Against Self-Incrimination](criminal_procedure4.html) 
+- [The Fourth Amendment - Foundations of Search and Seizure](criminal_procedure1.html)
+- [Warrants & Warrant Exceptions](criminal_procedure2.html)
+- [Terry Stops & Special Needs & Exclusionary Rule](criminal_procedure3.html)
+- [The Fifth Amendment - Privilege Against Self-Incrimination](criminal_procedure4.html)
 
-#### Criminal Law
-* [The Mechanics of *Actus Reus* - The Voluntary Act Trigger](criminal_law1.html) 
-* [The Mind in the Machine, *Mens Reu*](criminal_law2.html) 
-* [Homocide & the Allocation Chute](criminal_law3.html) 
+</div>
+
+<div class="law-col">
+
+#### Tort Law
+
+- [Intentional Torts and Privileges](tort1.html)
+- [Negligence - Duty and Standards of Care](tort2.html)
 
 
+</div>
+
+
+</div>
